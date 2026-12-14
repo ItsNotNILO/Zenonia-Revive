@@ -65,17 +65,18 @@ decodificadas nos catálogos.
 | XlsNPC.zt1 (NPCs) | 108 | 0 |
 | XlsQUEST.zt1 (missões) | 97 | 2 (marcadores "não usado/não definido") |
 | XlsSkill.zt1 (habilidades) | 72 | 0 |
-| XlsSetItem.zt1 (conjuntos) | 20 | 10 (descrições; os nomes estão em PT-BR) |
-| XlsChargeItem.zt1 (loja paga) | 44 | 44 (descrições da loja) |
+| XlsSetItem.zt1 (conjuntos) | 20 | 0 |
+| XlsChargeItem.zt1 (loja paga) | 44 | 0 |
 
-Ou seja: tudo que aparece no jogo normal está em PT-BR; as sobras em
-coreano são descrições da loja paga, descrições de conjuntos e dois
-marcadores internos de missão.
+As descrições da loja paga (44) e dos conjuntos (10), que estavam em
+coreano no APK final, foram traduzidas e aplicadas nos catálogos em
+2026-12-14. O único coreano restante são os dois marcadores internos de
+missão ("não usado/não definido"), que não aparecem no jogo.
 
 ## Round-trip
 
 `python3 tools/apply_translation.py validate <apk>` reaplica os três
-catálogos e confere contra o APK: os 16 GST e as 8 tabelas Xls voltam
-com payload idêntico byte a byte, e o `output.dlg` volta idêntico como
-arquivo. Para gerar as tabelas reconstruídas:
+catálogos e confere contra o APK. Contra o APK final original, tudo volta
+idêntico exceto `XlsChargeItem.zt1` e `XlsSetItem.zt1`, que carregam as
+54 descrições traduzidas. Para gerar as tabelas reconstruídas:
 `python3 tools/apply_translation.py apply <apk> --out <dir>`.

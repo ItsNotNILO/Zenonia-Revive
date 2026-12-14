@@ -693,308 +693,308 @@
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "죽음 패널티 없이 부활(체력&기력 완전회복)"
+   "pt": "Revive sem penalidade (HP e SP cheios)"
   },
   {
    "row": 1,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "죽음 패널티 없이 부활(체력&기력 완전회복)"
+   "pt": "Revive sem penalidade (HP e SP cheios)"
   },
   {
    "row": 2,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "죽음 패널티 없이 부활(체력&기력 완전회복)"
+   "pt": "Revive sem penalidade (HP e SP cheios)"
   },
   {
    "row": 3,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "미확인 아이템을 식별한다"
+   "pt": "Identifica um item não identificado"
   },
   {
    "row": 4,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "미확인 아이템을 식별한다"
+   "pt": "Identifica um item não identificado"
   },
   {
    "row": 5,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "미확인 아이템을 식별한다"
+   "pt": "Identifica um item não identificado"
   },
   {
    "row": 6,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "게임내 72시간동안 던전을 밝히고 지도가 보인다"
+   "pt": "Por 72h no jogo, ilumina a masmorra e o mapa"
   },
   {
    "row": 7,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "게임내 72시간동안 포만상태를 유지시켜 준다"
+   "pt": "Mantém a saciedade por 72h no jogo"
   },
   {
    "row": 8,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "게임내 48시간동안 경험치 획득치를 50% 증가됨"
+   "pt": "XP obtido aumenta 50% por 48h no jogo"
   },
   {
    "row": 9,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "최대 소지 무게를 20%로 늘린다 (최대100%)"
+   "pt": "Peso máximo carregado: mais 20% (máx. 100%)"
   },
   {
    "row": 10,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "아이템의 최대 내구도를  20% 늘린다 (최대100%)"
+   "pt": "Durabilidade máxima: mais 20% (máx. 100%)"
   },
   {
    "row": 11,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "50%의 확률로 적들을 넉다운시킨다(장갑에사용가능)"
+   "pt": "50% de chance de derrubar inimigos (luvas)"
   },
   {
    "row": 12,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "캐릭터의 이동속도를 증가시킨다(신발에 사용가능)"
+   "pt": "Aumenta a velocidade de movimento (botas)"
   },
   {
    "row": 13,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "아이템 획득 확률을 증가시킨다(투구에 사용가능)"
+   "pt": "Aumenta a chance de obter itens (elmo)"
   },
   {
    "row": 14,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "골드 획득 확률을 증가시킨다(투구에 사용가능)"
+   "pt": "Aumenta a chance de obter ouro (elmo)"
   },
   {
    "row": 15,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "스탯을 초기화하고 스탯포인트를 환원시킨다"
+   "pt": "Redefine atributos e devolve os pontos"
   },
   {
    "row": 16,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "기술을 초기화하고 기술포인트를 환원시킨다"
+   "pt": "Redefine habilidades e devolve os pontos"
   },
   {
    "row": 17,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "SP를 완전 회복시킨다"
+   "pt": "Recupera todo o SP"
   },
   {
    "row": 18,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "SP를 완전 회복시킨다"
+   "pt": "Recupera todo o SP"
   },
   {
    "row": 19,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "SP를 완전 회복시킨다"
+   "pt": "Recupera todo o SP"
   },
   {
    "row": 20,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "게임내 72시간동안 내구도가 소모되지 않는다"
+   "pt": "Sem desgaste de durabilidade por 72h no jogo"
   },
   {
    "row": 21,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "저장된 마을과 필드를 잇는 양방향포탈을 연다."
+   "pt": "Abre portal de ida e volta: vila salva e campo"
   },
   {
    "row": 22,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "저장된 마을과 필드를 잇는 양방향포탈을 연다."
+   "pt": "Abre portal de ida e volta: vila salva e campo"
   },
   {
    "row": 23,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "저장된 마을과 필드를 잇는 양방향포탈을 연다."
+   "pt": "Abre portal de ida e volta: vila salva e campo"
   },
   {
    "row": 24,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "제련에 실패하여 파괴된 아이템을 복구한다."
+   "pt": "Restaura item destruído na falha do refino"
   },
   {
    "row": 25,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "제련에 실패하여 파괴된 아이템을 복구한다."
+   "pt": "Restaura item destruído na falha do refino"
   },
   {
    "row": 26,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "제련에 실패하여 파괴된 아이템을 복구한다."
+   "pt": "Restaura item destruído na falha do refino"
   },
   {
    "row": 27,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "제련에 성공할 확률을 20% 높힌다."
+   "pt": "Chance de sucesso no refino aumenta 20%."
   },
   {
    "row": 28,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "제련에 성공할 확률을 20% 높힌다."
+   "pt": "Chance de sucesso no refino aumenta 20%."
   },
   {
    "row": 29,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "제련에 성공할 확률을 20% 높힌다."
+   "pt": "Chance de sucesso no refino aumenta 20%."
   },
   {
    "row": 30,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "제련에 성공할 확률을 40% 높힌다."
+   "pt": "Chance de sucesso no refino aumenta 40%."
   },
   {
    "row": 31,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "제련에 성공할 확률을 40% 높힌다."
+   "pt": "Chance de sucesso no refino aumenta 40%."
   },
   {
    "row": 32,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "제련에 성공할 확률을 40% 높힌다."
+   "pt": "Chance de sucesso no refino aumenta 40%."
   },
   {
    "row": 33,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "현재 맵의 모든 몬스터를 즉시 리젠시킨다."
+   "pt": "Revive na hora todos os monstros do mapa atual"
   },
   {
    "row": 34,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "현재 맵의 모든 몬스터를 즉시 리젠시킨다."
+   "pt": "Revive na hora todos os monstros do mapa atual"
   },
   {
    "row": 35,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "현재 맵의 모든 몬스터를 즉시 리젠시킨다."
+   "pt": "Revive na hora todos os monstros do mapa atual"
   },
   {
    "row": 36,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "영구적으로 채광을 할수 있다."
+   "pt": "Permite minerar para sempre."
   },
   {
    "row": 37,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "[lv16] 도전자 세트     머리/가슴/무기/보조장비"
+   "pt": "[lv16] Desafiante: cabeça/peito/arma/extra"
   },
   {
    "row": 38,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "[lv31] 모험가 세트     머리/가슴/무기/보조장비"
+   "pt": "[lv31] Aventureiro: cabeça/peito/arma/extra"
   },
   {
    "row": 39,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "[lv47] 집행자 세트     머리/가슴/무기/보조장비"
+   "pt": "[lv47] Executor: cabeça/peito/arma/extra"
   },
   {
    "row": 40,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "[lv56] 혈투사 세트     머리/가슴/무기/보조장비"
+   "pt": "[lv56] Gladiador: cabeça/peito/arma/extra"
   },
   {
    "row": 41,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "[lv71] 수호자 세트     머리/가슴/무기/보조장비"
+   "pt": "[lv71] Guardião: cabeça/peito/arma/extra"
   },
   {
    "row": 42,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "[lv83] 지배자 세트     머리/가슴/무기/보조장비"
+   "pt": "[lv83] Dominador: cabeça/peito/arma/extra"
   },
   {
    "row": 43,
    "field": 0,
    "offset": 7,
    "max_bytes": 48,
-   "pt": "[lv95] 절대자 세트     머리/가슴/무기/보조장비"
+   "pt": "[lv95] Absoluto: cabeça/peito/arma/extra"
   }
  ],
  "XlsItem.zt1": [
@@ -7486,7 +7486,7 @@
    "field": 1,
    "offset": 11,
    "max_bytes": 70,
-   "pt": "진정으로 타인을 위함 마음을 가질때 위력을 발휘하리라."
+   "pt": "O poder surge para quem se importa de verdade com os outros."
   },
   {
    "row": 1,
@@ -7500,7 +7500,7 @@
    "field": 1,
    "offset": 11,
    "max_bytes": 70,
-   "pt": "용기를 가지고 앞으로 나아갈 때 힘이 나타나리라."
+   "pt": "Com coragem para seguir em frente, o poder se revelará."
   },
   {
    "row": 2,
@@ -7514,7 +7514,7 @@
    "field": 1,
    "offset": 11,
    "max_bytes": 70,
-   "pt": "모든이에게 평등할 수 있는 자만이 사용할 수 있으리라."
+   "pt": "Só quem é justo com todos poderá usá-lo."
   },
   {
    "row": 3,
@@ -7528,7 +7528,7 @@
    "field": 1,
    "offset": 11,
    "max_bytes": 70,
-   "pt": "바라는 것 없이 타인을 위해 희생하는 자만이 힘을 사용할 수 있을 것이다."
+   "pt": "Só quem se sacrifica pelos outros sem esperar nada usará o poder."
   },
   {
    "row": 4,
@@ -7542,7 +7542,7 @@
    "field": 1,
    "offset": 11,
    "max_bytes": 70,
-   "pt": "명예로운 자!! 그대에게 나의 힘을 빌려줄 것이다."
+   "pt": "Honrado!! Emprestarei meu poder a você."
   },
   {
    "row": 5,
@@ -7556,7 +7556,7 @@
    "field": 1,
    "offset": 11,
    "max_bytes": 70,
-   "pt": "어떤 진실은 때로는 거짓으로 나타나게 될 것이다."
+   "pt": "Algumas verdades parecerão mentiras."
   },
   {
    "row": 6,
@@ -7570,7 +7570,7 @@
    "field": 1,
    "offset": 11,
    "max_bytes": 70,
-   "pt": "수치로서 모든 것을 잃은 자에게 힘을 빌려주리라."
+   "pt": "Emprestarei poder a quem perdeu tudo pela vergonha."
   },
   {
    "row": 7,
@@ -7584,7 +7584,7 @@
    "field": 1,
    "offset": 11,
    "max_bytes": 70,
-   "pt": "기만을 아는자! 진정으로 타인을 위할지니, 그대에게 힘을 준다."
+   "pt": "Quem conhece o engano! Cuide dos outros: dou-lhe poder."
   },
   {
    "row": 8,
@@ -7598,7 +7598,7 @@
    "field": 1,
    "offset": 11,
    "max_bytes": 70,
-   "pt": "경멸과 멸시로 모든 아픔을 아는 자에게 힘을 빌려주리라."
+   "pt": "Emprestarei poder a quem conhece toda dor pelo desprezo."
   },
   {
    "row": 9,
@@ -7612,7 +7612,7 @@
    "field": 1,
    "offset": 11,
    "max_bytes": 70,
-   "pt": "절망의 소용돌이에서 모든 것을 포기하더라도 힘을 빌려주리라."
+   "pt": "Mesmo desistindo de tudo no vórtice do desespero, darei poder."
   }
  ],
  "XlsSkill.zt1": [
