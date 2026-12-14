@@ -20,7 +20,6 @@ os celulares de hoje, daí os nomes:
 - **Zenonia 2 - Rebuild**
 - **Zenonia 3 - Rebuild**
 
-Sem sufixos como "Tela Total" ou "Remastered": só o nome do jogo + Rebuild.
 
 > **Este repositório contém apenas o código do wrapper, as ferramentas e a
 > tradução. Nenhum arquivo original dos jogos é distribuído aqui** — nada de
