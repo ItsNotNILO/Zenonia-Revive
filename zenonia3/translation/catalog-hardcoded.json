@@ -1,0 +1,226 @@
+[
+ {
+  "vaddr": "0x125a98",
+  "en": "!C!c000000OK",
+  "pt": "!C!c000000OK",
+  "max_bytes": 15,
+  "contexto": "Botão OK de popup (preto); igual em PT, sem patch"
+ },
+ {
+  "vaddr": "0x125e98",
+  "en": "!c00FFFFMy Mobile. %s",
+  "pt": "!c00FFFFMeu celular. %s",
+  "max_bytes": 23,
+  "contexto": "Identificação do aparelho/celular do jogador"
+ },
+ {
+  "vaddr": "0x126500",
+  "en": "!C!cFFFFFFLV%d",
+  "pt": "!C!cFFFFFFNV%d",
+  "max_bytes": 15,
+  "contexto": "Nível do personagem na HUD/menu (LV->NV)"
+ },
+ {
+  "vaddr": "0x126570",
+  "en": "LV.%02d",
+  "pt": "NV.%02d",
+  "max_bytes": 7,
+  "contexto": "Nível com dois dígitos"
+ },
+ {
+  "vaddr": "0x126654",
+  "en": "ON",
+  "pt": "ON",
+  "max_bytes": 6,
+  "contexto": "Opção liga/desliga do menu de sistema; igual em PT, sem patch"
+ },
+ {
+  "vaddr": "0x12665b",
+  "en": "OFF",
+  "pt": "OFF",
+  "max_bytes": 8,
+  "contexto": "Opção liga/desliga do menu de sistema; igual em PT, sem patch"
+ },
+ {
+  "vaddr": "0x126664",
+  "en": "OFF",
+  "pt": "OFF",
+  "max_bytes": 6,
+  "contexto": "Opção liga/desliga do menu de sistema (2ª ocorrência); igual em PT, sem patch"
+ },
+ {
+  "vaddr": "0x12666b",
+  "en": "ON",
+  "pt": "ON",
+  "max_bytes": 8,
+  "contexto": "Opção liga/desliga do menu de sistema (2ª ocorrência); igual em PT, sem patch"
+ },
+ {
+  "vaddr": "0x1266d8",
+  "en": "!COFF",
+  "pt": "!COFF",
+  "max_bytes": 7,
+  "contexto": "Valor desligado centralizado nas opções; igual em PT, sem patch"
+ },
+ {
+  "vaddr": "0x1267d8",
+  "en": "-EMPTY-",
+  "pt": "-VAZIO-",
+  "max_bytes": 7,
+  "contexto": "Slot vazio (menu de combinação/inventário)"
+ },
+ {
+  "vaddr": "0x1268bc",
+  "en": "Next Area:%s",
+  "pt": "Próx. área:%s",
+  "max_bytes": 15,
+  "contexto": "Próxima área no mapa; abreviado p/ caber (Próxima área:%s = 17 B > 15 B)"
+ },
+ {
+  "vaddr": "0x126ea8",
+  "en": "!cFFFFFF%s(LV%d)",
+  "pt": "!cFFFFFF%s(NV%d)",
+  "max_bytes": 19,
+  "contexto": "Nome e nível (LV->NV)"
+ },
+ {
+  "vaddr": "0x1272f4",
+  "en": "!C!cFFFFFFPenalty revival.!N!N!cFF0000(-EXP %d%s,Gold %d%s,Durability %d%s)",
+  "pt": "!C!cFFFFFFPenalidade: reviver.!N!N!cFF0000(-EXP %d%s,ouro %d%s,Durab. %d%s)",
+  "max_bytes": 75,
+  "contexto": "Popup de reviver com penalidade; Durab. abreviado p/ caber nos 75 B"
+ },
+ {
+  "vaddr": "0x127684",
+  "en": "!C!cFFFFFFOK",
+  "pt": "!C!cFFFFFFOK",
+  "max_bytes": 15,
+  "contexto": "Botão OK de popup (ramo EN de OK/YES/NO); igual em PT, sem patch"
+ },
+ {
+  "vaddr": "0x1276b8",
+  "en": "!C!cFFFFFFYES",
+  "pt": "!C!cFFFFFFSIM",
+  "max_bytes": 15,
+  "contexto": "Botão SIM de popup (ramo EN)"
+ },
+ {
+  "vaddr": "0x1276f0",
+  "en": "!C!cFFFFFFNO",
+  "pt": "!C!cFFFFFFNÃO",
+  "max_bytes": 15,
+  "contexto": "Botão NÃO de popup (ramo EN)"
+ },
+ {
+  "vaddr": "0x1277a4",
+  "en": "START",
+  "pt": "INICIAR",
+  "max_bytes": 7,
+  "contexto": "Tela de título (CMvTitleState)"
+ },
+ {
+  "vaddr": "0x1278f8",
+  "en": "LOADING",
+  "pt": "AGUARDE",
+  "max_bytes": 7,
+  "contexto": "Tela de carregamento; CARREGANDO (10 B) não cabe nos 7 B"
+ },
+ {
+  "vaddr": "0x127900",
+  "en": "!C!cFFFFFFTip %d",
+  "pt": "!C!cFFFFFFDica %d",
+  "max_bytes": 19,
+  "contexto": "Dica numerada da tela de carregamento"
+ },
+ {
+  "vaddr": "0x1279b8",
+  "en": "!cFFFF00Jump to first map!",
+  "pt": "!cFFFF00Ir ao mapa inicial!",
+  "max_bytes": 27,
+  "contexto": "Opção de voltar ao primeiro mapa (perto de OPEN_HARD/HELL_MODE)"
+ },
+ {
+  "vaddr": "0x127cf0",
+  "en": "!N!cFFFF00%d ZENPOINTS",
+  "pt": "!N!cFFFF00%d PONTOS ZEN",
+  "max_bytes": 23,
+  "contexto": "Saldo de pontos ZEN (loja/rede)"
+ },
+ {
+  "vaddr": "0x127d08",
+  "en": "!N!cFFFF00%d Gold",
+  "pt": "!N!cFFFF00%d ouro",
+  "max_bytes": 19,
+  "contexto": "Quantidade de ouro"
+ },
+ {
+  "vaddr": "0x127d44",
+  "en": "[SP %d]",
+  "pt": "[SP %d]",
+  "max_bytes": 7,
+  "contexto": "Custo em SP de habilidade; igual em PT, sem patch"
+ },
+ {
+  "vaddr": "0x127d90",
+  "en": "%d ZEN",
+  "pt": "%d ZEN",
+  "max_bytes": 7,
+  "contexto": "Moeda ZEN (menu de rede); nome da moeda, igual em PT, sem patch"
+ },
+ {
+  "vaddr": "0x127db8",
+  "en": "%d ZENPOINTS",
+  "pt": "%d PONTOS ZEN",
+  "max_bytes": 15,
+  "contexto": "Pontos ZEN (menu de rede)"
+ },
+ {
+  "vaddr": "0x127dd0",
+  "en": "%s(Lv %d)",
+  "pt": "%s(Nv %d)",
+  "max_bytes": 11,
+  "contexto": "Nome e nível (Lv->Nv)"
+ },
+ {
+  "vaddr": "0x127ddc",
+  "en": "%s!cFFFF00(%d ZEN)",
+  "pt": "%s!cFFFF00(%d ZEN)",
+  "max_bytes": 19,
+  "contexto": "Preço em ZEN; nome da moeda, igual em PT, sem patch"
+ },
+ {
+  "vaddr": "0x127e00",
+  "en": "!L!cFFFFFFLV%d",
+  "pt": "!L!cFFFFFFNV%d",
+  "max_bytes": 15,
+  "contexto": "Nível alinhado à esquerda (LV->NV)"
+ },
+ {
+  "vaddr": "0x1284a8",
+  "en": "!CALL CLEAR!!",
+  "pt": "!CTUDO LIMPO!!",
+  "max_bytes": 15,
+  "contexto": "Treinamento: todas as fases/etapas limpas (ramo EN)"
+ },
+ {
+  "vaddr": "0x1284d8",
+  "en": "!C%d STAGE CLEAR!!",
+  "pt": "!C%d FASE LIMPA!!",
+  "max_bytes": 19,
+  "contexto": "Treinamento: fase limpa (ramo EN)"
+ },
+ {
+  "vaddr": "0x1284ec",
+  "en": "EXP:+%d / LV:+%d",
+  "pt": "EXP:+%d / NV:+%d",
+  "max_bytes": 19,
+  "contexto": "Resultado do treinamento: EXP e nível ganhos"
+ },
+ {
+  "vaddr": "0x128500",
+  "en": "EXP:+%d",
+  "pt": "EXP:+%d",
+  "max_bytes": 7,
+  "contexto": "Resultado: EXP ganho; igual em PT, sem patch"
+ }
+]

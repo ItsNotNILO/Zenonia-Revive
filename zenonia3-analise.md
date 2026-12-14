@@ -226,3 +226,28 @@ Correção após prints do usuário da cutscene inicial em inglês
    (4 linhas centralizadas) para não estourar a largura.
 3. Depois de traduzir, remover o `.dlg` EN do APK final (sobra que
    expõe o trabalho pela metade); ele não é lido em runtime.
+
+## 7. Tradução completa aplicada (2026-12-14)
+
+Tradução PT-BR completa feita em `zenonia3/translation/` e aplicada em
+`zenonia3/build/assets-traduzidos/` (APK ainda não montado):
+
+- Diálogos 1137–3562: 2.426 falas traduzidas (inclui abertura/capítulos
+  2625–2651 reaproveitados), códigos/placeholders validados.
+- Nomes Xls: 2.028 campos com pt (itens 1.005, skills 207, mapas 256,
+  classes 4, conjuntos 8, loja 44, NPCs 119; monstros/missões já em PT),
+  todos dentro da largura fixa em bytes UTF-8.
+- Textos fixos da lib guest: 21 patches no lugar (+11 já iguais em PT),
+  catálogo e array C em `translation/`, aplicados na cópia da lib.
+- Termos HTML coreanos traduzidos (auth integral; live resumido artigo a
+  artigo, documentado no arquivo).
+- Menu PNG: 10 imagens traduzidas. Sprites .pzx: 179 módulos traduzidos
+  em Title/GameUI/PvpUI/TrainingUI/MainUI, reparse validado.
+- Ferramentas: `tools/zt1.py`, `tools/apply_translation.py`,
+  `tools/translate_menu_pngs.py`, `tools/translate_pzx_sprites.py`.
+
+Pendências conhecidas: máscaras de brilho WIN/LOSE do PvpUI mantidas;
+rótulos de 5px abreviados/sem acento; outros .pzx não examinados
+(ComUI/Popup/Dpad, variante de header); ramos coreano/japonês da lib não
+patchados; sobras EN (.dlg, backup, pastas japanese/korean) a remover na
+montagem do APK final. Nada testado em jogo ainda.

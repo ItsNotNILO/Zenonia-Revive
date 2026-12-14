@@ -28,7 +28,7 @@ mais nos Android atuais. Sem sufixos como "Tela Total" ou "Remastered".
 |---|---|
 | Zenonia 1 | **Versão final funcionando** no Poco F6, em PT-BR com acentos, controles originais e som. Análise em `zenonia1-analise.md`. |
 | Zenonia 2 | **Funcionando** no Poco F6 (Android 16): controles originais na tela, som, tradução PT-BR completa. Protótipo 0.31. |
-| Zenonia 3 | **Funcionando**, tradução parcial: diálogos do índice 1137 em diante, nomes de itens/skills/mapas e menu em imagem ainda em inglês. Auditoria em `zenonia3-analise.md`. |
+| Zenonia 3 | **Funcionando**, tradução PT-BR completa aplicada nos assets (diálogos, nomes, menu, sprites, termos); APK final ainda não montado/testado. Detalhes em `zenonia3-analise.md`. |
 
 ## O que foi feito no Zenonia 2
 

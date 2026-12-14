@@ -1,0 +1,112 @@
+{
+  "source": "assets/script/output_dlg.zt1 (Zenonia3_1_mfl5.apk)",
+  "scope": "narração da abertura e títulos de capítulo (índices 2625-2636, 2641-2647, 2650-2651)",
+  "status": "traduzido e validado (códigos !C/!N/!c idênticos ao EN); ainda não aplicado ao APK",
+  "entries": [
+    {
+      "index": 2625,
+      "en": "!C!cFFFF00Chapter 1!N!C!cFFFF00Middle Realm, Midgard.",
+      "pt": "!C!cFFFF00Capítulo 1!N!C!cFFFF00Reino do Meio, Midgard."
+    },
+    {
+      "index": 2626,
+      "en": "!C!cFFFF00Chapter 2.!N!C!cFFFF00Return Home.",
+      "pt": "!C!cFFFF00Capítulo 2.!N!C!cFFFF00Volta para Casa."
+    },
+    {
+      "index": 2627,
+      "en": "!C!cFFFF00Chapter 3.!N!C!cFFFF00Midgard Journey.",
+      "pt": "!C!cFFFF00Capítulo 3.!N!C!cFFFF00Jornada por Midgard."
+    },
+    {
+      "index": 2628,
+      "en": "!C!cFFFF00Chapter 4.!N!C!cFFFF00Mysterious Island.",
+      "pt": "!C!cFFFF00Capítulo 4.!N!C!cFFFF00Ilha Misteriosa."
+    },
+    {
+      "index": 2629,
+      "en": "!C!cFFFF00Chapter 5.!N!C!cFFFF00Memoirs of Sky Lighthouse.",
+      "pt": "!C!cFFFF00Capítulo 5.!N!C!cFFFF00Memórias do Farol do Céu."
+    },
+    {
+      "index": 2630,
+      "en": "!C!cFFFF00Chapter 6.!N!C!cFFFF00Thunderous Destiny.",
+      "pt": "!C!cFFFF00Capítulo 6.!N!C!cFFFF00Destino Trovejante."
+    },
+    {
+      "index": 2631,
+      "en": "!C!cFFFF00Chapter 7.!N!C!cFFFF00Cries from the Cave.",
+      "pt": "!C!cFFFF00Capítulo 7.!N!C!cFFFF00Gritos da Caverna."
+    },
+    {
+      "index": 2632,
+      "en": "!C!cFFFF00Chapter 8.!N!C!cFFFF00Secrets Revealed.",
+      "pt": "!C!cFFFF00Capítulo 8.!N!C!cFFFF00Segredos Revelados."
+    },
+    {
+      "index": 2633,
+      "en": "!C!cFFFF00Chapter 9.!N!C!cFFFF00Father, Regret.",
+      "pt": "!C!cFFFF00Capítulo 9.!N!C!cFFFF00Pai e Arrependimento."
+    },
+    {
+      "index": 2634,
+      "en": "!C!cFFFF00The End.",
+      "pt": "!C!cFFFF00Fim."
+    },
+    {
+      "index": 2635,
+      "en": "!C!cFF7F00Thank you for playing.",
+      "pt": "!C!cFF7F00Obrigado por jogar."
+    },
+    {
+      "index": 2636,
+      "en": "!C!cFFFF00ZENONIA 3: Midgard Story.",
+      "pt": "!C!cFFFF00ZENONIA 3: A História de Midgard."
+    },
+    {
+      "index": 2641,
+      "en": "!CA long time ago,!N!CLower-ranked Kings of the Devil Tribe!N!CBegan a rebellion against the Creator!N!CFor the creation of humans.",
+      "pt": "!CHá muito tempo,!N!CReis inferiores da Tribo Demoníaca!N!CSe rebelaram contra o Criador!N!CPela criação dos humanos."
+    },
+    {
+      "index": 2642,
+      "en": "!CConfrontation between the!N!CDivine Tribe protecting the Creator, and!N!CKings, rulers of the Devil Tribe,!N!CContinued for a hundred years.",
+      "pt": "!CO confronto entre a!N!CTribo Divina, que protege o Criador, e!N!Cos Reis da Tribo Demoníaca,!N!CDurou cem anos."
+    },
+    {
+      "index": 2643,
+      "en": "!CAs time passed by,!N!CThe might of the Devil Tribe!N!CBegan to escalate to the!N!CMiddle realm.",
+      "pt": "!CCom o passar do tempo,!N!CO poder da Tribo Demoníaca!N!CComeçou a se espalhar até o!N!CReino do Meio."
+    },
+    {
+      "index": 2644,
+      "en": "!C!cFFFF00Introduction - Holy War.!N!C!cFFFFFF(Outside Coelraum, Heavenly Realm)",
+      "pt": "!C!cFFFF00Introdução - Guerra Sagrada.!N!C!cFFFFFF(Fora de Coelraum, Reino Celestial)"
+    },
+    {
+      "index": 2645,
+      "en": "!CEnd of the Holy War.!N!NHundred years of conflict...!NEventually, the war broke apart the Heavenly Realm.!NFragments were scattered to the realms below.",
+      "pt": "!CFim da Guerra Sagrada.!N!NCem anos de conflito...!NNo fim, ela despedaçou o Reino Celestial.!NFragmentos se espalharam pelos reinos abaixo."
+    },
+    {
+      "index": 2646,
+      "en": "!CThis event briefly ceased the war.!NBut it failed to halt the growing rage of the Devil Tribe.!N!N...the battle between the two tribes.!NContinue to carry on.!NSomewhere...",
+      "pt": "!CIsso interrompeu a guerra por um tempo.!NMas não conteve a fúria da Tribo Demoníaca.!N!N...a batalha entre as duas tribos.!NContinua até hoje.!NEm algum lugar..."
+    },
+    {
+      "index": 2647,
+      "en": "!C!cFFFF00Prologue - Chael's Childhood.!N!C!cFFFFFF(Square at Town of Iris, Ground Realm a.k.a Earth)",
+      "pt": "!C!cFFFF00Prólogo - A Infância de Chael.!N!C!cFFFFFF(Praça da Cidade de Iris, Reino Terrestre)"
+    },
+    {
+      "index": 2650,
+      "en": "!C!cFF00FFHeavenly Creator...!N!N!C!cFF00FFMay your grace shine through our lives...",
+      "pt": "!C!cFF00FFCriador Celestial...!N!N!C!cFF00FFQue sua graça ilumine nossas vidas..."
+    },
+    {
+      "index": 2651,
+      "en": "!CTime continues to pass by...!N!CHistory has become a legend.!N!CA new chapter begins, now.",
+      "pt": "!CO tempo continua passando...!N!CA história virou lenda.!N!CUm novo capítulo começa agora."
+    }
+  ]
+}
