@@ -171,26 +171,58 @@ no mesmo processo já provado no Zenonia 1 e 2. A parte maior é o item 1
 (diálogos), que é trabalho de tradução em lote com validação de códigos e
 placeholders, igual ao que fizemos nos 3.293 diálogos do Zenonia 2.
 
-## 6. Prólogo/abertura (verificação específica, 2026-12-14)
+## 6. Prólogo/cutscene inicial (correção, 2026-12-14)
 
-O texto do prólogo fica na tabela de diálogos `assets/script/output_dlg.zt1`
-(a mesma dos diálogos da história; o original EN correspondente é
-`assets/script/output_dlg.dlg`). São os primeiros índices da tabela:
-a guerra entre Tribo Divina e Tribo Demoníaca (índices 0–42) e a narração
-da infância do protagonista (índices 43–57, textos centralizados `!C`),
-58 falas no total. **Está em PT-BR**, dentro do trecho já traduzido
-(índices 0–1136), com acentos UTF-8. Evidência, primeiras linhas:
+Correção após prints do usuário da cutscene inicial em inglês
+("A long time ago, Lower-ranked Kings of the Devil Tribe..." e
+"Introduction - Holy War. (Outside Coelraum, Heavenly Realm)"):
 
-- Índice 0: "Tribo Demoníaca impiedosa!!NComo ousam invadir!"
-- Índice 2: "Guardiões da sagrada Tribo Divina!!NLevantem-se e mostrem
-  seus poderes majestosos!"
-- Índice 3: "Ha ha! Está chegando a hora de voltarmos ao Reino Celestial."
-- Índice 50: "!CNos meus tempos de criança...!NEu era fraco e solitário."
-- Índice 51: "!CUm órfão que havia perdido a mãe."
+- Os **diálogos** do prólogo (guerra Tribo Divina x Demoníaca, índices
+  0–42; infância do protagonista, 43–57) estão em **PT-BR** na
+  `assets/script/output_dlg.zt1`, dentro do trecho traduzido (0–1136).
+- Mas a **narração de cutscene/capítulo** fica em índices altos da mesma
+  tabela, no trecho **não traduzido**: 2625–2636 (títulos de capítulo
+  1–9, "The End", "ZENONIA 3: Midgard Story"), 2641–2647 (narração da
+  abertura: "A long time ago...", "Introduction - Holy War",
+  "Prologue - Chael's Childhood" etc.) e 2650–2651. São textos
+  centralizados (`!C`, títulos com `!cFFFF00` amarelo), todos em inglês.
+  É isso que aparece na tela ao iniciar, antes dos diálogos em PT.
 
-O arquivo `assets/menu/opening.pzx` é imagem de fundo da abertura (tiles),
-sem texto de prólogo embutido identificável, e não há texto de prólogo em
-HTML nem nas libs (busca por "prologue/Heavenly Realm/Divine Tribe" só
-achou símbolos internos do QEMU). Portanto o prólogo **não** entra na lista
-do que falta traduzir; o plano da seção 5 permanece como está, com os
-diálogos em inglês começando só no índice 1137.
+### O arquivo output_dlg.dlg
+
+- Formato: idêntico ao payload da `.zt1`, só que **sem compressão**:
+  `u32 count` (3.563) + `u32 offsets[count]` (relativos ao início do
+  arquivo; primeiro offset = 4 + 3563*4 = 14.256) + strings
+  NUL-terminadas. A `.zt1` é esse mesmo payload com cabeçalho
+  `u32 tamanho comprimido` + `u32 tamanho descomprimido` + zlib.
+- Conteúdo: o **original em inglês completo** (3.563 strings, nenhuma
+  vazia). Comparando índice a índice com a `.zt1`: 1.461 strings
+  diferem (as traduzidas) e 2.102 são idênticas (trecho não traduzido
+  + nomes/símbolos). Ou seja, o `.dlg` é a fonte EN de onde a tradução
+  parcial da `.zt1` foi feita.
+- **O jogo não lê o `.dlg` em runtime** (evidência): as libs só
+  referenciam `output_dlg.zt1` (`script/%s`), e o print do usuário
+  mostra "Introduction - **Holy** War", que é o texto da `.zt1`
+  (índice 2644); no `.dlg` o mesmo índice diz "Introduction -
+  **Pegasus** War". Se lesse o `.dlg`, a tela mostraria Pegasus.
+  Portanto o `.dlg` é sobra/fonte de tradução dentro do APK, e a
+  narração em inglês vem da própria `.zt1` nos índices 2625+.
+- Narração x diálogo: não há arquivo separado; narração de
+  cutscene/capítulo são strings da mesma tabela, identificáveis pelo
+  `!C` inicial (45 strings) e títulos `!cFFFF00` (17). Todas em inglês
+  hoje, inclusive as do prólogo (2641–2647, 2650–2651).
+
+### Plano para a narração (e o restante dos diálogos)
+
+1. Traduzir na `.zt1` os índices 1137–3562, priorizando o bloco de
+   narração/capítulos 2625–2651 para a abertura ficar em PT já no
+   primeiro teste. Fonte EN: o próprio `.dlg`, índice a índice.
+2. Reaplicar reconstruindo o payload (`u32 count` + offsets recalculados
+   + strings UTF-8 NUL-terminadas) e recomprimindo como `.zt1`
+   (cabeçalho de tamanhos + zlib), validando round-trip e que count e
+   índices não mudam. Não há limite de tamanho por string além de
+   caber na tela: manter quebras `!N` e centralização `!C`/`!cRRGGBB`
+   exatamente como no original, e conferir linhas longas de narração
+   (4 linhas centralizadas) para não estourar a largura.
+3. Depois de traduzir, remover o `.dlg` EN do APK final (sobra que
+   expõe o trabalho pela metade); ele não é lido em runtime.
