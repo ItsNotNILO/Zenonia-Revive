@@ -90,12 +90,12 @@ coreano no APK final, foram traduzidas e aplicadas nos catálogos em
 2026-12-14. O único coreano restante são os dois marcadores internos de
 missão ("não usado/não definido"), que não aparecem no jogo.
 
-> Nota (2026-12-14): o APK publicado na release voltou a ser o anterior
-> (só o nome trocado para "Zenonia 1 - Rebuild"), porque a versão com as
-> tabelas reconstruídas não instalou no Poco F6 — na montagem o
-> `resources.arsc` foi comprimido, e o Android atual exige esse arquivo
-> sem compressão. A tradução das sobras continua nos catálogos para uma
-> próxima montagem correta.
+> Nota (2026-12-14): uma primeira montagem com as tabelas reconstruídas
+> não instalou no Poco F6 porque o `resources.arsc` foi comprimido, e o
+> Android atual exige esse arquivo sem compressão. A montagem correta
+> (Stored) foi publicada na release v1.0 junto com o patch de 27 fps e a
+> correção das setas do seletor: o coreano restante no APK publicado são
+> só os dois marcadores internos de missão.
 
 ## Round-trip
 

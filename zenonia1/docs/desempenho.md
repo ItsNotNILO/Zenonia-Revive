@@ -12,9 +12,10 @@ Testes no Poco F6 em 2026-12-14 (todos `--sem-sleep-host`, Speed 4):
   das sobras em coreano): bugou o áudio e não deu diferença perceptível
   pro de 27 — subir mais não muda nada.
 
-Candidato completo a 27 fps (setas + 54 traduções, `resources.arsc` sem
-compressão) montado e aguardando a decisão do Danilo de publicar no
-GitHub/release ou deixar o publicado como está. Nada publicado ainda.
+**Publicado em 2026-12-14**: a versão completa a 27 fps (Speed 4, setas do
+seletor corrigidas, 54 traduções das sobras em coreano, `resources.arsc` sem
+compressão) é o `Zenonia1-Rebuild.apk` da release v1.0. Os 30 fps foram
+descartados pelo bug de áudio sem ganho perceptível.
 
 ## Resumo
 
