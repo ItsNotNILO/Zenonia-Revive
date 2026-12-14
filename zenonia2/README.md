@@ -1,6 +1,4 @@
-# Zenonia 2 Android — Poco F6, widescreen, PT-BR
-
-Protótipo local. Nada publicado sem o Danilo mandar.
+# Zenonia 2 - Rebuild
 
 ## Meta
 

@@ -9,6 +9,6 @@ Versão final funcionando nos Android atuais, com tradução PT-BR completa
 - Acentos: codificação substituta na fonte editada do jogo.
 - Save: `Save%d.dat` em `Android/data/com.gamevil.zenonia`.
 
-Análise completa de como o port foi feito: [analise.md](analise.md).
+Análise completa de como o port foi feito: [docs/analise.md](docs/analise.md).
 
 Download do APK pronto: release v1.0 do repositório Zenonia Revive.
