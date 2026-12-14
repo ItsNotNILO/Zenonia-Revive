@@ -22,6 +22,11 @@ os celulares de hoje, daí os nomes:
 
 
 
+## Download
+
+APKs prontos para instalar na [release v1.0](https://github.com/ItsNotNILO/Zenonia-Revive/releases/tag/v1.0):
+Zenonia1-Rebuild.apk, Zenonia2-Rebuild.apk e Zenonia3-Rebuild.apk.
+
 ## Estado de cada jogo
 
 | Jogo | Estado | Tradução PT-BR |
