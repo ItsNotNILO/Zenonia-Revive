@@ -20,7 +20,7 @@ toque, arquivos — para o Android atual.
 
 | Jogo | Estado |
 |---|---|
-| Zenonia 1 | Em análise. Um port existente fecha ao entrar no menu; causa em investigação. |
+| Zenonia 1 | **Versão final funcionando** no Poco F6, em PT-BR com acentos, controles originais e som. Análise em `zenonia1-analise.md`. |
 | Zenonia 2 | **Funcionando** no Poco F6 (Android 16): controles originais na tela, som, tradução PT-BR completa. Protótipo 0.31. |
 | Zenonia 3 | Aguardando o APK original para análise. |
 
