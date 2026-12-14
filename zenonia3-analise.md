@@ -170,3 +170,27 @@ Nada disso exige mexer no wrapper: é troca de assets e patch de strings,
 no mesmo processo já provado no Zenonia 1 e 2. A parte maior é o item 1
 (diálogos), que é trabalho de tradução em lote com validação de códigos e
 placeholders, igual ao que fizemos nos 3.293 diálogos do Zenonia 2.
+
+## 6. Prólogo/abertura (verificação específica, 2026-12-14)
+
+O texto do prólogo fica na tabela de diálogos `assets/script/output_dlg.zt1`
+(a mesma dos diálogos da história; o original EN correspondente é
+`assets/script/output_dlg.dlg`). São os primeiros índices da tabela:
+a guerra entre Tribo Divina e Tribo Demoníaca (índices 0–42) e a narração
+da infância do protagonista (índices 43–57, textos centralizados `!C`),
+58 falas no total. **Está em PT-BR**, dentro do trecho já traduzido
+(índices 0–1136), com acentos UTF-8. Evidência, primeiras linhas:
+
+- Índice 0: "Tribo Demoníaca impiedosa!!NComo ousam invadir!"
+- Índice 2: "Guardiões da sagrada Tribo Divina!!NLevantem-se e mostrem
+  seus poderes majestosos!"
+- Índice 3: "Ha ha! Está chegando a hora de voltarmos ao Reino Celestial."
+- Índice 50: "!CNos meus tempos de criança...!NEu era fraco e solitário."
+- Índice 51: "!CUm órfão que havia perdido a mãe."
+
+O arquivo `assets/menu/opening.pzx` é imagem de fundo da abertura (tiles),
+sem texto de prólogo embutido identificável, e não há texto de prólogo em
+HTML nem nas libs (busca por "prologue/Heavenly Realm/Divine Tribe" só
+achou símbolos internos do QEMU). Portanto o prólogo **não** entra na lista
+do que falta traduzir; o plano da seção 5 permanece como está, com os
+diálogos em inglês começando só no índice 1137.
