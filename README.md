@@ -16,6 +16,12 @@ toque, arquivos — para o Android atual.
 > montar um APK você precisa fornecer o APK original do jogo, que você deve
 > possuir legalmente.
 
+## Nomes
+
+Os jogos são publicados só com o nome do jogo: **Zenonia 1**, **Zenonia 2** e
+**Zenonia 3** (no máximo com "Rebuild" no final, ex.: Zenonia 3 Rebuild).
+Sem sufixos como "Tela Total" ou "Remastered" no nome final.
+
 ## Estado de cada jogo
 
 | Jogo | Estado |
