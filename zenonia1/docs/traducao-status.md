@@ -28,6 +28,23 @@ Códigos de controle (`!N`, `!C`, `!cRRGGBB`) e placeholders (`%d`) são
 preservados como estão. Sobras em coreano ficam em EUC-KR no jogo e
 decodificadas nos catálogos.
 
+## Setas do seletor virando ã/ê (correção preparada, não aplicada)
+
+Efeito colateral da codificação substituta: as setas hardcoded do
+seletor usam `<` e `>`, que na fonte editada desenham ã e ê ("ã Paladino
+ê", "Sound ã 4 ê" — prints do Danilo em 2026-12-14). Correção preparada
+em `tools/patch_setas.py`, validada byte a byte contra a lib do APK
+final e contra a do APK de teste de 25 fps, ainda **não** aplicada em
+nenhum APK publicado/teste:
+
+- Lib: `<`/`>` → `[`/`]` só nas 6 strings de seletor/seta do guest
+  (10 bytes no total); os `<`/`>` que são ã/ê nos textos ficam intactos.
+- Fontes: glifos de `[` e `]` redesenhados como setas (chevrons) nas
+  duas fontes 5x11. Sem isso, o seletor fica com colchetes.
+- Efeito colateral: os 14 textos dos catálogos com colchetes
+  ("[lv16] Desafiante", "[bip...]", "[%s] Obtido") passam a mostrar
+  <lv16>, <bip...>, <%s>.
+
 ## Contagens
 
 ### GST — `assets/data/Str*.zt1` (`catalog-gst.json`)

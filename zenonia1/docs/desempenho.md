@@ -1,8 +1,11 @@
 # Zenonia 1 - Rebuild — desempenho / fps
 
 Análise estática (sem executar o APK) de por que o jogo roda lento no Poco F6
-e o que dá pra ajustar. Ferramenta de patch: `tools/patch_desempenho.py`
-(nenhum APK novo montado ainda).
+e o que dá pra ajustar. Ferramenta de patch: `tools/patch_desempenho.py`.
+APK de teste com `--sem-sleep-host --fps-base 10` entregue ao Danilo em
+2026-12-14 (`Zenonia1-Rebuild-25fps-teste.apk`, instala por cima mantendo
+o save); aguardando o veredito dele — se ficar bom, atualiza o publicado,
+se ficar ruim, deixa pra lá. Nada publicado ainda.
 
 ## Resumo
 
