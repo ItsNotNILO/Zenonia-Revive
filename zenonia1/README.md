@@ -1,0 +1,14 @@
+# Zenonia 1 - Rebuild
+
+Versão final funcionando nos Android atuais, com tradução PT-BR completa
+(com acentos), controles originais e som.
+
+- Pacote: `com.gamevil.zenonia` 1.6.6, arm64, Android 4.4 ou mais novo.
+- Como funciona: wrapper arm64 executando o código ARM32 do jogo por
+  emulação (Unicorn), com a camada Java original do jogo.
+- Acentos: codificação substituta na fonte editada do jogo.
+- Save: `Save%d.dat` em `Android/data/com.gamevil.zenonia`.
+
+Análise completa de como o port foi feito: [analise.md](analise.md).
+
+Download do APK pronto: release v1.0 do repositório Zenonia Revive.

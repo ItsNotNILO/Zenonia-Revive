@@ -35,7 +35,7 @@ Zenonia1-Rebuild.apk, Zenonia2-Rebuild.apk e Zenonia3-Rebuild.apk.
 | **Zenonia 2 - Rebuild** | Funcionando no Poco F6 (Android 16): controles originais na tela, som, save. Build atual 0.32. | Completa (diálogos, menus, itens, botões desenhados); a versão atual roda sem acentos — ver "Limitações conhecidas". |
 | **Zenonia 3 - Rebuild** | Funcionando; tradução completa aplicada e APK montado e testado. | Completa, com acentos (UTF-8): diálogos, cutscene de abertura, nomes, menu em imagem, sprites e termos. |
 
-Análises técnicas de cada port: [`zenonia1-analise.md`](zenonia1-analise.md)
+Análises técnicas de cada port: [`zenonia1/analise.md`](zenonia1/analise.md)
 e [`zenonia3-analise.md`](zenonia3-analise.md). Documentação do Zenonia 2 em
 [`zenonia2/docs/`](zenonia2/docs/).
 
@@ -87,7 +87,7 @@ Wrapper arm64 com Unicorn executando o código ARM32 embutido, camada Java
 original do jogo, controles originais completos (d-pad, selecionar,
 cancelar, menu, mapa, slot rápido, pular), som e save. Tradução PT-BR com
 acentos usando codificação substituta + fonte editada. Detalhes na
-[análise](zenonia1-analise.md).
+[análise](zenonia1/analise.md).
 
 ### Zenonia 2 - Rebuild
 
@@ -201,7 +201,7 @@ do APK original e geram os assets traduzidos para remontar o APK).
 
 ```
 README.md               este arquivo
-zenonia1-analise.md     análise técnica do Zenonia 1 - Rebuild
+zenonia1/analise.md     análise técnica do Zenonia 1 - Rebuild
 zenonia3-analise.md     análise + auditoria de tradução do Zenonia 3
 zenonia2/
   android/              código do wrapper (Java + C++/JNI)
