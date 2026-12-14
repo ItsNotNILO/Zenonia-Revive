@@ -1,0 +1,6 @@
+build/
+.venv/
+third_party/
+*.apk
+*.vpk
+__pycache__/

@@ -1,0 +1,1130 @@
+[
+ {
+  "index": 0,
+  "pt": "Todo o mal deve ser destruído..."
+ },
+ {
+  "index": 1,
+  "pt": "Volte para as profundezas do inferno!"
+ },
+ {
+  "index": 2,
+  "pt": "!cCC0000Argh..."
+ },
+ {
+  "index": 3,
+  "pt": "!cCC0000Este não será o fim!"
+ },
+ {
+  "index": 4,
+  "pt": "!cCC0000Não!"
+ },
+ {
+  "index": 5,
+  "pt": "!CReinando numa era de maldade, Ladon trouxe trevas e desespero à terra, mas um garoto chamado Regret surgiu e usou poderes místicos para selar o monarca tirano.!N!NOs humanos decidiram eleger quatro guerreiros para proteger o selo.!N!NEles começaram a reescrever a história restaurando a nação devastada. Começaram designando Deva como a nova capital.!N!NO povo de Deva os aceitou como seus heróis.\r"
+ },
+ {
+  "index": 6,
+  "pt": "!CNo entanto, os tempos de paz não duraram muito. Com o passar do tempo, as pessoas se encheram de ganância e, mais uma vez, o mundo mergulhou no caos.!N!NComo resultado, o mal se espalhou pelo mundo mortal. Esse mal foi criado por uma pequena brecha entre o mundo humano e o mundo dos demônios."
+ },
+ {
+  "index": 7,
+  "pt": "!COs deuses purificaram o mundo durante a \"Noite Sagrada\".!N!NFolhas da Árvore da Vida caíram no chão. As memórias das pessoas desapareceram quando as folhas tocaram o chão.!N!NAs memórias perdidas...!N!NSó os deuses sabem o que vem pela frente..."
+ },
+ {
+  "index": 9,
+  "pt": "!C!cFFFF00Masmorra do Castelo de Deva"
+ },
+ {
+  "index": 10,
+  "pt": "menu/opening.pzx"
+ },
+ {
+  "index": 11,
+  "pt": "!cCC0000As gemas..."
+ },
+ {
+  "index": 12,
+  "pt": "!cCC0000Encontrem as gemas!"
+ },
+ {
+  "index": 13,
+  "pt": "!cCC0000Isso só pode ser feito com o poder das gemas."
+ },
+ {
+  "index": 14,
+  "pt": "Encontrem-nas antes deles."
+ },
+ {
+  "index": 15,
+  "pt": "!cCC0000Encontrem-nas antes deles."
+ },
+ {
+  "index": 16,
+  "pt": "..."
+ },
+ {
+  "index": 17,
+  "pt": "Argh... Não estou me sentindo bem."
+ },
+ {
+  "index": 18,
+  "pt": "Ei, você acordou?"
+ },
+ {
+  "index": 19,
+  "pt": "Onde estou?"
+ },
+ {
+  "index": 20,
+  "pt": "Esta é a masmorra do Castelo de Deva."
+ },
+ {
+  "index": 21,
+  "pt": "Quem é você?"
+ },
+ {
+  "index": 22,
+  "pt": "Precisamos nos conhecer.!NVamos cooperar, porque temos que escapar esta noite!"
+ },
+ {
+  "index": 23,
+  "pt": "Daza."
+ },
+ {
+  "index": 24,
+  "pt": "Argh!!"
+ },
+ {
+  "index": 25,
+  "pt": "Que barulho é esse?"
+ },
+ {
+  "index": 26,
+  "pt": "Parece o grito de uma fera."
+ },
+ {
+  "index": 27,
+  "pt": "É... Este lugar me dá arrepios."
+ },
+ {
+  "index": 28,
+  "pt": "Aliás, eu sou Morpice."
+ },
+ {
+  "index": 29,
+  "pt": "E eu sou Ecne.!NGarotos, podem me chamar de \"mana\"!"
+ },
+ {
+  "index": 30,
+  "pt": "Garoto?!!NMeu nome é Lu, muito obrigado."
+ },
+ {
+  "index": 31,
+  "pt": "Ah, que fofo..."
+ },
+ {
+  "index": 32,
+  "pt": "Mas você não falou em escapar antes?"
+ },
+ {
+  "index": 33,
+  "pt": "Sim, esta noite vamos sair daqui."
+ },
+ {
+  "index": 34,
+  "pt": "Tenho coisas melhores para fazer do que ficar aqui!"
+ },
+ {
+  "index": 35,
+  "pt": "Acho melhor agirmos ao amanhecer.!NVamos descansar até lá."
+ },
+ {
+  "index": 36,
+  "pt": "Estão prontos?!NPrestem muita atenção a partir de agora."
+ },
+ {
+  "index": 37,
+  "pt": "Pronta, mana!"
+ },
+ {
+  "index": 38,
+  "pt": "..."
+ },
+ {
+  "index": 39,
+  "pt": "Que diabos?!!NOs portões estão abertos."
+ },
+ {
+  "index": 40,
+  "pt": "Abertos?!"
+ },
+ {
+  "index": 41,
+  "pt": "Os guardas devem ter cometido um erro."
+ },
+ {
+  "index": 42,
+  "pt": "Uau! Deve ser nosso dia de sorte!"
+ },
+ {
+  "index": 43,
+  "pt": "!cCCCCFFFalem baixo.!NTemos que ficar quietos a partir de agora."
+ },
+ {
+  "index": 44,
+  "pt": "!cCCCCFFEstá bem, Morpice."
+ },
+ {
+  "index": 45,
+  "pt": "!cCCCCFFVocês esperem aqui.!NVou dar uma olhada no lugar."
+ },
+ {
+  "index": 46,
+  "pt": "Podem sair agora."
+ },
+ {
+  "index": 47,
+  "pt": "Vamos depressa. Não temos muito tempo."
+ },
+ {
+  "index": 48,
+  "pt": "Ecne.!NTem alguém dentro desta cela."
+ },
+ {
+  "index": 49,
+  "pt": "Ele não parece muito amigável.!NO que devemos fazer?"
+ },
+ {
+  "index": 50,
+  "pt": "Não podemos demorar mais.!NVamos sair daqui."
+ },
+ {
+  "index": 51,
+  "pt": "Ainda acho que devíamos pelo menos falar com ele."
+ },
+ {
+  "index": 52,
+  "pt": "Esta masmorra é conhecida por seus prisioneiros perigosos.!NAcho melhor continuarmos andando."
+ },
+ {
+  "index": 53,
+  "pt": "Acho que a Ecne está certa.!NTalvez devêssemos falar com ele."
+ },
+ {
+  "index": 54,
+  "pt": "Obrigado."
+ },
+ {
+  "index": 55,
+  "pt": "O que é aquilo na cabeça dele?!"
+ },
+ {
+  "index": 56,
+  "pt": "Um chifre?"
+ },
+ {
+  "index": 57,
+  "pt": "Ele parece membro da Tribo Minotauro.!NAchei que todos tivessem sido exterminados."
+ },
+ {
+  "index": 58,
+  "pt": "Tribo Minotauro?!"
+ },
+ {
+  "index": 59,
+  "pt": "Meio humanos e meio animais.!NSão muito poderosos."
+ },
+ {
+  "index": 60,
+  "pt": "Apesar da aparência, ouvi dizer que eram uma tribo gentil."
+ },
+ {
+  "index": 61,
+  "pt": "Desculpe se te ofendi.!NSó fiquei um pouco surpresa."
+ },
+ {
+  "index": 62,
+  "pt": "Costumo causar uma forte primeira impressão.!NEntendo perfeitamente."
+ },
+ {
+  "index": 63,
+  "pt": "Estamos ficando sem tempo.!NVamos deixar a conversa para depois."
+ },
+ {
+  "index": 64,
+  "pt": "Todos, me sigam!"
+ },
+ {
+  "index": 65,
+  "pt": "Para onde vamos daqui?"
+ },
+ {
+  "index": 66,
+  "pt": "Pensando em quando fui trazido para cá..."
+ },
+ {
+  "index": 67,
+  "pt": "É para o norte.!NVamos para o norte!"
+ },
+ {
+  "index": 68,
+  "pt": "O que devemos fazer?!!NO lugar está cheio de guardas."
+ },
+ {
+  "index": 69,
+  "pt": "Teremos que nos livrar deles!"
+ },
+ {
+  "index": 70,
+  "pt": "Eu vou na frente."
+ },
+ {
+  "index": 71,
+  "pt": "Fugitivos!!!NDepressa, chamem reforços!"
+ },
+ {
+  "index": 72,
+  "pt": "Fomos descobertos!!!NE agora, o que fazemos?"
+ },
+ {
+  "index": 73,
+  "pt": "Parem de fazer perguntas!!!NLutar é nossa única opção!"
+ },
+ {
+  "index": 74,
+  "pt": "Se ficarmos juntos, eles nos encontrarão mais facilmente.!NDevemos nos separar e nos encontrar na saída."
+ },
+ {
+  "index": 75,
+  "pt": "Ah! Boa ideia.!NTenham cuidado e fiquem de olho!"
+ },
+ {
+  "index": 76,
+  "pt": "Boa sorte a todos!"
+ },
+ {
+  "index": 77,
+  "pt": "Onde estão os outros?!!NDevo ser o primeiro a chegar aqui."
+ },
+ {
+  "index": 78,
+  "pt": "Vocês estão todos a salvo!"
+ },
+ {
+  "index": 79,
+  "pt": "Foi moleza.!NNem suei!"
+ },
+ {
+  "index": 80,
+  "pt": "Tenham cautela.!NÉ cedo demais para baixar a guarda!"
+ },
+ {
+  "index": 81,
+  "pt": "Está bem! Entendi.!NVocê é tão sério...!NVamos fugir desta região!"
+ },
+ {
+  "index": 82,
+  "pt": "De onde eles vieram?!!NDeve ter sido uma armadilha!"
+ },
+ {
+  "index": 83,
+  "pt": "Estamos cercados."
+ },
+ {
+  "index": 84,
+  "pt": "São eles que tentaram escapar?"
+ },
+ {
+  "index": 85,
+  "pt": "Sim, senhor."
+ },
+ {
+  "index": 86,
+  "pt": "Durante a fuga, eles feriram alguns soldados..."
+ },
+ {
+  "index": 87,
+  "pt": "Eles feriram meus homens?!"
+ },
+ {
+  "index": 88,
+  "pt": "Vou cortar o tendão de Aquiles deles, e eles passarão o resto da vida na masmorra."
+ },
+ {
+  "index": 89,
+  "pt": "Guardas!! Levem-nos imediatamente..."
+ },
+ {
+  "index": 90,
+  "pt": "Sim, senhor!"
+ },
+ {
+  "index": 91,
+  "pt": "Que confusão é essa?"
+ },
+ {
+  "index": 92,
+  "pt": "Houve uma tentativa de fuga na noite passada, e esses fugitivos feriram nossos guardas."
+ },
+ {
+  "index": 93,
+  "pt": "Uma tentativa de fuga?"
+ },
+ {
+  "index": 94,
+  "pt": "São eles?"
+ },
+ {
+  "index": 95,
+  "pt": "Eles são tão jovens."
+ },
+ {
+  "index": 96,
+  "pt": "Eles me parecem bem inofensivos..."
+ },
+ {
+  "index": 97,
+  "pt": "Eles têm olhos misteriosos.!NTodos parecem possuir algum tipo de poder."
+ },
+ {
+  "index": 98,
+  "pt": "Não entendo o que você vê neles."
+ },
+ {
+  "index": 99,
+  "pt": "Eles cometeram traição ao tentar escapar."
+ },
+ {
+  "index": 100,
+  "pt": "Também feriram os Guardas Reais ao atacá-los brutalmente."
+ },
+ {
+  "index": 101,
+  "pt": "Eles parecem estar numa situação inevitável."
+ },
+ {
+  "index": 102,
+  "pt": "Ah! Talvez sejam eles!"
+ },
+ {
+  "index": 103,
+  "pt": "???"
+ },
+ {
+  "index": 104,
+  "pt": "Sonhei com isso há alguns dias.!NEles podem ser os quatro guerreiros daquele sonho."
+ },
+ {
+  "index": 105,
+  "pt": "Acho que você ainda está sonhando."
+ },
+ {
+  "index": 106,
+  "pt": "Do que você está falando?!!NQue quatro guerreiros?!"
+ },
+ {
+  "index": 107,
+  "pt": "Os quatro guerreiros que encontrarão as gemas!!!NEle me disse antes...!NQue nos encontraríamos num futuro próximo."
+ },
+ {
+  "index": 108,
+  "pt": "Gemas?!!NDo que você está tagarelando?"
+ },
+ {
+  "index": 109,
+  "pt": "Vocês não se lembram da noite sagrada?!!NA noite em que as folhas caíram da Árvore da Vida."
+ },
+ {
+  "index": 110,
+  "pt": "Essa é a noite que levou minhas memórias preciosas..."
+ },
+ {
+  "index": 111,
+  "pt": "Não só as suas, mas as memórias de todos.!NAs folhas não foram as únicas coisas que caíram.!NNaquela noite, as lágrimas da deusa também caíram.!NAs lágrimas se cristalizaram em gemas."
+ },
+ {
+  "index": 112,
+  "pt": "Não entendo muito bem."
+ },
+ {
+  "index": 113,
+  "pt": "Descobriu-se que elas carregavam poderes especiais, o poder dos criadores.!NNa verdade, quando as quatro gemas se combinarem,!Num grande poder será liberado.!NIsso nos ajudará a restaurar nossas memórias."
+ },
+ {
+  "index": 114,
+  "pt": "É por isso que enviamos muitas equipes expedicionárias."
+ },
+ {
+  "index": 115,
+  "pt": "Temos que encontrar as gemas para restaurar as memórias perdidas, mas não tivemos sucesso."
+ },
+ {
+  "index": 116,
+  "pt": "Vocês aceitam o desafio?!!NNão será fácil, mas vocês são os escolhidos."
+ },
+ {
+  "index": 117,
+  "pt": "É a única maneira de recuperar nossas memórias perdidas.!NO destino da humanidade repousa sobre os poderes de vocês."
+ },
+ {
+  "index": 118,
+  "pt": "Hmm..."
+ },
+ {
+  "index": 119,
+  "pt": "Mas, Chefe!!!NNem sabemos se eles são competentes!"
+ },
+ {
+  "index": 120,
+  "pt": "Quer uma demonstração de fogos de artifício?!"
+ },
+ {
+  "index": 121,
+  "pt": "Seu pirralho arrogante!!"
+ },
+ {
+  "index": 122,
+  "pt": "Todos se acalmem!!!NSinto que vocês são mais do que capazes."
+ },
+ {
+  "index": 123,
+  "pt": "Por que temos que fazer isso?!!NNão ganhamos nada com isso!"
+ },
+ {
+  "index": 124,
+  "pt": "Como ousa falar assim!!!NChefe, acho que o senhor cometeu um erro.!NNão pode confiar a eles uma tarefa tão importante.!NOs Cavaleiros Reais recuperarão as gemas a qualquer custo!"
+ },
+ {
+  "index": 125,
+  "pt": "Amos, acalme-se.!NOs Cavaleiros Reais são necessários para defender a cidade dos monstros.!NSe me trouxerem as gemas, realizarei o desejo de cada um de vocês.\r"
+ },
+ {
+  "index": 126,
+  "pt": "Qualquer desejo?"
+ },
+ {
+  "index": 127,
+  "pt": "As gemas contêm poder infinito.!NRealizarei um desejo de cada um de vocês.!NTêm a minha palavra."
+ },
+ {
+  "index": 128,
+  "pt": "Agora sim, é disso que estou falando!!!NSe recusarmos, ficaremos presos para sempre.!NNão temos escolha. Estou dentro!!!NE você? Morpice?"
+ },
+ {
+  "index": 129,
+  "pt": "Não tenho um bom pressentimento sobre isso.!NMas, como você disse, não temos escolha."
+ },
+ {
+  "index": 130,
+  "pt": "Lu, e você?"
+ },
+ {
+  "index": 131,
+  "pt": "Está bem! Estou dentro!!!!NMas só por causa desse desejo!!!NQuero resgatar meu avô!"
+ },
+ {
+  "index": 132,
+  "pt": "Se é assim, também estou dentro.!NParece que estamos prontos para ir."
+ },
+ {
+  "index": 133,
+  "pt": "Hmm..."
+ },
+ {
+  "index": 134,
+  "pt": "Suas decisões são muito apreciadas.!NVocês podem voltar à cidade para se preparar.!NDepois, procurem Karin no Castelo de Deva.!NQue os deuses estejam com vocês."
+ },
+ {
+  "index": 135,
+  "pt": "Entendido. Vamos indo..."
+ },
+ {
+  "index": 136,
+  "pt": "Caramba! Por que tanta pressa?!!NBem, então vamos todos nos preparar e nos encontrar no Castelo de Deva!"
+ },
+ {
+  "index": 137,
+  "pt": "Está bem, até mais, Daza!"
+ },
+ {
+  "index": 138,
+  "pt": "..."
+ },
+ {
+  "index": 139,
+  "pt": "!cCCCCFFEle disse para procurar Karin...!NOnde ele poderia estar?"
+ },
+ {
+  "index": 140,
+  "pt": "Ahá! Você deve ser !cFFFF00%s!cFFFFFF!!!NZavkiel me contou tudo sobre você."
+ },
+ {
+  "index": 141,
+  "pt": "!cCCCCFFEle nunca mencionou como ele era jovem..."
+ },
+ {
+  "index": 142,
+  "pt": "!cCCCCFFEle nunca me disse que ela era uma garota!"
+ },
+ {
+  "index": 143,
+  "pt": "!cCCCCFFEle parece muito frio."
+ },
+ {
+  "index": 144,
+  "pt": "!cCCCCFFMeu Deus! Que cara feia!"
+ },
+ {
+  "index": 145,
+  "pt": "Não se preocupe com isso...!N!cCCCCFFNão acredito que o Chefe deu a uma criança uma tarefa tão importante."
+ },
+ {
+  "index": 146,
+  "pt": "Onde estão os outros?!!NAinda não chegaram? Vamos esperar por eles."
+ },
+ {
+  "index": 147,
+  "pt": "!cCCCCFF*Ronco ronco*"
+ },
+ {
+  "index": 148,
+  "pt": "Você não comeu?"
+ },
+ {
+  "index": 149,
+  "pt": "Não."
+ },
+ {
+  "index": 150,
+  "pt": "Devia ter me dito. Coma um pouco disto primeiro!"
+ },
+ {
+  "index": 151,
+  "pt": "Você devia estar com fome! !NConsegue ver o medidor de SP cheio na parte inferior?"
+ },
+ {
+  "index": 152,
+  "pt": "Se seu medidor estiver vazio, você não pode fazer nada.!NVocê precisa de força para lutar.!NE se estiver com fome, seu SP diminuirá."
+ },
+ {
+  "index": 153,
+  "pt": "Obrigado por isso! Já me sinto bem melhor!"
+ },
+ {
+  "index": 154,
+  "pt": "Como se eu não soubesse! Que exibido..."
+ },
+ {
+  "index": 155,
+  "pt": "Está bem, entendi!"
+ },
+ {
+  "index": 156,
+  "pt": "..."
+ },
+ {
+  "index": 157,
+  "pt": "Seus amigos estão muito atrasados, !cFFFF00%s!cFFFFFF."
+ },
+ {
+  "index": 158,
+  "pt": "..."
+ },
+ {
+  "index": 159,
+  "pt": "Ah! Quase esqueci!NEstes precisam ser entregues agora mesmo!!"
+ },
+ {
+  "index": 160,
+  "pt": "O que são?"
+ },
+ {
+  "index": 161,
+  "pt": "Hum... São..."
+ },
+ {
+  "index": 162,
+  "pt": "Qual é o problema?!!NFicarei feliz em ajudar se você me disser."
+ },
+ {
+  "index": 163,
+  "pt": "Você deve estar brincando! !NNão estou aqui para fazer suas tarefas."
+ },
+ {
+  "index": 164,
+  "pt": "Vamos lá...!NConte-me sobre eles."
+ },
+ {
+  "index": 165,
+  "pt": "..."
+ },
+ {
+  "index": 166,
+  "pt": "Está bem.!NVocê pode entregar este ferro para Lindaman?"
+ },
+ {
+  "index": 167,
+  "pt": "Lindaman?"
+ },
+ {
+  "index": 168,
+  "pt": "Lindaman é o Capitão Comandante do Castelo de Deva.!NEncontre-o na ferraria na parte oeste da cidade."
+ },
+ {
+  "index": 169,
+  "pt": "Ele estará esperando ansiosamente.!NPor favor, apresse-se!"
+ },
+ {
+  "index": 170,
+  "pt": "Sei que é um pouco pesado.!NVocê também ficará mais lento quando sua bolsa estiver sobrecarregada."
+ },
+ {
+  "index": 171,
+  "pt": "Cada minuto é vital! !NCorra para o ferreiro no lado oeste da cidade."
+ },
+ {
+  "index": 172,
+  "pt": "!cCCCCFFÉ pesado..."
+ },
+ {
+  "index": 173,
+  "pt": "Um monstro!?"
+ },
+ {
+  "index": 174,
+  "pt": "Relaxe."
+ },
+ {
+  "index": 175,
+  "pt": "!cCCCCFFIsto é tão pesado."
+ },
+ {
+  "index": 176,
+  "pt": "Quem é você?"
+ },
+ {
+  "index": 177,
+  "pt": "Eu sou..."
+ },
+ {
+  "index": 178,
+  "pt": "Karin me enviou para entregar este ferro."
+ },
+ {
+  "index": 179,
+  "pt": "Ah, o ferro do palácio real finalmente chegou.!NAmos pediu uma espada nova para hoje.!NPode colocá-lo aqui."
+ },
+ {
+  "index": 180,
+  "pt": "Argh..."
+ },
+ {
+  "index": 181,
+  "pt": "Seu movimento fica mais lento pelo peso excessivo.!NAcesse seu inventário pelo menu Equipar.!NDestrua equipamentos indesejados para reduzir o peso.!NAlém disso, use este presente para reparar equipamentos danificados.!NSó deve ser usado numa emergência."
+ },
+ {
+  "index": 182,
+  "pt": "Meu Deus!"
+ },
+ {
+  "index": 183,
+  "pt": "??"
+ },
+ {
+  "index": 184,
+  "pt": "Não há ferro suficiente!!!N Minha família será morta se eu não fizer uma espada nova hoje."
+ },
+ {
+  "index": 185,
+  "pt": "Tenho certeza de que você encontrará um jeito.!NBem, vou indo.."
+ },
+ {
+  "index": 186,
+  "pt": "Espere! Você pode cavar três ferros na Floresta das Fadas perto do Castelo de Deva?!!NAs vidas da minha família dependem disso!"
+ },
+ {
+  "index": 187,
+  "pt": "Hmm..."
+ },
+ {
+  "index": 188,
+  "pt": "Cave três ferros na Floresta das Fadas."
+ },
+ {
+  "index": 189,
+  "pt": "Faça você mesmo se é tão importante..."
+ },
+ {
+  "index": 190,
+  "pt": "Não fale assim!!!NOs monstros agora estão invadindo os arredores.!NEstamos todos com muito medo de sair sozinhos."
+ },
+ {
+  "index": 191,
+  "pt": "Mas meus amigos estão esperando por mim..."
+ },
+ {
+  "index": 192,
+  "pt": "Em troca, darei a você as economias de toda a minha vida.!NPor favor, ajude-me..."
+ },
+ {
+  "index": 193,
+  "pt": "Economias de uma vida?! Só preciso de códigos de cartão-presente.!NPreciso de mais jogos no meu aparelho.!NVoltarei num piscar de olhos! Viva!"
+ },
+ {
+  "index": 194,
+  "pt": "Economias de uma vida?! Só preciso de códigos de cartão-presente.!NPreciso de mais jogos no meu aparelho.!NVoltarei num piscar de olhos!"
+ },
+ {
+  "index": 195,
+  "pt": "Obrigado.!NPor favor, aceite esta enxada."
+ },
+ {
+  "index": 196,
+  "pt": "Há cristais brilhantes na Floresta das Fadas.!NVocê pode encontrar ferro quando cavar os cristais.!NNem todos têm ferro, então cave por aí."
+ },
+ {
+  "index": 197,
+  "pt": "Entendi."
+ },
+ {
+  "index": 198,
+  "pt": "Não deve ser tão difícil.!NSe a enxada for destruída, compre uma nova na loja de itens."
+ },
+ {
+  "index": 199,
+  "pt": "As vidas da minha família estão em suas mãos.!NPor favor, apresse-se!!"
+ },
+ {
+  "index": 200,
+  "pt": "Ah!! É isso??"
+ },
+ {
+  "index": 201,
+  "pt": "Ahá! Os cristais!!"
+ },
+ {
+  "index": 202,
+  "pt": "Aqui estão eles!"
+ },
+ {
+  "index": 203,
+  "pt": "!!"
+ },
+ {
+  "index": 204,
+  "pt": "Aqui está o ferro!"
+ },
+ {
+  "index": 205,
+  "pt": "Uau! Obrigado.!NAgora posso terminar de fazer a espada."
+ },
+ {
+  "index": 206,
+  "pt": "Espere! Não é muito, mas pegue isto.!NÉ um portal para transferi-lo entre cidades.!NÉ muito raro."
+ },
+ {
+  "index": 207,
+  "pt": "Ah, quase esqueci!!!NEnquanto você estava fora, Karin disse que Amos está procurando por você."
+ },
+ {
+  "index": 208,
+  "pt": "Amos?!"
+ },
+ {
+  "index": 209,
+  "pt": "Você deve encontrá-lo ao norte do Castelo de Deva."
+ },
+ {
+  "index": 210,
+  "pt": "Por que você está tão atrasado?"
+ },
+ {
+  "index": 211,
+  "pt": "Bem, a questão é..."
+ },
+ {
+  "index": 212,
+  "pt": "Por que o Chefe escolheu uma criança para esta missão importante?"
+ },
+ {
+  "index": 213,
+  "pt": "Onde estão meus amigos?"
+ },
+ {
+  "index": 214,
+  "pt": "Você acha que eles esperariam todo esse tempo por você?!!NOs outros já partiram."
+ },
+ {
+  "index": 215,
+  "pt": "Bem, então é melhor eu ir..."
+ },
+ {
+  "index": 216,
+  "pt": "O quê? Eles partiram sem mim?!!NArgh! Preciso ir."
+ },
+ {
+  "index": 217,
+  "pt": "Entendo...!NEntão também devo ir."
+ },
+ {
+  "index": 218,
+  "pt": "..."
+ },
+ {
+  "index": 219,
+  "pt": "Ei! Para onde você vai?"
+ },
+ {
+  "index": 220,
+  "pt": "Dã?! Talvez seguir meus amigos?"
+ },
+ {
+  "index": 221,
+  "pt": "Recebi ordens do Chefe, então estou deixando você ir.!NMas de todos no grupo...!NGah, não sei por que ele escolheu você."
+ },
+ {
+  "index": 222,
+  "pt": "..."
+ },
+ {
+  "index": 223,
+  "pt": "!cCCCCFFIsso é porque você ainda não me viu em ação..."
+ },
+ {
+  "index": 224,
+  "pt": "!cCCCCFFTalvez seja pela minha beleza? KKK"
+ },
+ {
+  "index": 225,
+  "pt": "!cCCCCFFEssa é a sua opinião."
+ },
+ {
+  "index": 226,
+  "pt": "!cCCCCFFPreciso de uma repaginada, deve ser este chifre..."
+ },
+ {
+  "index": 227,
+  "pt": "Muito bem! Vamos ver o quão bom você é.!NSe passar neste teste, não impedirei você de encontrar as gemas!"
+ },
+ {
+  "index": 228,
+  "pt": "..."
+ },
+ {
+  "index": 229,
+  "pt": "Vá para a Floresta de Deva e verá ursos grandes.!NSão conhecidos como mukaka, e se tornaram ferozes.!NAs pessoas estão preocupadas que eles possam entrar no castelo.!NNão volte até ter matado 15 mukakas."
+ },
+ {
+  "index": 230,
+  "pt": "Mukakas! Sem problemas.!NVocê verá meus poderes então."
+ },
+ {
+  "index": 231,
+  "pt": "!cCCCCFFUrsos?!.!cFFFFFF!NIsto será moleza."
+ },
+ {
+  "index": 232,
+  "pt": "!cCCCCFFComo quiser.!cFFFFFF!NVou mostrar do que sou capaz."
+ },
+ {
+  "index": 233,
+  "pt": "Está bem..."
+ },
+ {
+  "index": 234,
+  "pt": "Ei!!!NVocê parece um pouco assustado?"
+ },
+ {
+  "index": 235,
+  "pt": "Não gosto dessa atitude nem do tom de voz.!NOs mukakas ficaram ferozes ultimamente.!NNão há como aquele novato matá-los."
+ },
+ {
+  "index": 236,
+  "pt": "Voltei com os mukakas. Quem é o novato agora?!"
+ },
+ {
+  "index": 237,
+  "pt": "Você não disse que eles eram ferozes?!!NFoi como dar um passeio no parque."
+ },
+ {
+  "index": 238,
+  "pt": "Pronto, foi um massacre."
+ },
+ {
+  "index": 239,
+  "pt": "Voltei, e desta vez, com mais atitude."
+ },
+ {
+  "index": 240,
+  "pt": "O-o quê??!NQuer dizer que você matou aqueles mukakas?"
+ },
+ {
+  "index": 241,
+  "pt": "Hmm..."
+ },
+ {
+  "index": 242,
+  "pt": "!cCCCCFFEste novato é melhor do que eu pensava..."
+ },
+ {
+  "index": 243,
+  "pt": "!cCCCCFFNão pode ser...!NDeve ter sido seu dia de sorte.!cFFFFFF!NNão fique convencido."
+ },
+ {
+  "index": 244,
+  "pt": "Agora posso voltar para me juntar aos meus amigos?"
+ },
+ {
+  "index": 245,
+  "pt": "Agora, diga-me para onde eles foram."
+ },
+ {
+  "index": 246,
+  "pt": "Agora, diga-me para onde eles foram."
+ },
+ {
+  "index": 247,
+  "pt": "Onde estão os outros?"
+ },
+ {
+  "index": 248,
+  "pt": "Zavkiel ordenou que eles procurassem Monica, uma anciã muito sábia de Iris.!NEla oferecerá informações valiosas."
+ },
+ {
+  "index": 249,
+  "pt": "Cidade de Iris?"
+ },
+ {
+  "index": 250,
+  "pt": "Eu sabia!!!NNão havia como você ter ouvido falar daquela cidade.!NÉ uma cidade de fadas dentro da Floresta das Fadas."
+ },
+ {
+  "index": 251,
+  "pt": "Cidade das fadas!?"
+ },
+ {
+  "index": 252,
+  "pt": "Até recentemente, eu só tinha ouvido falar pelas lendas.!NHouve algumas pessoas que alegaram ter visto fadas, mas faltavam provas."
+ },
+ {
+  "index": 253,
+  "pt": "É lá que estão as gemas?"
+ },
+ {
+  "index": 254,
+  "pt": "Monica sentiu uma força incomum.!NEla entrou em contato com o Chefe dos Guardiões pedindo ajuda.!NÉ por isso que ele enviou todos vocês para lá.\r"
+ },
+ {
+  "index": 255,
+  "pt": "Monica da Cidade de Iris..."
+ },
+ {
+  "index": 256,
+  "pt": "Não há tempo a perder!!!NEncontre seus amigos e encontre Monica.!NA casa dela fica no noroeste da cidade."
+ },
+ {
+  "index": 257,
+  "pt": "A Cidade de Iris fica a leste do Castelo de Deva, bem dentro da Floresta das Fadas."
+ },
+ {
+  "index": 258,
+  "pt": "Socorro! Ajude-me!!!!NTem alguém aí!? SOCORRO!!NAlguém, por favor, me ajude!"
+ },
+ {
+  "index": 259,
+  "pt": "!!"
+ },
+ {
+  "index": 260,
+  "pt": "Você está bem?"
+ },
+ {
+  "index": 261,
+  "pt": "Ah, obrigado. Eu estava em muitos apuros.!NAinda há monstros por perto.!NVamos depressa voltar para a cidade."
+ },
+ {
+  "index": 262,
+  "pt": "Argh!!"
+ },
+ {
+  "index": 263,
+  "pt": "??"
+ },
+ {
+  "index": 264,
+  "pt": "Ai! Machuquei minha perna fugindo dos monstros.!NAcho que não consigo voltar sozinho."
+ },
+ {
+  "index": 265,
+  "pt": "Você pode me proteger até chegarmos à cidade?"
+ },
+ {
+  "index": 266,
+  "pt": "Ah, desculpe, mas tenho um assunto urgente para tratar."
+ },
+ {
+  "index": 267,
+  "pt": "Salvei sua vida e tudo que ganho é um obrigado.!NCom licença, mas tenho algo importante para fazer."
+ },
+ {
+  "index": 268,
+  "pt": "Tenho coisas importantes que preciso fazer."
+ },
+ {
+  "index": 269,
+  "pt": "Hmm..."
+ },
+ {
+  "index": 270,
+  "pt": "Há muitos tesouros únicos na Cidade de Iris.!NVocê vai se arrepender se me deixar sozinho aqui."
+ },
+ {
+  "index": 271,
+  "pt": "Espere!! Você disse Cidade de Iris?"
+ },
+ {
+  "index": 272,
+  "pt": "Sim."
+ },
+ {
+  "index": 273,
+  "pt": "Você sabe como chegar lá?!!NEntão vou ajudá-lo."
+ },
+ {
+  "index": 274,
+  "pt": "Obrigado! Os céus estão ajudando.!NTerei prazer em mostrar o caminho."
+ },
+ {
+  "index": 275,
+  "pt": "Vamos indo!"
+ },
+ {
+  "index": 276,
+  "pt": "Iris, a Cidade das Fadas, fica a leste da Floresta das Fadas."
+ },
+ {
+  "index": 277,
+  "pt": "Então, esta é Iris, a Cidade das Fadas! !NUau! É tão linda!"
+ },
+ {
+  "index": 278,
+  "pt": "Eu nunca soube que ela existia.!NAchei que já tinha visto tudo, mas esta é a cidade mais linda que já vi!"
+ },
+ {
+  "index": 279,
+  "pt": "Esta deve ser a Cidade das Fadas.!NQue cidade misteriosa!?"
+ },
+ {
+  "index": 280,
+  "pt": "!cCCCCFFQue cidade adorável.!NAssim como minha cidade natal."
+ },
+ {
+  "index": 281,
+  "pt": "Adorável, não é?!!NAh, muito obrigado!!!NÉ melhor eu ir, tenho coisas para fazer..."
+ },
+ {
+  "index": 282,
+  "pt": "Hmm... Algo não parece certo."
+ }
+]
