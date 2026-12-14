@@ -161,6 +161,11 @@ termos de uso que estavam em coreano. Catálogos e ferramentas em
 1. Baixe o APK do jogo desejado (Zenonia 1/2/3 - Rebuild) e instale no
    celular. Pode ser necessário permitir "instalar apps de fontes
    desconhecidas" nas configurações.
+   - Em alguns celulares o Google Play Protect mostra a tela "A verificação
+     do app é recomendada". Isso acontece porque o jogo é instalado fora da
+     Play Store e ainda não foi analisado pelo Google — é normal em APK
+     baixado da internet. Para instalar, toque em **"Instalar sem análise"**
+     (o texto pequeno no meio da tela), não em "Não instalar app".
 2. Se já houver uma versão anterior instalada com assinatura diferente, o
    Android pode pedir para desinstalar antes — **isso apaga o save**.
    Faça backup se o progresso importa.
