@@ -21,12 +21,6 @@ os celulares de hoje, daí os nomes:
 - **Zenonia 3 - Rebuild**
 
 
-> **Este repositório contém apenas o código do wrapper, as ferramentas e a
-> tradução. Nenhum arquivo original dos jogos é distribuído aqui** — nada de
-> APK, biblioteca nativa, sprite, música ou tabela de texto original. Para
-> montar um APK você precisa fornecer o APK original do jogo, que você deve
-> possuir legalmente. Os dados extraídos e os APKs gerados são para uso
-> local e não devem ser redistribuídos.
 
 ## Estado de cada jogo
 
