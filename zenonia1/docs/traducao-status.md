@@ -1,0 +1,81 @@
+# Zenonia 1 - Rebuild — status da tradução PT-BR
+
+Textos extraídos do APK final (`Zenonia1_0_p0k1.apk`) para os catálogos em
+`../translation/`, com as ferramentas em `../tools/`. Só os textos
+traduzidos estão no repositório — nenhum asset do jogo.
+
+## Codificação substituta de acentos
+
+A fonte editada do jogo desenha o glifo acentuado no código ASCII
+correspondente. Nos catálogos o texto fica legível em UTF-8; ao reaplicar,
+`tools/zt1.py` (`decode_text`/`encode_text`) converte de volta:
+
+| Código no jogo | Letra | Exemplo |
+|---|---|---|
+| `<` | ã | `N<o` = Não |
+| `&` | á | `est&` = está |
+| `>` | ê | `voc>` = você |
+| `=` | é | `tamb=m` = também |
+| `\|` | ç | `mo\|o` = moço |
+| `^` | ó | `hist^ria` = história |
+| `\` | í | `dif\cil` = difícil |
+| `+` | à | `+ noite` = à noite |
+| `{` | ú | `m{sica` = música |
+| `_` | ô | `dem_nio` = demônio |
+| `` ` `` | õ | `miss`es` = missões |
+
+Códigos de controle (`!N`, `!C`, `!cRRGGBB`) e placeholders (`%d`) são
+preservados como estão. Sobras em coreano ficam em EUC-KR no jogo e
+decodificadas nos catálogos.
+
+## Contagens
+
+### GST — `assets/data/Str*.zt1` (`catalog-gst.json`)
+
+16 arquivos, 847 slots, 835 preenchidos, nenhum em coreano:
+
+| Arquivo | Slots | Preenchidos |
+|---|---|---|
+| StrAllFinishText.zt1 | 108 | 103 |
+| StrChild_E.zt1 / StrChild_G.zt1 | 19 / 19 | 19 / 19 |
+| StrGuard_E.zt1 / StrGuard_G.zt1 | 19 / 26 | 19 / 26 |
+| StrHelp.zt1 | 12 | 11 |
+| StrNomal_E.zt1 / StrNomal_G.zt1 | 46 / 41 | 46 / 41 |
+| StrPoet_E.zt1 / StrPoet_G.zt1 | 20 / 20 | 20 / 20 |
+| StrPopup.zt1 | 117 | 117 |
+| StrQuestComplete.zt1 | 96 | 92 |
+| StrQuestDetail.zt1 / StrQuestSum.zt1 | 96 / 96 | 95 / 95 |
+| StrSkill.zt1 | 50 | 50 |
+| StrTip.zt1 | 62 | 62 |
+
+### Diálogos — `assets/script/output.dlg` (`catalog-script.json`)
+
+1.907 strings, 1.893 preenchidas, nenhuma em coreano.
+
+### Xls — `assets/data/Xls*.zt1` (`catalog-xls.json`)
+
+1.158 campos de texto preenchidos em 8 tabelas (`XlsBalance.zt1` e
+`XlsPCAction.zt1` não têm texto):
+
+| Tabela | Campos | Em coreano |
+|---|---|---|
+| XlsChar.zt1 (monstros/personagens) | 98 | 0 |
+| XlsItem.zt1 (itens) | 587 | 0 |
+| XlsMap.zt1 (mapas) | 132 | 0 |
+| XlsNPC.zt1 (NPCs) | 108 | 0 |
+| XlsQUEST.zt1 (missões) | 97 | 2 (marcadores "não usado/não definido") |
+| XlsSkill.zt1 (habilidades) | 72 | 0 |
+| XlsSetItem.zt1 (conjuntos) | 20 | 10 (descrições; os nomes estão em PT-BR) |
+| XlsChargeItem.zt1 (loja paga) | 44 | 44 (descrições da loja) |
+
+Ou seja: tudo que aparece no jogo normal está em PT-BR; as sobras em
+coreano são descrições da loja paga, descrições de conjuntos e dois
+marcadores internos de missão.
+
+## Round-trip
+
+`python3 tools/apply_translation.py validate <apk>` reaplica os três
+catálogos e confere contra o APK: os 16 GST e as 8 tabelas Xls voltam
+com payload idêntico byte a byte, e o `output.dlg` volta idêntico como
+arquivo. Para gerar as tabelas reconstruídas:
+`python3 tools/apply_translation.py apply <apk> --out <dir>`.

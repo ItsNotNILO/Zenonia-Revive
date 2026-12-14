@@ -1,0 +1,4269 @@
+{
+ "assets/data/StrAllFinishText.zt1": [
+  {
+   "index": 0,
+   "pt": "Não usado",
+   "bytes": 9
+  },
+  {
+   "index": 1,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 2,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 3,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 4,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 5,
+   "pt": "Urrrggg...",
+   "bytes": 10
+  },
+  {
+   "index": 6,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 7,
+   "pt": "Não... não consigo me mexer.",
+   "bytes": 28
+  },
+  {
+   "index": 8,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 9,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 10,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 11,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 12,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 13,
+   "pt": "Se quer viver nesta cidade, é melhor cuidar do seu comportamento!",
+   "bytes": 65
+  },
+  {
+   "index": 14,
+   "pt": "Você me chamou? !NNão ouço bem hoje em dia!!NEstou ficando velho... ",
+   "bytes": 68
+  },
+  {
+   "index": 15,
+   "pt": "Vá embora.",
+   "bytes": 10
+  },
+  {
+   "index": 16,
+   "pt": "E tudo para o melhor.",
+   "bytes": 21
+  },
+  {
+   "index": 17,
+   "pt": "O que você quer de mim?",
+   "bytes": 23
+  },
+  {
+   "index": 18,
+   "pt": "O Tender te mandou de novo?! !NSuma daqui!",
+   "bytes": 42
+  },
+  {
+   "index": 19,
+   "pt": "O que há de errado com o mundo?",
+   "bytes": 31
+  },
+  {
+   "index": 20,
+   "pt": "Droga! !NVocê é da Guilda da Luz! !NMorra!",
+   "bytes": 42
+  },
+  {
+   "index": 21,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 22,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 23,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 24,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 25,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 26,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 27,
+   "pt": "Nós, da Guilda da Luz, não fazemos nada imoral.",
+   "bytes": 47
+  },
+  {
+   "index": 28,
+   "pt": "Obrigado pelo bom trabalho.",
+   "bytes": 27
+  },
+  {
+   "index": 29,
+   "pt": "Calma! !NVocê já fez o bastante por enquanto.",
+   "bytes": 45
+  },
+  {
+   "index": 30,
+   "pt": "Nós, da Guilda da Noite, fazemos qualquer coisa que pague.",
+   "bytes": 58
+  },
+  {
+   "index": 31,
+   "pt": "Obrigado por todo o seu esforço.",
+   "bytes": 32
+  },
+  {
+   "index": 32,
+   "pt": "Relaxe. Vá com calma.",
+   "bytes": 21
+  },
+  {
+   "index": 33,
+   "pt": "Um dia cuidaremos do Clã do Dragão.",
+   "bytes": 35
+  },
+  {
+   "index": 34,
+   "pt": "Malditos Cavaleiros Sagrados!",
+   "bytes": 29
+  },
+  {
+   "index": 35,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 36,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 37,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 38,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 39,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 40,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 41,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 42,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 43,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 44,
+   "pt": "Que se danem os sujos do Clã do Dragão!",
+   "bytes": 39
+  },
+  {
+   "index": 45,
+   "pt": "Esses Cavaleiros Sagrados podres!",
+   "bytes": 33
+  },
+  {
+   "index": 46,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 47,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 48,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 49,
+   "pt": "Onde está o Capitão da Guilda?",
+   "bytes": 30
+  },
+  {
+   "index": 50,
+   "pt": "Onde está o Capitão da Guilda?",
+   "bytes": 30
+  },
+  {
+   "index": 51,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 52,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 53,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 54,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 55,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 56,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 57,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 58,
+   "pt": "Onde está o Capitão da Guilda?",
+   "bytes": 30
+  },
+  {
+   "index": 59,
+   "pt": "Onde está o Capitão da Guilda?",
+   "bytes": 30
+  },
+  {
+   "index": 60,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 61,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 62,
+   "pt": " ",
+   "bytes": 1
+  },
+  {
+   "index": 63,
+   "pt": "Será que o tio está bem?",
+   "bytes": 24
+  },
+  {
+   "index": 64,
+   "pt": "Boa comida também faz bem à mente.",
+   "bytes": 34
+  },
+  {
+   "index": 65,
+   "pt": "Diga ao Harley que estou bem.",
+   "bytes": 29
+  },
+  {
+   "index": 66,
+   "pt": "Vai embora~ Estou cansada!",
+   "bytes": 26
+  },
+  {
+   "index": 67,
+   "pt": "Diana, meu amor!",
+   "bytes": 16
+  },
+  {
+   "index": 68,
+   "pt": "Este vestido me deixa gorda?",
+   "bytes": 28
+  },
+  {
+   "index": 69,
+   "pt": "O Clã do Dragão e os Cavaleiros Sagrados lutam há séculos!",
+   "bytes": 58
+  },
+  {
+   "index": 70,
+   "pt": "Se tiver itens da mesma classe e um Pergaminho de Combinação, pode melhorar seus itens!",
+   "bytes": 87
+  },
+  {
+   "index": 71,
+   "pt": "Bem-vindo a Hades!",
+   "bytes": 18
+  },
+  {
+   "index": 72,
+   "pt": "Minha querida Alice, melhore logo!",
+   "bytes": 34
+  },
+  {
+   "index": 73,
+   "pt": "",
+   "bytes": 0
+  },
+  {
+   "index": 74,
+   "pt": "Sou a garota perfeita. Quem disse que beleza é só aparência? Porque não é.",
+   "bytes": 74
+  },
+  {
+   "index": 75,
+   "pt": "Aliás, me chamam de Jin, o Bonitão.",
+   "bytes": 35
+  },
+  {
+   "index": 76,
+   "pt": "Jin é o cara perfeito! Não ama a careca dele?",
+   "bytes": 45
+  },
+  {
+   "index": 77,
+   "pt": "Um dia vou criar a poção perfeita.",
+   "bytes": 34
+  },
+  {
+   "index": 78,
+   "pt": "Logo vou abrir minha própria loja.",
+   "bytes": 34
+  },
+  {
+   "index": 79,
+   "pt": "Quero ser seu amigo.",
+   "bytes": 20
+  },
+  {
+   "index": 80,
+   "pt": "Você precisa de mim neste deserto escaldante.",
+   "bytes": 45
+  },
+  {
+   "index": 81,
+   "pt": "Me dá um tempo. Não sou seu escravo.",
+   "bytes": 36
+  },
+  {
+   "index": 82,
+   "pt": "...(Quem diabos é você?)",
+   "bytes": 24
+  },
+  {
+   "index": 83,
+   "pt": "Não seja como aquele caçador.",
+   "bytes": 29
+  },
+  {
+   "index": 84,
+   "pt": "Você pode mudar o seu destino.",
+   "bytes": 30
+  },
+  {
+   "index": 85,
+   "pt": "Hé hé hé~",
+   "bytes": 9
+  },
+  {
+   "index": 86,
+   "pt": "O Clã do Dragão e os humanos estão em conflito há algum tempo.",
+   "bytes": 62
+  },
+  {
+   "index": 87,
+   "pt": "Não adora ficar bêbado?",
+   "bytes": 23
+  },
+  {
+   "index": 88,
+   "pt": "Venha me ver se quiser ser um verdadeiro guerreiro!",
+   "bytes": 51
+  },
+  {
+   "index": 89,
+   "pt": "Obrigada~ !NLembre-se de passar na minha loja da próxima vez.",
+   "bytes": 61
+  },
+  {
+   "index": 90,
+   "pt": "",
+   "bytes": 0
+  },
+  {
+   "index": 91,
+   "pt": "",
+   "bytes": 0
+  },
+  {
+   "index": 92,
+   "pt": "",
+   "bytes": 0
+  },
+  {
+   "index": 93,
+   "pt": "A Moça dos Itens também vende itens premium.",
+   "bytes": 44
+  },
+  {
+   "index": 94,
+   "pt": "Você precisa de comida calórica para viajar pelos Campos Nevados de Hades.",
+   "bytes": 74
+  },
+  {
+   "index": 95,
+   "pt": "Os melhores ingredientes vêm da natureza.",
+   "bytes": 41
+  },
+  {
+   "index": 96,
+   "pt": "E difícil achar bons ingredientes no deserto.",
+   "bytes": 45
+  },
+  {
+   "index": 97,
+   "pt": "29900 de Ouro por uma carona nas minhas costas.",
+   "bytes": 47
+  },
+  {
+   "index": 98,
+   "pt": "Odeio o deserto! Tem monstros demais lá fora!",
+   "bytes": 45
+  },
+  {
+   "index": 99,
+   "pt": "Estamos sempre aqui para você.",
+   "bytes": 30
+  },
+  {
+   "index": 100,
+   "pt": "Sou o melhor chef da região!",
+   "bytes": 28
+  },
+  {
+   "index": 101,
+   "pt": "Será que o Hotdog está bem?",
+   "bytes": 27
+  },
+  {
+   "index": 102,
+   "pt": "",
+   "bytes": 0
+  },
+  {
+   "index": 103,
+   "pt": "Vou esperar aqui. Volte quando terminar.",
+   "bytes": 40
+  },
+  {
+   "index": 104,
+   "pt": "Portais... Superam o transporte moderno.",
+   "bytes": 40
+  },
+  {
+   "index": 105,
+   "pt": "Estalagem de Adonis... Vamos toda hora entre 2:00 e 5:00.",
+   "bytes": 57
+  },
+  {
+   "index": 106,
+   "pt": "Estalagem de Hades... Vamos toda hora entre 21:00 e 00:00.",
+   "bytes": 58
+  },
+  {
+   "index": 107,
+   "pt": "Grrr... Você ainda não viu meu lado gentil.",
+   "bytes": 43
+  }
+ ],
+ "assets/data/StrChild_E.zt1": [
+  {
+   "index": 0,
+   "pt": "A mamãe disse para não falar com estranhos.",
+   "bytes": 43
+  },
+  {
+   "index": 1,
+   "pt": "O que está olhando?",
+   "bytes": 19
+  },
+  {
+   "index": 2,
+   "pt": "Não tenho medo de você.",
+   "bytes": 23
+  },
+  {
+   "index": 3,
+   "pt": "Quero ser como o Stewey. Um bebê malvado que fala como velho e quer destruir o mundo.",
+   "bytes": 85
+  },
+  {
+   "index": 4,
+   "pt": "Molhei a cama ontem à noite. A mamãe ainda não sabe.",
+   "bytes": 52
+  },
+  {
+   "index": 5,
+   "pt": "Cheguei a este mundo chapado como um passarinho.",
+   "bytes": 48
+  },
+  {
+   "index": 6,
+   "pt": "Desculpe aos Cavaleiros Sagrados, mas o Clã do Dragão é muito~ mais legal.",
+   "bytes": 74
+  },
+  {
+   "index": 7,
+   "pt": "Não zoe de mim só porque sou criança.",
+   "bytes": 37
+  },
+  {
+   "index": 8,
+   "pt": "Uááá~! Uááá~!",
+   "bytes": 13
+  },
+  {
+   "index": 9,
+   "pt": "O que quer de mim? Não tenho dinheiro!",
+   "bytes": 38
+  },
+  {
+   "index": 10,
+   "pt": "Me deixa em paz, velhote.",
+   "bytes": 25
+  },
+  {
+   "index": 11,
+   "pt": "Ei~! Você é muito legal. Quero ser igual a você!",
+   "bytes": 48
+  },
+  {
+   "index": 12,
+   "pt": "... O que está acontecendo?",
+   "bytes": 27
+  },
+  {
+   "index": 13,
+   "pt": "Uááá!!!!",
+   "bytes": 8
+  },
+  {
+   "index": 14,
+   "pt": "Sai de perto de mim! Eu te odeio!",
+   "bytes": 33
+  },
+  {
+   "index": 15,
+   "pt": "Uma em cada 5.000 crianças sofre abuso sexual!",
+   "bytes": 46
+  },
+  {
+   "index": 16,
+   "pt": "Odeio minha vida... E ela mal começou!",
+   "bytes": 38
+  },
+  {
+   "index": 17,
+   "pt": "O que significa? As abelhas e as flores?",
+   "bytes": 40
+  },
+  {
+   "index": 18,
+   "pt": "Olhe por onde anda! ",
+   "bytes": 20
+  }
+ ],
+ "assets/data/StrChild_G.zt1": [
+  {
+   "index": 0,
+   "pt": "Hi hi. Oi, moço.",
+   "bytes": 16
+  },
+  {
+   "index": 1,
+   "pt": "Ei, moço, pode me comprar uns doces?",
+   "bytes": 36
+  },
+  {
+   "index": 2,
+   "pt": "John Q é meu pai. Ele me deu um coração novo.",
+   "bytes": 45
+  },
+  {
+   "index": 3,
+   "pt": "Quero ser um Cavaleiro Sagrado!!NAs armaduras brilhantes são muito legais!",
+   "bytes": 74
+  },
+  {
+   "index": 4,
+   "pt": "Meu pai era um grande guerreiro.",
+   "bytes": 32
+  },
+  {
+   "index": 5,
+   "pt": "Olhe por onde anda! ",
+   "bytes": 20
+  },
+  {
+   "index": 6,
+   "pt": "Não zoe de mim só porque sou pequeno.",
+   "bytes": 37
+  },
+  {
+   "index": 7,
+   "pt": "Não devo falar com estranhos.",
+   "bytes": 29
+  },
+  {
+   "index": 8,
+   "pt": "Quero crescer e ser igual a você!",
+   "bytes": 33
+  },
+  {
+   "index": 9,
+   "pt": "Ainda não sei usar o peniquinho.",
+   "bytes": 32
+  },
+  {
+   "index": 10,
+   "pt": "Odeio bebezinhos. São muito chatos.",
+   "bytes": 35
+  },
+  {
+   "index": 11,
+   "pt": "Só quero viver em paz.",
+   "bytes": 22
+  },
+  {
+   "index": 12,
+   "pt": "Por favor, não me molestem.",
+   "bytes": 27
+  },
+  {
+   "index": 13,
+   "pt": "Hã?",
+   "bytes": 3
+  },
+  {
+   "index": 14,
+   "pt": "Some daqui, velhote!",
+   "bytes": 20
+  },
+  {
+   "index": 15,
+   "pt": "Já sou grande. Saia da frente se não quiser apanhar de uma criança.",
+   "bytes": 67
+  },
+  {
+   "index": 16,
+   "pt": "Quero me casar.",
+   "bytes": 15
+  },
+  {
+   "index": 17,
+   "pt": "Estou com tanto medo!",
+   "bytes": 21
+  },
+  {
+   "index": 18,
+   "pt": "Você precisa de muito antídoto ao lutar contra monstros venenosos.",
+   "bytes": 66
+  }
+ ],
+ "assets/data/StrGuard_E.zt1": [
+  {
+   "index": 0,
+   "pt": "Não sei por que você está aqui, mas é melhor sair em silêncio.",
+   "bytes": 62
+  },
+  {
+   "index": 1,
+   "pt": "Estou de olho em você!",
+   "bytes": 22
+  },
+  {
+   "index": 2,
+   "pt": "Eu não estaria com esta armadura pesada se não fosse pelo meu pai. Droga!",
+   "bytes": 73
+  },
+  {
+   "index": 3,
+   "pt": "Não faça nenhuma bobagem.",
+   "bytes": 25
+  },
+  {
+   "index": 4,
+   "pt": "Me candidatei a mago. Não passei e agora sou um solitário guarda de segurança.",
+   "bytes": 78
+  },
+  {
+   "index": 5,
+   "pt": "Mal posso esperar para largar o serviço. Quero uma gelada.",
+   "bytes": 58
+  },
+  {
+   "index": 6,
+   "pt": "Por ora, estou levando na boa. Logo vou entrar para os Cavaleiros Sagrados.",
+   "bytes": 75
+  },
+  {
+   "index": 7,
+   "pt": "Aquela #*@$!! Disse que me amaria para sempre! Mas assim que virei guarda, terminou comigo.",
+   "bytes": 91
+  },
+  {
+   "index": 8,
+   "pt": "Cara... Estou chapado. Acho que exagerei na coca. Falo do refrigerante, claro. E a onda do açúcar... Você não estava pensando em...?",
+   "bytes": 132
+  },
+  {
+   "index": 9,
+   "pt": "Os Cavaleiros Sagrados e o Clã do Dragão lutam há séculos.",
+   "bytes": 58
+  },
+  {
+   "index": 10,
+   "pt": "Você! O que está fazendo aqui!",
+   "bytes": 30
+  },
+  {
+   "index": 11,
+   "pt": "Temos uma invasão!",
+   "bytes": 18
+  },
+  {
+   "index": 12,
+   "pt": "Não posso mais falar nada de bom sobre você.",
+   "bytes": 44
+  },
+  {
+   "index": 13,
+   "pt": "Saia daqui agora mesmo!",
+   "bytes": 23
+  },
+  {
+   "index": 14,
+   "pt": "Quanto falta para as 17h? Mal posso esperar para largar.",
+   "bytes": 56
+  },
+  {
+   "index": 15,
+   "pt": "Já estou quase saindo do turno. Cadê o substituto?",
+   "bytes": 50
+  },
+  {
+   "index": 16,
+   "pt": "......",
+   "bytes": 6
+  },
+  {
+   "index": 17,
+   "pt": "Ajuda lutar contra os monstros conforme as características deles.",
+   "bytes": 65
+  },
+  {
+   "index": 18,
+   "pt": "Zealous mexia com magia negra. Quando o mal o consumiu, ele virou um fantasma que controla os Mortos-Vivos.",
+   "bytes": 107
+  }
+ ],
+ "assets/data/StrGuard_G.zt1": [
+  {
+   "index": 0,
+   "pt": "Tudo bem por aqui!",
+   "bytes": 18
+  },
+  {
+   "index": 1,
+   "pt": "Droga! !NQuanto tempo ainda tenho que ficar aqui?",
+   "bytes": 49
+  },
+  {
+   "index": 2,
+   "pt": "Estou de serviço. !NNão me incomode.",
+   "bytes": 36
+  },
+  {
+   "index": 3,
+   "pt": "Saia daqui, garoto.",
+   "bytes": 19
+  },
+  {
+   "index": 4,
+   "pt": "O que está olhando? !NGostou do que viu?",
+   "bytes": 40
+  },
+  {
+   "index": 5,
+   "pt": "Quer ser guarda como eu? !NNão é fácil, garoto.",
+   "bytes": 47
+  },
+  {
+   "index": 6,
+   "pt": "Minha lealdade é aos Cavaleiros Sagrados!",
+   "bytes": 41
+  },
+  {
+   "index": 7,
+   "pt": "Estou de serviço. !NNão me incomode.",
+   "bytes": 36
+  },
+  {
+   "index": 8,
+   "pt": "Viu alguma garota bonita na cidade?",
+   "bytes": 35
+  },
+  {
+   "index": 9,
+   "pt": "O... O quê? !NNão estava dormindo. !NEstava só fechando os olhos.",
+   "bytes": 65
+  },
+  {
+   "index": 10,
+   "pt": "Mal posso esperar para largar o serviço. !NQuero uma gelada.",
+   "bytes": 60
+  },
+  {
+   "index": 11,
+   "pt": "As garotas adoram um homem trabalhador.",
+   "bytes": 39
+  },
+  {
+   "index": 12,
+   "pt": "Um dia serei um Cavaleiro Sagrado.",
+   "bytes": 34
+  },
+  {
+   "index": 13,
+   "pt": "Na primeira vez que vi o comandante Dupre, fiquei sem palavras. !NEle era imponente.",
+   "bytes": 84
+  },
+  {
+   "index": 14,
+   "pt": "Será que esta guerra acaba um dia?",
+   "bytes": 34
+  },
+  {
+   "index": 15,
+   "pt": "Não conte a ninguém que eu estava enrolando.",
+   "bytes": 44
+  },
+  {
+   "index": 16,
+   "pt": "Você! O que está fazendo aqui!",
+   "bytes": 30
+  },
+  {
+   "index": 17,
+   "pt": "Temos uma invasão!",
+   "bytes": 18
+  },
+  {
+   "index": 18,
+   "pt": "Não posso mais falar nada de bom sobre você.",
+   "bytes": 44
+  },
+  {
+   "index": 19,
+   "pt": "Saia daqui agora mesmo!",
+   "bytes": 23
+  },
+  {
+   "index": 20,
+   "pt": "Quanto falta para as 17h? !NMal posso esperar para largar.",
+   "bytes": 58
+  },
+  {
+   "index": 21,
+   "pt": "Já estou quase saindo do turno. !NCadê o meu substituto?",
+   "bytes": 56
+  },
+  {
+   "index": 22,
+   "pt": "......",
+   "bytes": 6
+  },
+  {
+   "index": 23,
+   "pt": "Ajuda lutar contra os monstros conforme as características deles.",
+   "bytes": 65
+  },
+  {
+   "index": 24,
+   "pt": "Ouvi dizer que há Cavaleiros Caídos que são mercenários.",
+   "bytes": 56
+  },
+  {
+   "index": 25,
+   "pt": "Zealous mexia com magia negra. Quando o mal o consumiu e o transformou num fantasma que controla os Mortos-Vivos.",
+   "bytes": 113
+  }
+ ],
+ "assets/data/StrHelp.zt1": [
+  {
+   "index": 0,
+   "pt": "!cFF7F00Mover!cFFFFFF : Direcional!N      teclas numéricas (2/8/4/6)!N!cFF7F00Atacar/Confirmar/Falar!cFFFFFF : 'OK',!N   'ok','5'!N!cFF7F00Minimapa/Mapa-múndi!cFFFFFF : '*'!N!cFF7F00Janela de info!cFFFFFF : 'Cancelar','CLR'!N!cFF7F00Salvar rápido!cFFFFFF : tecla de chamada!N!cFF7F00Trocar atalho de item!cFFFFFF : '#'!N!cFF7F00Usar atalho de item!cFFFFFF : '0'!N!cFF7F00Atalho de habilidade!cFFFFFF : (1/3/7/9)",
+   "bytes": 411
+  },
+  {
+   "index": 1,
+   "pt": "!cFF7F00Paladino!N!cFFFFFFControle os elementos da terra e domine seu oponente com magia.!N!N!cFF7F00Guerreiro!N!cFFFFFFNunca recue e vença seus inimigos com força e coragem.!N!N!cFF7F00Assassino!N!cFFFFFFVeloz como o vento e silencioso como a sombra, ninguém pode detê-lo.",
+   "bytes": 273
+  },
+  {
+   "index": 2,
+   "pt": "!cFF7F00HP!N!cFFFFFFMostra a vida.!N!N!cFF7F00SP!N!cFFFFFFA energia necessária para usar habilidades.!N!N!cFF7F00EXP!cFFFFFF!NExperiência ganha ao completar missões e caçar monstros.!N!N!cFF7F00STA!cFFFFFF!NAumenta os ataques.!N !N!cFF7F00AGI!cFFFFFF!NAumenta a chance de acerto, esquiva e ataque crítico.!N!N!cFF7F00CON!cFFFFFF!NAumenta o HP total e a recuperação.!N!N!cFF7F00SPI!cFFFFFF!NAumenta o SP total e a recuperação.!N!N!cFF7F00Peso!cFFFFFF!NMostrado abaixo de EQUIPAMENTO!NO movimento fica lento com excesso de peso.",
+   "bytes": 526
+  },
+  {
+   "index": 3,
+   "pt": "!cFFFF00Cada personagem tem habilidades próprias.!N!N!cFF7F00Ativas!cFFFFFF!NSão 5 habilidades de Ataque e 3 de Reforço. Dá para usar 4 atalhos rápidos.!N!N!cFF7F00Passivas!cFFFFFF!NHabilidades contínuas que aumentam os atributos do personagem.!N!N!cFF7F00Habilidade de Despertar!cFFFFFF!NHabilidade especial liberada após derrotar!NVirulent ou Charity.!N!N!cFF7F00Ponto de Habilidade!cFFFFFF!NVocê ganha pontos a cada nível. Use-os para melhorar habilidades.",
+   "bytes": 459
+  },
+  {
+   "index": 4,
+   "pt": "!cFF7F00Itens!cFFFFFF!NExistem 5 tipos de itens.!N!N!cFFFF00  Armas!N  Armaduras!N  Adornos!N  Diversos!N  e Encantamentos.!N!N!cFFFFFFArmas e Armaduras têm durabilidade e precisam de reparo regular.!N!N!cFF7F00Classe do Item!cFFFFFF!NExistem 5 classes de itens!N!cFFFFFF!N  Normal!N  !c3f7fffMágico!N  !cffff00Raro!N  !ccc00ffEpico!N  !cffa800Unico. !cFFFFFF!N!NA durabilidade e o poder variam conforme a classe.!N!N!cFF7F00Conjuntos!cFFFFFF!NE possível combinar certos !N!N!cFFFF00Armas e Orbes,!NElmos e Colares,!NArmaduras e Capas,!NLuvas e Anéis, !NBotas e Amuletos.!N!N!cFFFFFFItens com a mesma propriedade criam um Efeito de Conjunto especial que revela o poder máximo dos itens.!N!N!cFF7F00Combinar!cFFFFFF!NE possível combinar itens da mesma classe com um Pergaminho de Combinação no Ferreiro.!N!N!cFF7F00Encantamento!cFFFFFF!NUse Pedras de Encantamento nos itens para melhorar suas propriedades.!N!N!cFF7F00Examinar!cFFFFFF!NItens não identificados são obtidos ao caçar monstros. Eles não podem ser usados sem exame.!NPergaminhos de Exame podem ser!Ncomprados com a!NMoça dos Itens. ",
+   "bytes": 1093
+  },
+  {
+   "index": 5,
+   "pt": "!cFF7F00Dia/Noite!cFFFFFF!NO dia vai das!N06~18 h.!N!NA noite vai das!N19~05 h.!N!NHá áreas que só podem ser visitadas em certos horários.!N!N!cFF7F00Mercador Sombrio!cFFFFFF!NMercadores Sombrios aparecem à noite na Estalagem.!NCompre itens especiais com eles.",
+   "bytes": 260
+  },
+  {
+   "index": 6,
+   "pt": "Stamina (SP) diminui com o tempo conforme a fome aumenta. Recupere SP comendo. !N!N!cFF7F003 níveis de fome!cFFFF00!N  Faminto!N  Satisfeito!N  Empanturrado.!cFFFFFF!N!NEmpanturrado, o SP se recupera mais rápido.",
+   "bytes": 212
+  },
+  {
+   "index": 7,
+   "pt": "!cFF7F00Missão Principal!cFFFFFF!NEscolha um caminho de Bem ou Mal durante a missão principal.!N!NA história muda conforme o seu caminho.!N!N!cFF7F00Missões Secundárias!cFFFFFF!NHá várias missões secundárias para fazer. Você pode abandoná-las a qualquer momento.!N!N!cFF7F00Caminho!cFFFFFF!NEscolha o caminho do Bem ou do Mal. Conforme o caminho, você terá Ninfas diferentes ao seu lado, cada uma ajudando à sua maneira.",
+   "bytes": 420
+  },
+  {
+   "index": 8,
+   "pt": "!cFF7F00Fogo!cFFFFFF!NDano contínuo.!N!N!cFF7F00Gelo!cFFFFFF!NO movimento fica lento.!N!N!cFF7F00Sagrado!cFFFFFF!NCongela todos os inimigos.!N!N!cFF7F00Trevas!cFFFFFF!NMove-se ao contrário.!N!N!cFF7F00Derrubada!cFFFFFF!NEmpurra os inimigos para trás.!N!N!cFF7F00Ataque Reduzido!cFFFFFF!NO ataque enfraquece.!N!N!cFF7F00Defesa Reduzida!cFFFFFF!NA defesa enfraquece.!N!N!cFF7F00Resistência Reduzida!cFFFFFF!NA resistência a ataques mágicos diminui.!N!N!cFF7F00Lentidão!cFFFFFF!NO movimento fica lento.!N!N!cFF7F00Atordoamento!cFFFFFF!NCongela temporariamente.!N!N!cFF7F00Paralisia!cFFFFFF!NCongela temporariamente.!N!N!cFF7F00Sangramento!cFFFFFF!NDano contínuo por sangramento.!N!N!cFF7F00Veneno!cFFFFFF!NDano contínuo por veneno.!N!N!cFF7F00Confusão!cFFFFFF!NMove-se ao contrário. ",
+   "bytes": 780
+  },
+  {
+   "index": 9,
+   "pt": "!cFF7F00GAMEVIL Inc. !N!cFFFFFF(STICK Team)!N!N!cFF7F00Fale conosco @!cFFFFFF!N!Nwww.gamevil.com!Niphone@gamevil.com",
+   "bytes": 116
+  },
+  {
+   "index": 10,
+   "pt": "!C!cFF7F00Produtor Executivo!cFFFFFF!NCharley Shim!N!N!cFF7F00Gerente de Projeto!cFFFFFF!NJung Soo Park!NDavid Jung!N!N!cFF7F00Produtor!cFFFFFF!NSangjin Woo!NEusoon Han!N!N!cFF7F00Design Gráfico!cFFFFFF!NHanzo Kim!NKee Jung Yhang!N!N!cFF7F00Desenvolvimento!N!cFFFFFFKyu Hoon Lee!NSang Sun Lee!N!N!cFF7F00Q/A!cFFFFFF!NDong Kyo Lee!NHwan Ham!NEric Whang!NKyoung Soon Hong!NBum Hwan Lee!N!N!cFF7F00Som!cFFFFFF!NSominai!N!N!cFF7F00Diretor de Marketing!cFFFFFF!NKyu C Lee!NYoung Soo Choi",
+   "bytes": 482
+  },
+  {
+   "index": 11,
+   "pt": "",
+   "bytes": 0
+  }
+ ],
+ "assets/data/StrNomal_E.zt1": [
+  {
+   "index": 0,
+   "pt": "Já ouviu falar do Deus Dragão Ladon? O Clã do Dragão o venera.",
+   "bytes": 62
+  },
+  {
+   "index": 1,
+   "pt": "O tempo passa até quando se caçam monstros. As vezes é preciso ir com calma.",
+   "bytes": 76
+  },
+  {
+   "index": 2,
+   "pt": "Sabe o que são Mortos-Vivos? São Zumbis poderosos que vagam pela terra depois da morte.     ",
+   "bytes": 92
+  },
+  {
+   "index": 3,
+   "pt": "Já ouviu falar das Ninfas? Dizem que têm um brilho lindo, celestial, vindo do corpo.",
+   "bytes": 84
+  },
+  {
+   "index": 4,
+   "pt": "Ouvi dizer que há 6 Selos que protegem esta terra. Eles reprimem os pensamentos mais sombrios da humanidade.",
+   "bytes": 108
+  },
+  {
+   "index": 5,
+   "pt": "Há monstros agressivos e não agressivos. Basicamente, alguns são gentis e só atacam se você atacar primeiro.",
+   "bytes": 108
+  },
+  {
+   "index": 6,
+   "pt": "Em algumas cidades há um comerciante especial que só aparece em certo horário. Não sei qual.",
+   "bytes": 92
+  },
+  {
+   "index": 7,
+   "pt": "Sabia que dá para combinar itens no Ferreiro?",
+   "bytes": 45
+  },
+  {
+   "index": 8,
+   "pt": "A magia de fogo é a especialidade do Clã do Dragão. Graças aos Cavaleiros Sagrados.",
+   "bytes": 83
+  },
+  {
+   "index": 9,
+   "pt": "Mesmo que os monstros pareçam iguais, podem ter níveis diferentes. Tome cuidado.",
+   "bytes": 80
+  },
+  {
+   "index": 10,
+   "pt": "Você precisa marcar um local antes de usar um Pergaminho de Teleporte.",
+   "bytes": 70
+  },
+  {
+   "index": 11,
+   "pt": "Há monstros que fogem quando estão feridos.",
+   "bytes": 43
+  },
+  {
+   "index": 12,
+   "pt": "Não encha demais a mochila para não ficar com excesso de peso. E difícil se mover carregado.",
+   "bytes": 92
+  },
+  {
+   "index": 13,
+   "pt": "Ei, você aí! !NNão tem cara de boa pessoa.",
+   "bytes": 42
+  },
+  {
+   "index": 14,
+   "pt": "Qual é a dessas 7 virtudes? !NEsqueça isso!",
+   "bytes": 43
+  },
+  {
+   "index": 15,
+   "pt": "Parece que você está passando por um mau momento. !NRelaxe.",
+   "bytes": 59
+  },
+  {
+   "index": 16,
+   "pt": "Muita gente perdeu entes queridos na guerra.",
+   "bytes": 44
+  },
+  {
+   "index": 17,
+   "pt": "Hmm... !NVocê parece bem forte. !NProcurando emprego?",
+   "bytes": 53
+  },
+  {
+   "index": 18,
+   "pt": "Fiz umas coisas ruins no passado... !NMas agora estou limpo. Tomei banho.",
+   "bytes": 73
+  },
+  {
+   "index": 19,
+   "pt": "Lembra da guerra de TriPalo? !NAquela noite foi uma loucura.",
+   "bytes": 60
+  },
+  {
+   "index": 20,
+   "pt": "Não sei o que você quer de mim. !NMe deixe em paz!",
+   "bytes": 50
+  },
+  {
+   "index": 21,
+   "pt": "Sabe por que os Mortos-Vivos não morrem? !NPorque são mortos-vivos.",
+   "bytes": 67
+  },
+  {
+   "index": 22,
+   "pt": "Não me importo se você é do mal. !NQuem sou eu para julgar?",
+   "bytes": 59
+  },
+  {
+   "index": 23,
+   "pt": "Snif* Snif* Acabei de terminar com meu amor. !NEle disse que não era eu... ",
+   "bytes": 75
+  },
+  {
+   "index": 24,
+   "pt": "O que há com os garotos de hoje... !NOlhe as roupas que você está usando.",
+   "bytes": 73
+  },
+  {
+   "index": 25,
+   "pt": "Descobriram que os itens da loja têm chumbo. !NNão dá para confiar em importados hoje em dia.",
+   "bytes": 93
+  },
+  {
+   "index": 26,
+   "pt": "Está tão difícil achar emprego hoje em dia.",
+   "bytes": 43
+  },
+  {
+   "index": 27,
+   "pt": "Droga! O que está olhando?",
+   "bytes": 26
+  },
+  {
+   "index": 28,
+   "pt": "Sol demais pode causar c;ncer.",
+   "bytes": 30
+  },
+  {
+   "index": 29,
+   "pt": "Sabe o que fazer quando se machuca? !NComece a tomar uma poção.",
+   "bytes": 63
+  },
+  {
+   "index": 30,
+   "pt": "O... O que você quer de mim?  ",
+   "bytes": 30
+  },
+  {
+   "index": 31,
+   "pt": "Você é muito~ doido~",
+   "bytes": 20
+  },
+  {
+   "index": 32,
+   "pt": "Vejo o assassino nos seus olhos.",
+   "bytes": 32
+  },
+  {
+   "index": 33,
+   "pt": "Se continuar assim, todo mundo vai acabar te ignorando.",
+   "bytes": 55
+  },
+  {
+   "index": 34,
+   "pt": "... Como posso ajudar?",
+   "bytes": 22
+  },
+  {
+   "index": 35,
+   "pt": "Você se parece muito comigo quando eu era jovem. Jovem e burro.",
+   "bytes": 63
+  },
+  {
+   "index": 36,
+   "pt": "Não chegue perto de mim.",
+   "bytes": 24
+  },
+  {
+   "index": 37,
+   "pt": "O que os Cavaleiros Sagrados estão fazendo? !NDeviam prender você!",
+   "bytes": 66
+  },
+  {
+   "index": 38,
+   "pt": "Já ouviu falar de Baseball Superstars 2009?",
+   "bytes": 43
+  },
+  {
+   "index": 39,
+   "pt": "Não me importa quem você é. !NQue tal um encontro?",
+   "bytes": 50
+  },
+  {
+   "index": 40,
+   "pt": "Quem você pensa que eu sou?",
+   "bytes": 27
+  },
+  {
+   "index": 41,
+   "pt": "Você não é legal.",
+   "bytes": 17
+  },
+  {
+   "index": 42,
+   "pt": "A Moça dos Itens e o Mercador Sombrio têm itens especiais que você não acha nas lojas.",
+   "bytes": 86
+  },
+  {
+   "index": 43,
+   "pt": "Não tenho medo de você! Bom, talvez um pouco.",
+   "bytes": 45
+  },
+  {
+   "index": 44,
+   "pt": "Vá ao Ferreiro se precisar reparar ou combinar itens.",
+   "bytes": 53
+  },
+  {
+   "index": 45,
+   "pt": "O Paladino maximiza suas habilidades ao usar itens mágicos.",
+   "bytes": 59
+  }
+ ],
+ "assets/data/StrNomal_G.zt1": [
+  {
+   "index": 0,
+   "pt": "Já ouviu falar do Deus Dragão Ladon? !NO Clã do Dragão o venera.",
+   "bytes": 64
+  },
+  {
+   "index": 1,
+   "pt": "O tempo passa até quando se caçam monstros. !NAs vezes é preciso ir com calma.",
+   "bytes": 78
+  },
+  {
+   "index": 2,
+   "pt": "Sabe o que são Mortos-Vivos? !NSão Zumbis poderosos que vagam pela terra depois da morte.     ",
+   "bytes": 94
+  },
+  {
+   "index": 3,
+   "pt": "Já ouviu falar das Ninfas? !NDizem que têm um brilho lindo, puramente celestial, vindo do corpo.",
+   "bytes": 96
+  },
+  {
+   "index": 4,
+   "pt": "Ouvi dizer que há 6 Selos que protegem esta terra. !NEles reprimem os pensamentos mais sombrios da humanidade.",
+   "bytes": 110
+  },
+  {
+   "index": 5,
+   "pt": "Há monstros agressivos e não agressivos. !NBasicamente, alguns são gentis e só atacam se você atacar primeiro.",
+   "bytes": 110
+  },
+  {
+   "index": 6,
+   "pt": "Em algumas cidades há um comerciante especial que só aparece em certo horário. !NNão sei qual.",
+   "bytes": 94
+  },
+  {
+   "index": 7,
+   "pt": "Sabia que dá para combinar itens no Ferreiro?",
+   "bytes": 45
+  },
+  {
+   "index": 8,
+   "pt": "A magia de fogo é a especialidade do Clã do Dragão. !NGraças aos Cavaleiros Sagrados.",
+   "bytes": 85
+  },
+  {
+   "index": 9,
+   "pt": "Mesmo que alguns monstros pareçam iguais, podem ter níveis diferentes. !NTome cuidado.",
+   "bytes": 86
+  },
+  {
+   "index": 10,
+   "pt": "Você precisa marcar um local antes de usar um Pergaminho de Teleporte.",
+   "bytes": 70
+  },
+  {
+   "index": 11,
+   "pt": "Há monstros que fogem quando estão feridos. !NEsperto, não?",
+   "bytes": 59
+  },
+  {
+   "index": 12,
+   "pt": "Que tal uma xícara quente de poção de espinafre?",
+   "bytes": 48
+  },
+  {
+   "index": 13,
+   "pt": "Ouvi dizer que o Templo está perdendo seus poderes. !NEspero que nada de ruim aconteça.",
+   "bytes": 87
+  },
+  {
+   "index": 14,
+   "pt": "Já vi a Lady Charity uma vez. !NParece um anjo do céu.",
+   "bytes": 54
+  },
+  {
+   "index": 15,
+   "pt": "Ouvi falar de um guerreiro corajoso que ajudou a vencer a batalha de TriPalo. !NAcho que o nome dele era Wolfred.",
+   "bytes": 113
+  },
+  {
+   "index": 16,
+   "pt": "Tenho visto muitos Cavaleiros Sagrados na cidade ultimamente. !NDeve estar acontecendo alguma coisa.",
+   "bytes": 100
+  },
+  {
+   "index": 17,
+   "pt": "As poções desta cidade são muito boas!",
+   "bytes": 38
+  },
+  {
+   "index": 18,
+   "pt": "Nem posso sair à noite por causa dos Mortos-Vivos.",
+   "bytes": 50
+  },
+  {
+   "index": 19,
+   "pt": "Muita gente perdeu entes queridos na guerra.",
+   "bytes": 44
+  },
+  {
+   "index": 20,
+   "pt": "Sabe por que os Mortos-Vivos não morrem? !NPorque são mortos-vivos.",
+   "bytes": 67
+  },
+  {
+   "index": 21,
+   "pt": "Descobriram que alguns itens da loja têm chumbo. !NNão dá para confiar em importados hoje em dia.",
+   "bytes": 97
+  },
+  {
+   "index": 22,
+   "pt": "Está tão difícil achar emprego hoje em dia.",
+   "bytes": 43
+  },
+  {
+   "index": 23,
+   "pt": "Eu era igualzinho a você! !NForte e destemido... ",
+   "bytes": 49
+  },
+  {
+   "index": 24,
+   "pt": "Está se sentindo mal? !NTome uma poção.",
+   "bytes": 39
+  },
+  {
+   "index": 25,
+   "pt": "Tenha fé na Lady Charity. !NEla vai guiá-lo pelo caminho da retidão.",
+   "bytes": 68
+  },
+  {
+   "index": 26,
+   "pt": "Ouvi dizer que os Mortos-Vivos também usam Magia de Gelo, que reduz sua velocidade.",
+   "bytes": 83
+  },
+  {
+   "index": 27,
+   "pt": "Fiz umas coisas ruins no passado... !NMas agora estou limpo depois do banho.",
+   "bytes": 76
+  },
+  {
+   "index": 28,
+   "pt": "Lembra da guerra de TriPalo? !NAquela noite foi uma loucura.",
+   "bytes": 60
+  },
+  {
+   "index": 29,
+   "pt": "Está usando essa espada porcaria? !NPor que não tenta uma Pedra de Encantamento?",
+   "bytes": 80
+  },
+  {
+   "index": 30,
+   "pt": "O que os Cavaleiros Sagrados andam fazendo? !NO Clã do Dragão parece estar em todo lugar!",
+   "bytes": 89
+  },
+  {
+   "index": 31,
+   "pt": "Você se parece muito comigo quando eu era jovem. !NJovem e burro.",
+   "bytes": 65
+  },
+  {
+   "index": 32,
+   "pt": "Por que os monstros estão fora de controle? !NNem consigo mais sair da cidade.",
+   "bytes": 78
+  },
+  {
+   "index": 33,
+   "pt": "Ouvi dizer que a Lady Charity enxerga o futuro. !NTalvez eu deva pedir para ver se vou ficar rico logo.",
+   "bytes": 103
+  },
+  {
+   "index": 34,
+   "pt": "Faça Amor~ !NNão Faça Guerra!",
+   "bytes": 29
+  },
+  {
+   "index": 35,
+   "pt": "Quem você pensa que eu sou? !NPare de me incomodar.",
+   "bytes": 51
+  },
+  {
+   "index": 36,
+   "pt": "Você não parece do tipo forte.",
+   "bytes": 30
+  },
+  {
+   "index": 37,
+   "pt": "A Moça dos Itens e o Mercador Sombrio têm itens especiais que você não acha nas lojas.",
+   "bytes": 86
+  },
+  {
+   "index": 38,
+   "pt": "Não tenho medo de você! !NBom, talvez um pouco.",
+   "bytes": 47
+  },
+  {
+   "index": 39,
+   "pt": "Vá ao Ferreiro se precisar reparar ou combinar itens.",
+   "bytes": 53
+  },
+  {
+   "index": 40,
+   "pt": "Um Paladino maximiza suas habilidades ao usar itens mágicos.",
+   "bytes": 60
+  }
+ ],
+ "assets/data/StrPoet_E.zt1": [
+  {
+   "index": 0,
+   "pt": "Ei! !NTem uns trocados?",
+   "bytes": 23
+  },
+  {
+   "index": 1,
+   "pt": "Não me olhe de cima... !NNão sou mendigo, sou artista de rua.",
+   "bytes": 61
+  },
+  {
+   "index": 2,
+   "pt": "A verdade é que ganho muito dinheiro só sentado aqui.",
+   "bytes": 53
+  },
+  {
+   "index": 3,
+   "pt": "Eu sou seu Pai~~~!!",
+   "bytes": 19
+  },
+  {
+   "index": 4,
+   "pt": "Estou inspirado agora, volte mais tarde.",
+   "bytes": 40
+  },
+  {
+   "index": 5,
+   "pt": "Gostou da minha música? !NNão ligue para mim... !NSou só um sem-teto.",
+   "bytes": 69
+  },
+  {
+   "index": 6,
+   "pt": "As pessoas acham ruim dar dinheiro a quem vive na rua. !NPensam que usamos o dinheiro em bebida em vez de comida, o que não é verdade. !NTambém compramos drogas... ",
+   "bytes": 164
+  },
+  {
+   "index": 7,
+   "pt": "Você está no meu lugar. !NSaia daqui!",
+   "bytes": 37
+  },
+  {
+   "index": 8,
+   "pt": "E melhor se perder na música, o momento~",
+   "bytes": 40
+  },
+  {
+   "index": 9,
+   "pt": "Não me chame de sem-teto. !NChame-me de espírito livre.",
+   "bytes": 55
+  },
+  {
+   "index": 10,
+   "pt": "Não me chame de sem-teto. !NChame-me de espírito livre.",
+   "bytes": 55
+  },
+  {
+   "index": 11,
+   "pt": "Vá embora! !NSou só um NPC, não podemos ficar juntos!",
+   "bytes": 53
+  },
+  {
+   "index": 12,
+   "pt": "Há certos itens que funcionam juntos quando equipados.",
+   "bytes": 54
+  },
+  {
+   "index": 13,
+   "pt": "Ouvi dizer que a Lady Charity enxerga o futuro. !NMe pergunto como é o meu futuro.",
+   "bytes": 82
+  },
+  {
+   "index": 14,
+   "pt": "Estou com tanta fome! !NComa bastante para lutar bem.",
+   "bytes": 53
+  },
+  {
+   "index": 15,
+   "pt": "Sou um hippie, não um mendigo.",
+   "bytes": 30
+  },
+  {
+   "index": 16,
+   "pt": "O Clã do Dragão parece humano, mas ouvi dizer que são dragões de verdade.",
+   "bytes": 73
+  },
+  {
+   "index": 17,
+   "pt": "Está usando essa espada porcaria? !NPor que não tenta uma Pedra de Encantamento?",
+   "bytes": 80
+  },
+  {
+   "index": 18,
+   "pt": "Fique na escola ou vai acabar como eu.",
+   "bytes": 38
+  },
+  {
+   "index": 19,
+   "pt": "A tristeza e a solidão são meus dois melhores amigos.",
+   "bytes": 53
+  }
+ ],
+ "assets/data/StrPoet_G.zt1": [
+  {
+   "index": 0,
+   "pt": "Preciso trabalhar no meu álbum solo.",
+   "bytes": 36
+  },
+  {
+   "index": 1,
+   "pt": "Ouvi dizer que o Puffy está montando a banda.",
+   "bytes": 45
+  },
+  {
+   "index": 2,
+   "pt": "YouTube demais pode arruinar sua vida.",
+   "bytes": 38
+  },
+  {
+   "index": 3,
+   "pt": "Não trabalho por comida.",
+   "bytes": 24
+  },
+  {
+   "index": 4,
+   "pt": "Sou músico de rua, mas minha música é uma droga.",
+   "bytes": 48
+  },
+  {
+   "index": 5,
+   "pt": "Quando as pessoas vão notar meu talento musical?",
+   "bytes": 48
+  },
+  {
+   "index": 6,
+   "pt": "A música é a chave da alma.",
+   "bytes": 27
+  },
+  {
+   "index": 7,
+   "pt": "Saia daqui! !NVocê está estragando minha vibe.",
+   "bytes": 46
+  },
+  {
+   "index": 8,
+   "pt": "E só rap g;ngster, mano. !NDeixa eu mandar um freestyle pra você.",
+   "bytes": 65
+  },
+  {
+   "index": 9,
+   "pt": "O que acha da minha música? !NNão gostou?",
+   "bytes": 41
+  },
+  {
+   "index": 10,
+   "pt": "Quer curtir comigo?",
+   "bytes": 19
+  },
+  {
+   "index": 11,
+   "pt": "Vá embora! !NSou só um NPC! !NNão podemos ficar juntos!",
+   "bytes": 55
+  },
+  {
+   "index": 12,
+   "pt": "Há certos itens que funcionam juntos quando equipados.",
+   "bytes": 54
+  },
+  {
+   "index": 13,
+   "pt": "Ouvi dizer que a Lady Charity enxerga o futuro. !NSerá que ela previu isso?",
+   "bytes": 75
+  },
+  {
+   "index": 14,
+   "pt": "Estou com tanta fome! !NComa bastante para lutar bem.",
+   "bytes": 53
+  },
+  {
+   "index": 15,
+   "pt": "Sou um hippie, não um mendigo.",
+   "bytes": 30
+  },
+  {
+   "index": 16,
+   "pt": "O Clã do Dragão parece humano, mas ouvi dizer que são dragões de verdade.",
+   "bytes": 73
+  },
+  {
+   "index": 17,
+   "pt": "Ainda está usando essa espada porcaria? !NPor que não tenta uma Pedra de Encantamento?",
+   "bytes": 86
+  },
+  {
+   "index": 18,
+   "pt": "Fique na escola ou vai acabar como eu.",
+   "bytes": 38
+  },
+  {
+   "index": 19,
+   "pt": "A tristeza e a solidão são meus dois melhores amigos.",
+   "bytes": 53
+  }
+ ],
+ "assets/data/StrPopup.zt1": [
+  {
+   "index": 0,
+   "pt": "!C!cFFFFFF!NConectar à!Nrede?!N(Pode haver !cFF0000taxas!cFFFFFF)!N",
+   "bytes": 67
+  },
+  {
+   "index": 1,
+   "pt": "!C!cFFFFFFConectando...",
+   "bytes": 23
+  },
+  {
+   "index": 2,
+   "pt": "!C!cFF2F2FFalha na conexão com a rede.!NTente novamente.",
+   "bytes": 56
+  },
+  {
+   "index": 3,
+   "pt": "!C!cFF2F2FNão há arquivos salvos.",
+   "bytes": 33
+  },
+  {
+   "index": 4,
+   "pt": "!C!cFF2F2FOs dados atuais serão apagados ao fazer o backup. Use só ao trocar de celular ou reinstalar.!N!cFFFFFFFazer backup de todos os dados?",
+   "bytes": 143
+  },
+  {
+   "index": 5,
+   "pt": "!C!cFFFFFF!NBackup concluído com sucesso e os dados do jogo foram reiniciados.!N!N",
+   "bytes": 82
+  },
+  {
+   "index": 6,
+   "pt": "!C!cFF2F2FOs dados atuais serão apagados e restaurados com o backup mais recente.",
+   "bytes": 81
+  },
+  {
+   "index": 7,
+   "pt": "!C!cFFFFFF!NRestauração concluída com sucesso.!N!N",
+   "bytes": 50
+  },
+  {
+   "index": 8,
+   "pt": "!C!cFF2F00Apagar a carta?",
+   "bytes": 25
+  },
+  {
+   "index": 9,
+   "pt": "!C!cFFFFFFCarta enviada com sucesso.",
+   "bytes": 36
+  },
+  {
+   "index": 10,
+   "pt": "!C!cFFFFFFCarta apagada.",
+   "bytes": 24
+  },
+  {
+   "index": 11,
+   "pt": "!C!cFFFFFFCompra concluída",
+   "bytes": 26
+  },
+  {
+   "index": 12,
+   "pt": "!C!cFFFFFFRecomende !c80FF00Zenonia!cFFFFFF aos amigos e ganhe !c80FF00100 de ouro!cFFFFFF por indicação.!cFF0000(Máx. 10 por dia, sem repetir)",
+   "bytes": 143
+  },
+  {
+   "index": 13,
+   "pt": "!C!cFFFFFFIndicação enviada. Pegue a recompensa na caixa de correio da vila.",
+   "bytes": 76
+  },
+  {
+   "index": 14,
+   "pt": "!C!cFFFF00Você recebeu uma nova carta. Veja no menu da caixa de correio do jogo.",
+   "bytes": 80
+  },
+  {
+   "index": 15,
+   "pt": "!C!cFFFFFFO presente da carta foi para a sua mochila.",
+   "bytes": 53
+  },
+  {
+   "index": 16,
+   "pt": "!C!cFF2F2FItens não identificados não podem ser dados de presente.",
+   "bytes": 66
+  },
+  {
+   "index": 17,
+   "pt": "!C!cFF2F2FID inválido.",
+   "bytes": 22
+  },
+  {
+   "index": 18,
+   "pt": "!C!cFF2F2FVocê não tem nenhuma Origem da Vida.!N!cFFFFFFDeseja comprar mais?!N",
+   "bytes": 78
+  },
+  {
+   "index": 19,
+   "pt": "!cFFFFFFNome do grupo registrado com sucesso.",
+   "bytes": 45
+  },
+  {
+   "index": 20,
+   "pt": "Não há dados solicitados.",
+   "bytes": 25
+  },
+  {
+   "index": 21,
+   "pt": "O ID do destinatário do presente não existe.",
+   "bytes": 44
+  },
+  {
+   "index": 22,
+   "pt": "Este ID não existe.",
+   "bytes": 19
+  },
+  {
+   "index": 23,
+   "pt": "Limite mensal de compras atingido. Tente de novo no mês que vem.",
+   "bytes": 64
+  },
+  {
+   "index": 24,
+   "pt": "Limite diário de compras atingido. Tente de novo amanhã.",
+   "bytes": 56
+  },
+  {
+   "index": 25,
+   "pt": "Uso indevido!!!!NEntre em contato com o suporte.",
+   "bytes": 48
+  },
+  {
+   "index": 26,
+   "pt": "Você não pode enviar cartas para si mesmo.",
+   "bytes": 42
+  },
+  {
+   "index": 27,
+   "pt": "Este ID já existe ou não pode ser usado.",
+   "bytes": 40
+  },
+  {
+   "index": 28,
+   "pt": "Bloqueio relacionado à cobrança (%d).",
+   "bytes": 37
+  },
+  {
+   "index": 29,
+   "pt": "Usuário já registrado.",
+   "bytes": 22
+  },
+  {
+   "index": 30,
+   "pt": "Número já indicado.",
+   "bytes": 19
+  },
+  {
+   "index": 31,
+   "pt": "Limite diário de indicações (10) excedido.",
+   "bytes": 42
+  },
+  {
+   "index": 32,
+   "pt": "Bloqueio anormal!!!!NFale conosco: iphone@gamevil.com",
+   "bytes": 53
+  },
+  {
+   "index": 33,
+   "pt": "Memória insuficiente para salvar.",
+   "bytes": 33
+  },
+  {
+   "index": 34,
+   "pt": "Não há dados de backup.",
+   "bytes": 23
+  },
+  {
+   "index": 35,
+   "pt": "Erro de rede (%d).",
+   "bytes": 18
+  },
+  {
+   "index": 36,
+   "pt": "!C!N!cFF2F2FSlot vazio.",
+   "bytes": 23
+  },
+  {
+   "index": 37,
+   "pt": "!C!N!cFF2F2FSlot vazio.!N!cFFFFFFIniciar novo jogo?",
+   "bytes": 51
+  },
+  {
+   "index": 38,
+   "pt": "!C!N!cFF2F2FJá existe um save.!N!cFFFFFFSobrescrever?",
+   "bytes": 53
+  },
+  {
+   "index": 39,
+   "pt": "!C!cFFFFFFDeseja salvar o jogo atual?",
+   "bytes": 37
+  },
+  {
+   "index": 40,
+   "pt": "!C!cFFFFFFJogo salvo",
+   "bytes": 20
+  },
+  {
+   "index": 41,
+   "pt": "!C!cFF2F2FFalha ao salvar.",
+   "bytes": 26
+  },
+  {
+   "index": 42,
+   "pt": "!C!cFF2F2FNão é possível salvar durante lutas contra chefes.",
+   "bytes": 60
+  },
+  {
+   "index": 43,
+   "pt": "!C!cFFFF00Escolha como reviver.",
+   "bytes": 31
+  },
+  {
+   "index": 44,
+   "pt": "!C!c000000Continuar com Penalidade!N!cFF0000Experiência %d%%,!NDurabilidade da Arma %d%%!Nserão reduzidas.",
+   "bytes": 106
+  },
+  {
+   "index": 45,
+   "pt": "!C!c000000!NUsar Origem da Vida?!N!c2424AAReviver sem penalidade.",
+   "bytes": 65
+  },
+  {
+   "index": 46,
+   "pt": "!C!cFFFFFFComo posso ajudar?",
+   "bytes": 28
+  },
+  {
+   "index": 47,
+   "pt": "!C!cFFFFFFUma noite custa!N%d de Ouro.!NDeseja ficar?",
+   "bytes": 53
+  },
+  {
+   "index": 48,
+   "pt": "!C!cFFFFFFDefinir local atual!N!c00FF00(%s)!N!cFFFFFFcomo ponto de retorno?",
+   "bytes": 75
+  },
+  {
+   "index": 49,
+   "pt": "!C!c00FF00Ir para [%s]?!cFFFFFF!NTaxa do portal:!N!cFFFF00500 de Ouro",
+   "bytes": 69
+  },
+  {
+   "index": 50,
+   "pt": "!C!cFFFFFFEscolha o local",
+   "bytes": 25
+  },
+  {
+   "index": 51,
+   "pt": "!C!c00FF00[%s]!cFFFFFF%s definido como ponto de retorno.",
+   "bytes": 56
+  },
+  {
+   "index": 52,
+   "pt": "!C!cFF2F2FNão há cidades disponíveis.",
+   "bytes": 37
+  },
+  {
+   "index": 53,
+   "pt": "!cFF2F2FVocê não pode usar o pergaminho aqui.",
+   "bytes": 45
+  },
+  {
+   "index": 54,
+   "pt": "!cFF2F2FPonto de retorno não definido.",
+   "bytes": 38
+  },
+  {
+   "index": 55,
+   "pt": "!cFF2F2FJá existe um ponto de retorno.",
+   "bytes": 38
+  },
+  {
+   "index": 56,
+   "pt": "!C!cFF2F2FDinheiro insuficiente.",
+   "bytes": 32
+  },
+  {
+   "index": 57,
+   "pt": "!C!cFF2F2FVocê não pode desequipar armas.",
+   "bytes": 41
+  },
+  {
+   "index": 58,
+   "pt": "!C!cFF2F2FDeseja descartar o item?",
+   "bytes": 34
+  },
+  {
+   "index": 59,
+   "pt": "!C!cFF2F2FEste item não pode mais ser reparado.",
+   "bytes": 47
+  },
+  {
+   "index": 60,
+   "pt": "!C!cFF2F2FDurabilidade máxima atingida.",
+   "bytes": 39
+  },
+  {
+   "index": 61,
+   "pt": "!C!cFF2F2FNão é possível aumentar a durabilidade deste item.",
+   "bytes": 60
+  },
+  {
+   "index": 62,
+   "pt": "!C!cFFFFFFAbandonar a missão atual?",
+   "bytes": 35
+  },
+  {
+   "index": 63,
+   "pt": "!C!cFFFFFFComprar!N%s%s?",
+   "bytes": 24
+  },
+  {
+   "index": 64,
+   "pt": "!C!cFFFFFFVender !N%s?",
+   "bytes": 22
+  },
+  {
+   "index": 65,
+   "pt": "!C!N!cFFFFFFAplicar pontos?",
+   "bytes": 27
+  },
+  {
+   "index": 66,
+   "pt": "!C!cFF2F2FVocê não pode transferir este item.",
+   "bytes": 45
+  },
+  {
+   "index": 67,
+   "pt": "!C!cFF2F2FVocê não pode usar itens não identificados.",
+   "bytes": 53
+  },
+  {
+   "index": 68,
+   "pt": "!C!cFF2F2FVocê não pode equipar itens de propriedades diferentes.",
+   "bytes": 65
+  },
+  {
+   "index": 69,
+   "pt": "!C!cFF2F2FVocê não pode equipar itens danificados.",
+   "bytes": 50
+  },
+  {
+   "index": 70,
+   "pt": "!C!cFF2F2FSeu nível é baixo demais para equipar este item.",
+   "bytes": 58
+  },
+  {
+   "index": 71,
+   "pt": "!C!cFF2F2FReparo do item concluído.",
+   "bytes": 35
+  },
+  {
+   "index": 72,
+   "pt": "!C!cFFFFFFItem reparado. (Durabilidade máxima reduzida)",
+   "bytes": 55
+  },
+  {
+   "index": 73,
+   "pt": "!C!cFFFFFFItem reparado.",
+   "bytes": 24
+  },
+  {
+   "index": 74,
+   "pt": "!C!cFF2F2FVocê não pode abandonar a missão principal.",
+   "bytes": 53
+  },
+  {
+   "index": 75,
+   "pt": "!C!cFF2F2FVocê não pode usar este item.",
+   "bytes": 39
+  },
+  {
+   "index": 76,
+   "pt": "!C!cFFFFFFItem encantado!",
+   "bytes": 25
+  },
+  {
+   "index": 77,
+   "pt": "!C!cFF2F2FPreencha os campos obrigatórios. (apelido, conteúdo)",
+   "bytes": 62
+  },
+  {
+   "index": 78,
+   "pt": "!C!cFF2F2FVocê não tem Pergaminhos de Exame. !NCompre-os com a Moça dos Itens.",
+   "bytes": 78
+  },
+  {
+   "index": 79,
+   "pt": "!C!cFF2F2FNão é possível salvar durante lutas contra chefes.!NEntrar na sala?",
+   "bytes": 77
+  },
+  {
+   "index": 80,
+   "pt": "!C%s[%s] !cFFFFFF!NCombinação bem-sucedida.%s",
+   "bytes": 45
+  },
+  {
+   "index": 81,
+   "pt": "!N!C!cFF2F2F(%d%% de excesso de peso)",
+   "bytes": 37
+  },
+  {
+   "index": 82,
+   "pt": "!C!cFF2F2FSem espaço na mochila.",
+   "bytes": 32
+  },
+  {
+   "index": 83,
+   "pt": "!C!cFF2F2FNão é possível combinar os itens ou a classe não confere.",
+   "bytes": 67
+  },
+  {
+   "index": 84,
+   "pt": "!C!cFF2F2FNão é possível vender.",
+   "bytes": 32
+  },
+  {
+   "index": 85,
+   "pt": "!cFFFF00[%s]Só pode ser usado com !cFF2F2F.",
+   "bytes": 43
+  },
+  {
+   "index": 86,
+   "pt": "!C!cFF2F2FVocê atingiu o máximo de missões simult;neas (5).",
+   "bytes": 59
+  },
+  {
+   "index": 87,
+   "pt": "!cFFFF00Modo Difícil desbloqueado!!N!cFFFFFFVocê pode escolher outro tipo de personagem.",
+   "bytes": 88
+  },
+  {
+   "index": 88,
+   "pt": "!cFFFF00Atributos redefinidos.",
+   "bytes": 30
+  },
+  {
+   "index": 89,
+   "pt": "!cFFFF00Habilidades redefinidas.",
+   "bytes": 32
+  },
+  {
+   "index": 90,
+   "pt": "Escolha o item a reparar",
+   "bytes": 24
+  },
+  {
+   "index": 91,
+   "pt": "Escolha o item que deseja examinar.",
+   "bytes": 35
+  },
+  {
+   "index": 92,
+   "pt": "Escolha o item a encantar",
+   "bytes": 25
+  },
+  {
+   "index": 93,
+   "pt": "Escolha o item cuja durabilidade deseja aumentar.",
+   "bytes": 49
+  },
+  {
+   "index": 94,
+   "pt": "Experiência (%d%%) e durabilidade (%d%%) reduzidas.",
+   "bytes": 51
+  },
+  {
+   "index": 95,
+   "pt": "Você reviveu usando a Origem da Vida.",
+   "bytes": 37
+  },
+  {
+   "index": 96,
+   "pt": "Excesso de peso de %d%%, você ficará mais lento.",
+   "bytes": 48
+  },
+  {
+   "index": 97,
+   "pt": "Excesso de peso de %d%%, você não consegue se mover.",
+   "bytes": 52
+  },
+  {
+   "index": 98,
+   "pt": "SP insuficiente",
+   "bytes": 15
+  },
+  {
+   "index": 99,
+   "pt": "Cheio demais para comer mais.",
+   "bytes": 29
+  },
+  {
+   "index": 100,
+   "pt": "Já está comendo.",
+   "bytes": 16
+  },
+  {
+   "index": 101,
+   "pt": "Posição inválida.",
+   "bytes": 17
+  },
+  {
+   "index": 102,
+   "pt": "Excesso de peso de %d%%.",
+   "bytes": 24
+  },
+  {
+   "index": 103,
+   "pt": "Sem espaço na bagagem.",
+   "bytes": 22
+  },
+  {
+   "index": 104,
+   "pt": "O item foi completamente destruído.",
+   "bytes": 35
+  },
+  {
+   "index": 105,
+   "pt": "!C%s !cAFFF00Mudando...!N!N!L",
+   "bytes": 29
+  },
+  {
+   "index": 106,
+   "pt": "Salvamento concluído",
+   "bytes": 20
+  },
+  {
+   "index": 107,
+   "pt": "Não foi possível salvar",
+   "bytes": 23
+  },
+  {
+   "index": 108,
+   "pt": "Desbloqueado",
+   "bytes": 12
+  },
+  {
+   "index": 109,
+   "pt": "[%s] !cFFFFFFObtido.",
+   "bytes": 20
+  },
+  {
+   "index": 110,
+   "pt": "Pergaminho mágico que transfere o poder extra do item para o orbe.",
+   "bytes": 66
+  },
+  {
+   "index": 111,
+   "pt": "Pergaminho que permite examinar itens não identificados.",
+   "bytes": 56
+  },
+  {
+   "index": 112,
+   "pt": "Martelo que aumenta a durabilidade do item em 10 pontos.",
+   "bytes": 56
+  },
+  {
+   "index": 113,
+   "pt": "Leva você ao portal da cidade escolhida.",
+   "bytes": 40
+  },
+  {
+   "index": 114,
+   "pt": "!CControle os elementos da !Nterra e domine seu !Noponente com magia.",
+   "bytes": 69
+  },
+  {
+   "index": 115,
+   "pt": "!CNunca recue e!Nvença seus inimigos com!Nforça e coragem.",
+   "bytes": 58
+  },
+  {
+   "index": 116,
+   "pt": "!CVeloz como o vento e !Nsilencioso como a sombra,!Nninguém pode detê-lo.",
+   "bytes": 73
+  }
+ ],
+ "assets/data/StrQuestComplete.zt1": [
+  {
+   "index": 0,
+   "pt": "Estou sempre ao seu lado, Regret!",
+   "bytes": 33
+  },
+  {
+   "index": 1,
+   "pt": "Obrigado!!",
+   "bytes": 10
+  },
+  {
+   "index": 2,
+   "pt": "Me pergunto o que está acontecendo com a Tender.",
+   "bytes": 48
+  },
+  {
+   "index": 3,
+   "pt": "Muito bem.",
+   "bytes": 10
+  },
+  {
+   "index": 4,
+   "pt": "Agora posso terminar minha espada. Obrigado!",
+   "bytes": 44
+  },
+  {
+   "index": 5,
+   "pt": "Descanse um pouco e volte.",
+   "bytes": 26
+  },
+  {
+   "index": 6,
+   "pt": "Não me decepcione.",
+   "bytes": 18
+  },
+  {
+   "index": 7,
+   "pt": "Duvido que você consiga.",
+   "bytes": 24
+  },
+  {
+   "index": 8,
+   "pt": "Uau. Você foi muito bem para um novato!",
+   "bytes": 39
+  },
+  {
+   "index": 9,
+   "pt": "Melhor do que eu esperava.",
+   "bytes": 26
+  },
+  {
+   "index": 10,
+   "pt": "Sinto muito. Que bom ter você de volta são e salvo.",
+   "bytes": 51
+  },
+  {
+   "index": 11,
+   "pt": "Hmm. Nada mau. Nada mau mesmo.",
+   "bytes": 30
+  },
+  {
+   "index": 12,
+   "pt": "Bem-vindo a Hades.",
+   "bytes": 18
+  },
+  {
+   "index": 13,
+   "pt": "Bem-vindo, Regret!",
+   "bytes": 18
+  },
+  {
+   "index": 14,
+   "pt": "Muito impressionante!",
+   "bytes": 21
+  },
+  {
+   "index": 15,
+   "pt": "Melhor do que pensei.",
+   "bytes": 21
+  },
+  {
+   "index": 16,
+   "pt": "Não acredito que o Clã do Dragão já chegou!",
+   "bytes": 43
+  },
+  {
+   "index": 17,
+   "pt": "Os Cavaleiros Sagrados! Já estão aqui!",
+   "bytes": 38
+  },
+  {
+   "index": 18,
+   "pt": "Você tem mesmo o sangue do seu pai.",
+   "bytes": 35
+  },
+  {
+   "index": 19,
+   "pt": "O Lorde Virulent vai ficar satisfeito!",
+   "bytes": 38
+  },
+  {
+   "index": 20,
+   "pt": "Bom trabalho.",
+   "bytes": 13
+  },
+  {
+   "index": 21,
+   "pt": "Bom trabalho.",
+   "bytes": 13
+  },
+  {
+   "index": 22,
+   "pt": "Obrigado!!",
+   "bytes": 10
+  },
+  {
+   "index": 23,
+   "pt": "Você se saiu bem.",
+   "bytes": 17
+  },
+  {
+   "index": 24,
+   "pt": "Bem-vindo!",
+   "bytes": 10
+  },
+  {
+   "index": 25,
+   "pt": "Bem-vindo ao Oásis!",
+   "bytes": 19
+  },
+  {
+   "index": 26,
+   "pt": "Você me salvou!",
+   "bytes": 15
+  },
+  {
+   "index": 27,
+   "pt": "Nunca mais volto aqui!",
+   "bytes": 22
+  },
+  {
+   "index": 28,
+   "pt": "Você fez tudo sozinho?",
+   "bytes": 22
+  },
+  {
+   "index": 29,
+   "pt": "Você fez isso mesmo? Inacreditável.",
+   "bytes": 35
+  },
+  {
+   "index": 30,
+   "pt": "Otimo trabalho.",
+   "bytes": 15
+  },
+  {
+   "index": 31,
+   "pt": "Eu me saí bem.",
+   "bytes": 14
+  },
+  {
+   "index": 32,
+   "pt": "Regret, você é nossa única esperança.",
+   "bytes": 37
+  },
+  {
+   "index": 33,
+   "pt": "A vingança está em suas mãos.",
+   "bytes": 29
+  },
+  {
+   "index": 34,
+   "pt": "",
+   "bytes": 0
+  },
+  {
+   "index": 35,
+   "pt": "",
+   "bytes": 0
+  },
+  {
+   "index": 36,
+   "pt": "",
+   "bytes": 0
+  },
+  {
+   "index": 37,
+   "pt": "Suma daqui!",
+   "bytes": 11
+  },
+  {
+   "index": 38,
+   "pt": "Vou saborear isto.",
+   "bytes": 18
+  },
+  {
+   "index": 39,
+   "pt": "Espero que combine algo bom.",
+   "bytes": 28
+  },
+  {
+   "index": 40,
+   "pt": "Trabalho duro bem feito!",
+   "bytes": 24
+  },
+  {
+   "index": 41,
+   "pt": "Seja madrugador.",
+   "bytes": 16
+  },
+  {
+   "index": 42,
+   "pt": "Vamos comer?",
+   "bytes": 12
+  },
+  {
+   "index": 43,
+   "pt": "Volte para me ver.",
+   "bytes": 18
+  },
+  {
+   "index": 44,
+   "pt": "Obrigado!!",
+   "bytes": 10
+  },
+  {
+   "index": 45,
+   "pt": "A melhor bebida de todas!",
+   "bytes": 25
+  },
+  {
+   "index": 46,
+   "pt": "Vamos ver o que está acontecendo.",
+   "bytes": 33
+  },
+  {
+   "index": 47,
+   "pt": "Valeu, garoto!",
+   "bytes": 14
+  },
+  {
+   "index": 48,
+   "pt": "Parece delicioso!",
+   "bytes": 17
+  },
+  {
+   "index": 49,
+   "pt": "E difícil ser o melhor.",
+   "bytes": 23
+  },
+  {
+   "index": 50,
+   "pt": "Uau! !NObrigado!",
+   "bytes": 16
+  },
+  {
+   "index": 51,
+   "pt": "Muito bem.",
+   "bytes": 10
+  },
+  {
+   "index": 52,
+   "pt": "Volte quando quiser! Estou falando sério!",
+   "bytes": 41
+  },
+  {
+   "index": 53,
+   "pt": "Volte quando quiser! Estou falando sério!",
+   "bytes": 41
+  },
+  {
+   "index": 54,
+   "pt": "Nada mau.",
+   "bytes": 9
+  },
+  {
+   "index": 55,
+   "pt": "Você é bem bom.",
+   "bytes": 15
+  },
+  {
+   "index": 56,
+   "pt": "Você me pegou!",
+   "bytes": 14
+  },
+  {
+   "index": 57,
+   "pt": "Então você é o fantasma!",
+   "bytes": 24
+  },
+  {
+   "index": 58,
+   "pt": "Obrigado, rapaz!",
+   "bytes": 16
+  },
+  {
+   "index": 59,
+   "pt": "Obrigado!!",
+   "bytes": 10
+  },
+  {
+   "index": 60,
+   "pt": "",
+   "bytes": 0
+  },
+  {
+   "index": 61,
+   "pt": "Muito bom para um novato!",
+   "bytes": 25
+  },
+  {
+   "index": 62,
+   "pt": "A Alice é muito gata, né?",
+   "bytes": 25
+  },
+  {
+   "index": 63,
+   "pt": "Seu idiota!",
+   "bytes": 11
+  },
+  {
+   "index": 64,
+   "pt": "Saia daqui agora.",
+   "bytes": 17
+  },
+  {
+   "index": 65,
+   "pt": "Por que ainda está aqui?",
+   "bytes": 24
+  },
+  {
+   "index": 66,
+   "pt": "Ha! Obrigado!",
+   "bytes": 13
+  },
+  {
+   "index": 67,
+   "pt": "Vá embora agora.",
+   "bytes": 16
+  },
+  {
+   "index": 68,
+   "pt": "Suma daqui!",
+   "bytes": 11
+  },
+  {
+   "index": 69,
+   "pt": "Obrigado por entregar a carta!",
+   "bytes": 30
+  },
+  {
+   "index": 70,
+   "pt": "Você tem que escolher suas próprias brigas!",
+   "bytes": 43
+  },
+  {
+   "index": 71,
+   "pt": "Sou o melhor cozinheiro da cidade.",
+   "bytes": 34
+  },
+  {
+   "index": 72,
+   "pt": "Sou o melhor cozinheiro da cidade.",
+   "bytes": 34
+  },
+  {
+   "index": 73,
+   "pt": "Nada como um vinho caro!",
+   "bytes": 24
+  },
+  {
+   "index": 74,
+   "pt": "Nada como um vinho caro!",
+   "bytes": 24
+  },
+  {
+   "index": 75,
+   "pt": "Bem útil, né?",
+   "bytes": 13
+  },
+  {
+   "index": 76,
+   "pt": "Experimente minha comida!",
+   "bytes": 25
+  },
+  {
+   "index": 77,
+   "pt": "Experimente minha comida!",
+   "bytes": 25
+  },
+  {
+   "index": 78,
+   "pt": "Experimente minha comida!",
+   "bytes": 25
+  },
+  {
+   "index": 79,
+   "pt": "Tio!",
+   "bytes": 4
+  },
+  {
+   "index": 80,
+   "pt": "Hotdog. Eu acredito em você! Au!",
+   "bytes": 32
+  },
+  {
+   "index": 81,
+   "pt": "Muito obrigado! Até mais!",
+   "bytes": 25
+  },
+  {
+   "index": 82,
+   "pt": "Bom trabalho.",
+   "bytes": 13
+  },
+  {
+   "index": 83,
+   "pt": "Bom trabalho.",
+   "bytes": 13
+  },
+  {
+   "index": 84,
+   "pt": "Nada mau mesmo.",
+   "bytes": 15
+  },
+  {
+   "index": 85,
+   "pt": "Nada mau mesmo.",
+   "bytes": 15
+  },
+  {
+   "index": 86,
+   "pt": "Obrigado.",
+   "bytes": 9
+  },
+  {
+   "index": 87,
+   "pt": "Obrigado, humano.",
+   "bytes": 17
+  },
+  {
+   "index": 88,
+   "pt": "Obrigado, humano.",
+   "bytes": 17
+  },
+  {
+   "index": 89,
+   "pt": "Valeu.",
+   "bytes": 6
+  },
+  {
+   "index": 90,
+   "pt": "Muito bom!",
+   "bytes": 10
+  },
+  {
+   "index": 91,
+   "pt": "Excelente!",
+   "bytes": 10
+  },
+  {
+   "index": 92,
+   "pt": "E aí?",
+   "bytes": 5
+  },
+  {
+   "index": 93,
+   "pt": "Otimo trabalho.",
+   "bytes": 15
+  },
+  {
+   "index": 94,
+   "pt": "Obrigado!!",
+   "bytes": 10
+  },
+  {
+   "index": 95,
+   "pt": "Você conseguiu!",
+   "bytes": 15
+  }
+ ],
+ "assets/data/StrQuestDetail.zt1": [
+  {
+   "index": 0,
+   "pt": "Vocês precisam se reconciliar. Fale com o Billy e arranje algo para comer.!N-Tender-",
+   "bytes": 84
+  },
+  {
+   "index": 1,
+   "pt": "Entregue o pacote ao Brown. Ele está perguntando por isso há um tempo.!N-Billy-",
+   "bytes": 79
+  },
+  {
+   "index": 2,
+   "pt": "Vá encontrar a Tender. Parece que algo está acontecendo.!N-Brown-",
+   "bytes": 65
+  },
+  {
+   "index": 3,
+   "pt": "Vá falar com o Greg. Diga que se apresse e me pague.!N-Tender-",
+   "bytes": 62
+  },
+  {
+   "index": 4,
+   "pt": "Ajude-me a achar lenha. Quando trouxer a lenha da Arvore Cori, poderei voltar a trabalhar.!N-Greg-",
+   "bytes": 98
+  },
+  {
+   "index": 5,
+   "pt": "Fale com o Rokane em Adonis.",
+   "bytes": 28
+  },
+  {
+   "index": 6,
+   "pt": "Fale com o Dalton e arranje trabalho na Guilda.",
+   "bytes": 47
+  },
+  {
+   "index": 7,
+   "pt": "Fale com o Rokane e arranje trabalho na Guilda.",
+   "bytes": 47
+  },
+  {
+   "index": 8,
+   "pt": "Procure o ladrão que levou o pergaminho. E muito importante recuperá-lo.!N-Dalton-",
+   "bytes": 82
+  },
+  {
+   "index": 9,
+   "pt": "Procure o ladrão que roubou o relatório. Ele contém informações importantes.!N-Rokane-",
+   "bytes": 86
+  },
+  {
+   "index": 10,
+   "pt": "Vá à Caverna do Engano e examine o Selo!N-Dalton-",
+   "bytes": 49
+  },
+  {
+   "index": 11,
+   "pt": "Vá à Caverna do Engano e examine o Selo!N-Rokane-",
+   "bytes": 49
+  },
+  {
+   "index": 12,
+   "pt": "Vá à cidade de Hades e procure a Guilda da Luz. Você precisa descobrir o que o Clã do Dragão planeja a seguir.!N-Charity-",
+   "bytes": 121
+  },
+  {
+   "index": 13,
+   "pt": "Vá à cidade de Hades e procure a Guilda da Noite. O Capitão da Guilda deve dar informações sobre os Cavaleiros Sagrados.!N-Virulent-",
+   "bytes": 132
+  },
+  {
+   "index": 14,
+   "pt": "Você precisa roubar a carta deles. Mostre quem é o verdadeiro bandido, parceiro.!N-Capitão da Guilda-",
+   "bytes": 101
+  },
+  {
+   "index": 15,
+   "pt": "Intercepte a mensagem dos Cavaleiros Sagrados na ponte dos Campos Nevados de Hades.!N-Capitão da Guilda-",
+   "bytes": 104
+  },
+  {
+   "index": 16,
+   "pt": "Descubra o que o Clã do Dragão planeja nos Campos Nevados do Leste.!N-Capitão da Guilda-",
+   "bytes": 88
+  },
+  {
+   "index": 17,
+   "pt": "Descubra o que os Cavaleiros Sagrados planejam nos Campos Nevados do Leste.!N-Cake-",
+   "bytes": 83
+  },
+  {
+   "index": 18,
+   "pt": "Proteja o Selo no Vale do Desprezo.!N-Capitão da Guilda-",
+   "bytes": 56
+  },
+  {
+   "index": 19,
+   "pt": "Destrua o Selo no Vale do Desprezo.!N-Capitão da Guilda-",
+   "bytes": 56
+  },
+  {
+   "index": 20,
+   "pt": "Vá à cidade de Chronos. Procure a Guilda da Luz e localize o Selo.!N-Vague-",
+   "bytes": 75
+  },
+  {
+   "index": 21,
+   "pt": "Vá à cidade de Chronos. Procure a Guilda da Noite e localize o Selo.!N-Vicious-",
+   "bytes": 79
+  },
+  {
+   "index": 22,
+   "pt": "Ative o interruptor na Floresta de Lamis e proteja o Selo da Gan;ncia.!N-Capitão da Guilda-",
+   "bytes": 91
+  },
+  {
+   "index": 23,
+   "pt": "Ative o interruptor na Floresta de Lamis e destrua o Selo da Gan;ncia.!N-Capitão da Guilda-",
+   "bytes": 91
+  },
+  {
+   "index": 24,
+   "pt": "Vá ao Oásis de Libra e procure a Guilda da Luz. Fica a noroeste da cidade.!N-Capitão da Guilda-",
+   "bytes": 95
+  },
+  {
+   "index": 25,
+   "pt": "Vá ao Oásis de Libra e procure a Guilda da Noite. Fica a sudeste da cidade.!N-Capitão da Guilda-",
+   "bytes": 96
+  },
+  {
+   "index": 26,
+   "pt": "Procure o Capitão da Guilda desaparecido no Santuário da Traição. Não enlouqueça comigo.!N- Membro da Guilda-",
+   "bytes": 109
+  },
+  {
+   "index": 27,
+   "pt": "Procure o Capitão da Guilda desaparecido no Santuário da Traição. Não faça loucuras.!N- Membro da Guilda-",
+   "bytes": 105
+  },
+  {
+   "index": 28,
+   "pt": "Derrote o demônio no Santuário. Você terá de achar a chave no topo do Santuário.!N-Capitão da Guilda-",
+   "bytes": 101
+  },
+  {
+   "index": 29,
+   "pt": "Derrote o demônio no Santuário. Você terá de achar a chave no topo do Santuário.!N-Capitão da Guilda-",
+   "bytes": 101
+  },
+  {
+   "index": 30,
+   "pt": "A Lady Charity está esperando você em Leo.!N-Capitão da Guilda-",
+   "bytes": 63
+  },
+  {
+   "index": 31,
+   "pt": "O Lorde Virulent está esperando você em Leo.!N-Capitão da Guilda-",
+   "bytes": 65
+  },
+  {
+   "index": 32,
+   "pt": "Vá ao Templo da Vergonha e encontre Vague. Ele dirá o que fazer.!N-Charity-",
+   "bytes": 75
+  },
+  {
+   "index": 33,
+   "pt": "Vá ao Templo da Vergonha e encontre Vicious. Ela dirá o que fazer.!N-Virulent-",
+   "bytes": 78
+  },
+  {
+   "index": 34,
+   "pt": "Você precisa proteger o Selo. O Virulent pode já estar lá. Cuidado.!N-Charity-",
+   "bytes": 78
+  },
+  {
+   "index": 35,
+   "pt": "Você precisa destruir o Selo. Rápido! Não sabemos o que a Charity pode fazer.!N-Virulent-",
+   "bytes": 89
+  },
+  {
+   "index": 36,
+   "pt": "Derrote Ladon, a origem de todo o mal, e devolva a paz à terra.",
+   "bytes": 63
+  },
+  {
+   "index": 37,
+   "pt": "Vá ao leste da cidade e expulse os Slimes. Você precisa matar pelo menos 5 slimes!N-Benny-",
+   "bytes": 90
+  },
+  {
+   "index": 38,
+   "pt": "Vá à Caverna do Engano e colete 7 Ossos de Esqueleto. Au!!N-Hotdog-",
+   "bytes": 67
+  },
+  {
+   "index": 39,
+   "pt": "Capture Negras e colete 10 frascos dos seus fluidos corporais. Deve ser mais fácil pegá-las ao sul de Adonis.!N-Philia-",
+   "bytes": 119
+  },
+  {
+   "index": 40,
+   "pt": "Vá à Praia de Marsha e pegue 10 Caranguejos frescos. Há muitos na costa norte.!N-Médium-",
+   "bytes": 88
+  },
+  {
+   "index": 41,
+   "pt": "Vá ao poço central de Chronos e procure o Harley. Mas ele só aparece à noite...!N-Jade-",
+   "bytes": 87
+  },
+  {
+   "index": 42,
+   "pt": "Vá a Hades e entregue este anel de noivado à Diana.!N-Dennis-",
+   "bytes": 61
+  },
+  {
+   "index": 43,
+   "pt": "Traga de volta os bolos de cenoura que os Slimes levaram. Eram 5 bolos.!N-Moça dos Itens-",
+   "bytes": 89
+  },
+  {
+   "index": 44,
+   "pt": "Traga coxas de Licano para mim. Preciso de umas 10. Você pode ir à Praia de Marsha ou à entrada do Monte Hades.!N-Médium-",
+   "bytes": 121
+  },
+  {
+   "index": 45,
+   "pt": "Derrote 10 Ursos Polares e colete 10 Aguas Escuras. Eles costumam viver nos Campos Nevados de Hades.!N-Chefe de Hades-",
+   "bytes": 118
+  },
+  {
+   "index": 46,
+   "pt": "Volte quando decidir me ajudar.!N-Ian-",
+   "bytes": 38
+  },
+  {
+   "index": 47,
+   "pt": "Entregue este licor ao Chefe de Hades. Não beba nem um pouco.!N-Absinthe-",
+   "bytes": 73
+  },
+  {
+   "index": 48,
+   "pt": "Entregue este pão à Angelina. Não é para você, então não coma!!N-Jin-",
+   "bytes": 69
+  },
+  {
+   "index": 49,
+   "pt": "Diga ao Mighty para vir me ver.!N-Adelia-",
+   "bytes": 41
+  },
+  {
+   "index": 50,
+   "pt": "Vá à Floresta de Lamis Norte e traga 5 bolotas. Há borboletas ao redor dos carvalhos, então será fácil achá-los.!N-Rick-",
+   "bytes": 120
+  },
+  {
+   "index": 51,
+   "pt": "Vá à Floresta de Lamis Norte e traga 5 bolotas. Há borboletas ao redor dos carvalhos, então será fácil achá-los.!N-Rick-",
+   "bytes": 120
+  },
+  {
+   "index": 52,
+   "pt": "Vá ao Oásis Oeste e mate 7 Beholders.!N-Sasha-",
+   "bytes": 46
+  },
+  {
+   "index": 53,
+   "pt": "Vá ao Oásis Oeste e mate 7 Beholders.!N-Sasha-",
+   "bytes": 46
+  },
+  {
+   "index": 54,
+   "pt": "Vá ao Oásis Sul e mate 10 Beholders Podres. Entendeu?!N-Liar-",
+   "bytes": 61
+  },
+  {
+   "index": 55,
+   "pt": "Vá ao 4o andar do Templo e mate 10 Grifos. Acha que dá conta?!N-Liar-",
+   "bytes": 69
+  },
+  {
+   "index": 56,
+   "pt": "Vá ao 5o andar do Templo e mate 3 Górgonas. Não tenha medo.!N-True-",
+   "bytes": 67
+  },
+  {
+   "index": 57,
+   "pt": "Encontre o fantasma no Oásis Sul. Veja qual é a história dela.!N-Pandora-",
+   "bytes": 73
+  },
+  {
+   "index": 58,
+   "pt": "Procure o Livro de Magia no 6o andar do templo.!N-Pandora-",
+   "bytes": 58
+  },
+  {
+   "index": 59,
+   "pt": "Traga 10 Escorpiões. Você deve achá-los no Oásis Sul.!N-Chef de Libra-",
+   "bytes": 70
+  },
+  {
+   "index": 60,
+   "pt": "",
+   "bytes": 0
+  },
+  {
+   "index": 61,
+   "pt": "Capture 10 Quimeras no nível inferior do Santuário. Depressa!!N-Ralph-",
+   "bytes": 70
+  },
+  {
+   "index": 62,
+   "pt": "Vá aos Campos Nevados do Leste e traga 10 Ervas que vão curar minha esposa. Por favor, depressa!!N-Ian-",
+   "bytes": 103
+  },
+  {
+   "index": 63,
+   "pt": "Me pergunto como o Dennis vai reagir quando eu contar o que aconteceu.!N-Regret-",
+   "bytes": 80
+  },
+  {
+   "index": 64,
+   "pt": "Capture uns Insetos Giratórios. Procure perto do Lago do Alho ou a leste da cidade.!N-Dustin-",
+   "bytes": 93
+  },
+  {
+   "index": 65,
+   "pt": "Enfrente 7 Mucakas e volte para me ver.!N-Dustin-",
+   "bytes": 49
+  },
+  {
+   "index": 66,
+   "pt": "Traga coxas de Licano. Recomendo tentar a Praia de Marsha.!N-Médium-",
+   "bytes": 68
+  },
+  {
+   "index": 67,
+   "pt": "Os Lobisomens estão enlouquecendo. Capture 7 Lobisomens que rondam o leste e o sul de Adonis.!N-Assistente da Guilda-",
+   "bytes": 117
+  },
+  {
+   "index": 68,
+   "pt": "Os Lobisomens estão enlouquecendo. Capture 7 Lobisomens que rondam o leste e o sul de Adonis.!N-Assistente da Guilda-",
+   "bytes": 117
+  },
+  {
+   "index": 69,
+   "pt": "Entregue esta carta ao meu único e verdadeiro Bryan. Ele deve estar no noroeste da cidade.!N-Rina-",
+   "bytes": 98
+  },
+  {
+   "index": 70,
+   "pt": "Por favor, me ajude e enfrente os Cavaleiros Sagrados. Eles são muito maus~!N-Guerreiro Dragão-",
+   "bytes": 95
+  },
+  {
+   "index": 71,
+   "pt": "Traga 10 fatias de bacon de Borjigino e eu lhe mostro uma culinária gourmet.!N-Chef de Hades-",
+   "bytes": 93
+  },
+  {
+   "index": 72,
+   "pt": "Traga 10 fatias de bacon de Borjigino e eu lhe mostro uma culinária gourmet.!N-Chef de Hades-",
+   "bytes": 93
+  },
+  {
+   "index": 73,
+   "pt": "Enfrente 7 Diabretes no leste da Floresta de Lamis. Eu lhe darei um bom licor.!N-Chef da Mata-",
+   "bytes": 94
+  },
+  {
+   "index": 74,
+   "pt": "Enfrente 7 Diabretes no leste da Floresta de Lamis. Eu lhe darei um bom licor.!N-Chef da Mata-",
+   "bytes": 94
+  },
+  {
+   "index": 75,
+   "pt": "Vá ao Oásis Sul ou ao Deserto de Tania. Enfrente Beholders Giradores e colete 10 frascos de graxa.!N-Choopa-",
+   "bytes": 108
+  },
+  {
+   "index": 76,
+   "pt": "Vá ao 1o Subsolo do Templo e enfrente 7 Lachas Venenosos.!N-Chef Real-",
+   "bytes": 70
+  },
+  {
+   "index": 77,
+   "pt": "Vá ao 1o Subsolo do Templo e traga 10 frascos de Veneno de Lacha.!N-Chef Real-",
+   "bytes": 78
+  },
+  {
+   "index": 78,
+   "pt": "Vá ao 1o Subsolo do Templo e traga 10 frascos de Veneno de Lacha.!N-Chef Real-",
+   "bytes": 78
+  },
+  {
+   "index": 79,
+   "pt": "Diga ao meu sobrinho que mandei um oi.!N-Colddog-",
+   "bytes": 49
+  },
+  {
+   "index": 80,
+   "pt": "Diga ao tio Colddog que estou bem.!N-Hot Dog-",
+   "bytes": 45
+  },
+  {
+   "index": 81,
+   "pt": "Mostre a eles quem manda.",
+   "bytes": 25
+  },
+  {
+   "index": 82,
+   "pt": "Vá ao Menson, no sudoeste da cidade, e descubra como usar o portal.!N-Membro da Guilda-",
+   "bytes": 87
+  },
+  {
+   "index": 83,
+   "pt": "Vá ao Menson, no sudoeste da cidade, e descubra como usar o portal.!N-Membro da Guilda-",
+   "bytes": 87
+  },
+  {
+   "index": 84,
+   "pt": "Vá e enfrente 7 Espadas Fantasmas.!N-Gerente da Guilda-",
+   "bytes": 55
+  },
+  {
+   "index": 85,
+   "pt": "Vá e enfrente 7 Espadas Fantasmas.!N-Gerente da Guilda-",
+   "bytes": 55
+  },
+  {
+   "index": 86,
+   "pt": "Pegue 3 Caranguejos no Lago do Alho.!N-Juno-",
+   "bytes": 44
+  },
+  {
+   "index": 87,
+   "pt": "Enfrente 8 Nepenthes e volte.!N-Mercador Sombrio-",
+   "bytes": 49
+  },
+  {
+   "index": 88,
+   "pt": "Enfrente 10 Trolls e volte.!N-Mercador Sombrio-",
+   "bytes": 47
+  },
+  {
+   "index": 89,
+   "pt": "Capture 10 Insetos Venenosos ao norte da Floresta de Lamis.!N-Harley-",
+   "bytes": 69
+  },
+  {
+   "index": 90,
+   "pt": "Vá ao Oásis Oeste e derrote 8 Carniçais.!N-Operário da Guilda-",
+   "bytes": 62
+  },
+  {
+   "index": 91,
+   "pt": "Vá ao Oásis Oeste e derrote 8 Carniçais.!N-Operário da Guilda-",
+   "bytes": 62
+  },
+  {
+   "index": 92,
+   "pt": "Alimente o fantasma faminto e não pergunte por quê.",
+   "bytes": 51
+  },
+  {
+   "index": 93,
+   "pt": "Você quer mesmo alimentar aquele maldito fantasma? !NEntão traga 10 Escorpiões.!N-Chef de Libra-",
+   "bytes": 96
+  },
+  {
+   "index": 94,
+   "pt": "Dê esta comida ao fantasma. !NApostou que ela vai gostar. !N-Chef de Libra-",
+   "bytes": 75
+  },
+  {
+   "index": 95,
+   "pt": "Volte à Pandora com o Livro de Magia.",
+   "bytes": 37
+  }
+ ],
+ "assets/data/StrQuestSum.zt1": [
+  {
+   "index": 0,
+   "pt": "Fale com o Billy e arranje algo para comer. Billy cuida da loja de itens ao sul de Ayles.",
+   "bytes": 89
+  },
+  {
+   "index": 1,
+   "pt": "Entregue o pacote ao Brown. Ele deve estar no centro da cidade.",
+   "bytes": 63
+  },
+  {
+   "index": 2,
+   "pt": "Vá encontrar a Tender. Ela mora no nordeste da cidade.",
+   "bytes": 54
+  },
+  {
+   "index": 3,
+   "pt": "Vá falar com o Greg. Ele está no sudoeste da cidade.",
+   "bytes": 52
+  },
+  {
+   "index": 4,
+   "pt": "Ajude o Greg a achar lenha. A Arvore Cori fica nos campos ao norte de Ayles.",
+   "bytes": 76
+  },
+  {
+   "index": 5,
+   "pt": "Entregue ao Rokane a carta do Billy. Ele está no bar de Adonis.",
+   "bytes": 63
+  },
+  {
+   "index": 6,
+   "pt": "Procure trabalho na Guilda",
+   "bytes": 26
+  },
+  {
+   "index": 7,
+   "pt": "Procure trabalho na Guilda",
+   "bytes": 26
+  },
+  {
+   "index": 8,
+   "pt": "Procure o ladrão que levou o pergaminho nas Matas do Sul de Adonis.",
+   "bytes": 67
+  },
+  {
+   "index": 9,
+   "pt": "Procure o ladrão que levou o pergaminho nas Matas do Sul de Adonis.",
+   "bytes": 67
+  },
+  {
+   "index": 10,
+   "pt": "Investigue a Caverna do Engano.",
+   "bytes": 31
+  },
+  {
+   "index": 11,
+   "pt": "Investigue a Caverna do Engano.",
+   "bytes": 31
+  },
+  {
+   "index": 12,
+   "pt": "Vá à cidade de Hades e procure a Guilda da Luz.",
+   "bytes": 47
+  },
+  {
+   "index": 13,
+   "pt": "Vá à cidade de Hades e procure a Guilda da Noite.",
+   "bytes": 49
+  },
+  {
+   "index": 14,
+   "pt": "Intercepte a mensagem do Clã do Dragão na Ponte do Céu.",
+   "bytes": 55
+  },
+  {
+   "index": 15,
+   "pt": "Intercepte a mensagem dos Cavaleiros Sagrados na ponte dos Campos Nevados de Hades.",
+   "bytes": 83
+  },
+  {
+   "index": 16,
+   "pt": "Descubra o que o Clã do Dragão planeja nos Campos Nevados do Leste.",
+   "bytes": 67
+  },
+  {
+   "index": 17,
+   "pt": "Descubra o que os Cavaleiros Sagrados planejam nos Campos Nevados do Leste.",
+   "bytes": 75
+  },
+  {
+   "index": 18,
+   "pt": "Proteja o Selo no Vale do Desprezo.",
+   "bytes": 35
+  },
+  {
+   "index": 19,
+   "pt": "Destrua o Selo no Vale do Desprezo.",
+   "bytes": 35
+  },
+  {
+   "index": 20,
+   "pt": "Vá à cidade de Chronos e procure a Guilda da Luz.",
+   "bytes": 49
+  },
+  {
+   "index": 21,
+   "pt": "Vá à cidade de Chronos e procure a Guilda da Noite.",
+   "bytes": 51
+  },
+  {
+   "index": 22,
+   "pt": "Proteja o Selo da Gan;ncia na Floresta de Lamis.",
+   "bytes": 48
+  },
+  {
+   "index": 23,
+   "pt": "Destrua o Selo da Gan;ncia na Floresta de Lamis.",
+   "bytes": 48
+  },
+  {
+   "index": 24,
+   "pt": "Vá ao Oásis de Libra e procure a Guilda da Luz.",
+   "bytes": 47
+  },
+  {
+   "index": 25,
+   "pt": "Vá ao Oásis de Libra e procure a Guilda da Noite.",
+   "bytes": 49
+  },
+  {
+   "index": 26,
+   "pt": "Procure o Capitão da Guilda desaparecido no Santuário da Traição.",
+   "bytes": 65
+  },
+  {
+   "index": 27,
+   "pt": "Procure o Capitão da Guilda desaparecido no Santuário da Traição.",
+   "bytes": 65
+  },
+  {
+   "index": 28,
+   "pt": "Encontre a chave no topo do Santuário e proteja o Selo.",
+   "bytes": 55
+  },
+  {
+   "index": 29,
+   "pt": "Encontre a chave no topo do Santuário e destrua o Selo.",
+   "bytes": 55
+  },
+  {
+   "index": 30,
+   "pt": "Vá a Leo e encontre a Lady Charity.",
+   "bytes": 35
+  },
+  {
+   "index": 31,
+   "pt": "Vá a Leo e encontre o Lorde Virulent.",
+   "bytes": 37
+  },
+  {
+   "index": 32,
+   "pt": "Procure Vague no Templo da Vergonha.",
+   "bytes": 36
+  },
+  {
+   "index": 33,
+   "pt": "Procure Vicious no Templo da Vergonha.",
+   "bytes": 38
+  },
+  {
+   "index": 34,
+   "pt": "Encontre a chave para abrir a sala e proteja o Selo.",
+   "bytes": 52
+  },
+  {
+   "index": 35,
+   "pt": "Encontre a chave para abrir a sala e destrua o Selo.",
+   "bytes": 52
+  },
+  {
+   "index": 36,
+   "pt": "Derrote Ladon, a origem de todo o mal.",
+   "bytes": 38
+  },
+  {
+   "index": 37,
+   "pt": "Vá ao leste da cidade e mate 5 Slimes.",
+   "bytes": 38
+  },
+  {
+   "index": 38,
+   "pt": "Vá à Caverna do Engano e colete 7 Ossos de Esqueleto.",
+   "bytes": 53
+  },
+  {
+   "index": 39,
+   "pt": "Capture Negras e colete 10 frascos dos seus fluidos corporais.",
+   "bytes": 62
+  },
+  {
+   "index": 40,
+   "pt": "Vá à Praia de Marsha e pegue 10 Caranguejos frescos.",
+   "bytes": 52
+  },
+  {
+   "index": 41,
+   "pt": "Vá ao poço central de Chronos e procure o Harely.",
+   "bytes": 49
+  },
+  {
+   "index": 42,
+   "pt": "Vá a Hades e entregue o anel de noivado à Diana.",
+   "bytes": 48
+  },
+  {
+   "index": 43,
+   "pt": "Traga 5 Bolos de Cenoura.",
+   "bytes": 25
+  },
+  {
+   "index": 44,
+   "pt": "Traga 10 coxas de Licano.",
+   "bytes": 25
+  },
+  {
+   "index": 45,
+   "pt": "Derrote 10 Ursos Polares e colete 10 Aguas Escuras.",
+   "bytes": 51
+  },
+  {
+   "index": 46,
+   "pt": "Volte e fale com o Ian se decidir ajudá-lo.",
+   "bytes": 43
+  },
+  {
+   "index": 47,
+   "pt": "Entregue o licor ao Chefe de Hades.",
+   "bytes": 35
+  },
+  {
+   "index": 48,
+   "pt": "Entregue o pão à Angelina.",
+   "bytes": 26
+  },
+  {
+   "index": 49,
+   "pt": "Passe a mensagem da Adelia ao Mighty.",
+   "bytes": 37
+  },
+  {
+   "index": 50,
+   "pt": "Vá à Floresta de Lamis Norte e sacuda um carvalho para coletar bolotas.",
+   "bytes": 71
+  },
+  {
+   "index": 51,
+   "pt": "Vá à Floresta de Lamis Norte e sacuda um carvalho para coletar bolotas.",
+   "bytes": 71
+  },
+  {
+   "index": 52,
+   "pt": "Impeça os Beholders de atacarem os Camelos.",
+   "bytes": 43
+  },
+  {
+   "index": 53,
+   "pt": "Impeça os Beholders de atacarem os Camelos.",
+   "bytes": 43
+  },
+  {
+   "index": 54,
+   "pt": "Vá ao Oásis Sul e mate 10 Beholders Podres.",
+   "bytes": 43
+  },
+  {
+   "index": 55,
+   "pt": "Vá ao 4o andar do Templo e mate 10 Grifos.",
+   "bytes": 42
+  },
+  {
+   "index": 56,
+   "pt": "Vá ao 5o andar do Templo e mate 3 Górgonas.",
+   "bytes": 43
+  },
+  {
+   "index": 57,
+   "pt": "Encontre o fantasma no Oásis ao sul da cidade.",
+   "bytes": 46
+  },
+  {
+   "index": 58,
+   "pt": "Procure o Pergaminho Mágico no último andar do Templo.",
+   "bytes": 54
+  },
+  {
+   "index": 59,
+   "pt": "Traga 10 Escorpiões.",
+   "bytes": 20
+  },
+  {
+   "index": 60,
+   "pt": "",
+   "bytes": 0
+  },
+  {
+   "index": 61,
+   "pt": "Capture 10 Quimeras no nível inferior do Santuário.",
+   "bytes": 51
+  },
+  {
+   "index": 62,
+   "pt": "Vá aos Campos Nevados do Leste. Capture 10 Slimes Cinza e colete 10 Ervas.",
+   "bytes": 74
+  },
+  {
+   "index": 63,
+   "pt": "Vá falar com o Dennis e conte o que aconteceu.",
+   "bytes": 46
+  },
+  {
+   "index": 64,
+   "pt": "Capture 5 Insetos Giratórios e volte ao Dustin.",
+   "bytes": 47
+  },
+  {
+   "index": 65,
+   "pt": "Enfrente 7 Mucakas e volte ao Dustin.",
+   "bytes": 37
+  },
+  {
+   "index": 66,
+   "pt": "Traga 10 coxas de Licano.",
+   "bytes": 25
+  },
+  {
+   "index": 67,
+   "pt": "Capture 7 Lobisomens que rondam o leste e o sul de Adonis.",
+   "bytes": 58
+  },
+  {
+   "index": 68,
+   "pt": "Capture 7 Lobisomens que rondam o leste e o sul de Adonis.",
+   "bytes": 58
+  },
+  {
+   "index": 69,
+   "pt": "Entregue a carta ao Bryan. Ele deve estar no noroeste da cidade.",
+   "bytes": 64
+  },
+  {
+   "index": 70,
+   "pt": "Enfrente os Cavaleiros Sagrados que estão na entrada do Monte Hades.",
+   "bytes": 68
+  },
+  {
+   "index": 71,
+   "pt": "Traga 10 fatias de bacon de Borjigino.",
+   "bytes": 38
+  },
+  {
+   "index": 72,
+   "pt": "Traga 10 fatias de bacon de Borjigino.",
+   "bytes": 38
+  },
+  {
+   "index": 73,
+   "pt": "Enfrente 7 Diabretes no leste da Floresta de Lamis.",
+   "bytes": 51
+  },
+  {
+   "index": 74,
+   "pt": "Enfrente 7 Diabretes no leste da Floresta de Lamis.",
+   "bytes": 51
+  },
+  {
+   "index": 75,
+   "pt": "Vá ao sul do Oásis e enfrente os Beholders Giradores.",
+   "bytes": 53
+  },
+  {
+   "index": 76,
+   "pt": "Enfrente 7 Lachas Venenosos",
+   "bytes": 27
+  },
+  {
+   "index": 77,
+   "pt": "Traga 10 frascos de Veneno de Lacha.",
+   "bytes": 36
+  },
+  {
+   "index": 78,
+   "pt": "Traga 10 frascos de Veneno de Lacha.",
+   "bytes": 36
+  },
+  {
+   "index": 79,
+   "pt": "Colete 10 ossos e entregue ao Hotdog",
+   "bytes": 36
+  },
+  {
+   "index": 80,
+   "pt": "Diga ao tio Colddog que estou bem.",
+   "bytes": 34
+  },
+  {
+   "index": 81,
+   "pt": "Derrote 5 Cavaleiros Sagrados.",
+   "bytes": 30
+  },
+  {
+   "index": 82,
+   "pt": "Vá ao Menson no sudoeste da cidade e descubra como usar o portal.",
+   "bytes": 65
+  },
+  {
+   "index": 83,
+   "pt": "Vá ao Menson no sudoeste da cidade e descubra como usar o portal.",
+   "bytes": 65
+  },
+  {
+   "index": 84,
+   "pt": "Vá ao centro da Caverna do Engano e enfrente 7 Espadas Fantasmas.",
+   "bytes": 65
+  },
+  {
+   "index": 85,
+   "pt": "Vá ao centro da Caverna do Engano e enfrente 7 Espadas Fantasmas.",
+   "bytes": 65
+  },
+  {
+   "index": 86,
+   "pt": "Pegue 3 Caranguejos no Lago do Alho.",
+   "bytes": 36
+  },
+  {
+   "index": 87,
+   "pt": "Enfrente 8 Nepenthes e volte.",
+   "bytes": 29
+  },
+  {
+   "index": 88,
+   "pt": "Enfrente 10 Trolls e volte.",
+   "bytes": 27
+  },
+  {
+   "index": 89,
+   "pt": "Capture 10 Insetos Venenosos ao norte da Floresta de Lamis.",
+   "bytes": 59
+  },
+  {
+   "index": 90,
+   "pt": "Vá ao oeste do Oásis e derrote 8 Carniçais.",
+   "bytes": 43
+  },
+  {
+   "index": 91,
+   "pt": "Vá ao oeste do Oásis e derrote 8 Carniçais.",
+   "bytes": 43
+  },
+  {
+   "index": 92,
+   "pt": "Fale com o Chef de Libra e busque os ingredientes de cozinha.",
+   "bytes": 61
+  },
+  {
+   "index": 93,
+   "pt": "Vá ao sul do Oásis e colete 10 Escorpiões.",
+   "bytes": 42
+  },
+  {
+   "index": 94,
+   "pt": "Vá ao sul do Oásis e entregue a refeição ao Fantasma.",
+   "bytes": 53
+  },
+  {
+   "index": 95,
+   "pt": "Fale com a Pandora.",
+   "bytes": 19
+  }
+ ],
+ "assets/data/StrSkill.zt1": [
+  {
+   "index": 0,
+   "pt": "Aura que causa dano adicional ao redor.",
+   "bytes": 39
+  },
+  {
+   "index": 1,
+   "pt": "Empurra os inimigos à frente com uma rajada de aura.",
+   "bytes": 52
+  },
+  {
+   "index": 2,
+   "pt": "Restaura instantaneamente uma quantidade de HP com um feitiço de cura.",
+   "bytes": 70
+  },
+  {
+   "index": 3,
+   "pt": "Cura contínua durante um certo tempo.",
+   "bytes": 37
+  },
+  {
+   "index": 4,
+   "pt": "Golpe poderoso que causa dano adicional e deixa os inimigos confusos.",
+   "bytes": 69
+  },
+  {
+   "index": 5,
+   "pt": "Aura instant;nea que fere gravemente os inimigos ao redor e causa dano contínuo.",
+   "bytes": 80
+  },
+  {
+   "index": 6,
+   "pt": "Aura explosiva em cadeia que atordoa os inimigos à frente e os paralisa.",
+   "bytes": 72
+  },
+  {
+   "index": 7,
+   "pt": "Muda a atmosfera e deixa todos os inimigos fracos contra ataques mágicos.",
+   "bytes": 73
+  },
+  {
+   "index": 8,
+   "pt": "Aumenta os pontos de HP por saúde.",
+   "bytes": 34
+  },
+  {
+   "index": 9,
+   "pt": "Aumenta a defesa contra ataques físicos.",
+   "bytes": 40
+  },
+  {
+   "index": 10,
+   "pt": "Aumenta o poder.",
+   "bytes": 16
+  },
+  {
+   "index": 11,
+   "pt": "Aumenta o dano dos ataques críticos.",
+   "bytes": 36
+  },
+  {
+   "index": 12,
+   "pt": "Aumenta a chance de ataque crítico.",
+   "bytes": 35
+  },
+  {
+   "index": 13,
+   "pt": "Diminui a chance de ataque crítico do inimigo.",
+   "bytes": 46
+  },
+  {
+   "index": 14,
+   "pt": "Aumenta a chance de esquiva.",
+   "bytes": 28
+  },
+  {
+   "index": 15,
+   "pt": "Aumenta o dano de todos os ataques mágicos.",
+   "bytes": 43
+  },
+  {
+   "index": 16,
+   "pt": "Cabeçada poderosa que causa dano adicional e afasta o inimigo.",
+   "bytes": 62
+  },
+  {
+   "index": 17,
+   "pt": "Golpe poderoso que atinge os inimigos à frente.",
+   "bytes": 47
+  },
+  {
+   "index": 18,
+   "pt": "Salto rápido com golpe que afasta os inimigos ao redor.",
+   "bytes": 55
+  },
+  {
+   "index": 19,
+   "pt": "Aura em forma de espada gigante. Empurra todos os inimigos à sua frente.",
+   "bytes": 72
+  },
+  {
+   "index": 20,
+   "pt": "Salto rápido com golpe. Com a chuva de meteoros, causa dano de fogo contínuo.",
+   "bytes": 77
+  },
+  {
+   "index": 21,
+   "pt": "Aumenta a Defesa Física por um período.",
+   "bytes": 39
+  },
+  {
+   "index": 22,
+   "pt": "Todos os ataques serão críticos, mas o dano dos ataques inimigos também aumenta.",
+   "bytes": 80
+  },
+  {
+   "index": 23,
+   "pt": "Os inimigos ao redor congelam de medo. Voltam a se mover ao serem atacados.",
+   "bytes": 75
+  },
+  {
+   "index": 24,
+   "pt": "Aumenta os pontos de força ao subir o nível de STA.",
+   "bytes": 51
+  },
+  {
+   "index": 25,
+   "pt": "Aumenta os pontos de movimento ao subir o nível de AGI.",
+   "bytes": 55
+  },
+  {
+   "index": 26,
+   "pt": "Aumenta os pontos de SP ao subir o nível de SPI.",
+   "bytes": 48
+  },
+  {
+   "index": 27,
+   "pt": "Aumenta o dano dos ataques críticos.",
+   "bytes": 36
+  },
+  {
+   "index": 28,
+   "pt": "Aumenta a chance de ataque crítico.",
+   "bytes": 35
+  },
+  {
+   "index": 29,
+   "pt": "Aumenta a precisão do ataque.",
+   "bytes": 29
+  },
+  {
+   "index": 30,
+   "pt": "Aumenta a chance de esquiva.",
+   "bytes": 28
+  },
+  {
+   "index": 31,
+   "pt": "Aumenta o dano dos ataques físicos.",
+   "bytes": 35
+  },
+  {
+   "index": 32,
+   "pt": "Duas auras afiadas se unem e atacam o inimigo.",
+   "bytes": 46
+  },
+  {
+   "index": 33,
+   "pt": "Uma poderosa onda de raios que detém os inimigos ao redor.",
+   "bytes": 58
+  },
+  {
+   "index": 34,
+   "pt": "Aumenta a precisão do ataque por um período.",
+   "bytes": 44
+  },
+  {
+   "index": 35,
+   "pt": "Uma aura gélida fere a área ao redor, causando dano de gelo.",
+   "bytes": 60
+  },
+  {
+   "index": 36,
+   "pt": "Uma aura trovejante que cria trovões e atordoa os inimigos ao redor.",
+   "bytes": 68
+  },
+  {
+   "index": 37,
+   "pt": "Uma aura elétrica que cria raios que atordoam e ferem os inimigos ao redor.",
+   "bytes": 75
+  },
+  {
+   "index": 38,
+   "pt": "Aumenta a chance de esquiva, mas também o dano recebido ao ser atacado.",
+   "bytes": 71
+  },
+  {
+   "index": 39,
+   "pt": "Cega os inimigos e some de vista por um período. Atacar invisível causa dano adicional, mas também desfaz a cegueira dos inimigos.",
+   "bytes": 130
+  },
+  {
+   "index": 40,
+   "pt": "Aumenta a taxa de ataque pela agilidade.",
+   "bytes": 40
+  },
+  {
+   "index": 41,
+   "pt": "Aumenta a chance de esquiva pela agilidade.",
+   "bytes": 43
+  },
+  {
+   "index": 42,
+   "pt": "Aumenta os pontos de SP ao subir o nível de SPI.",
+   "bytes": 48
+  },
+  {
+   "index": 43,
+   "pt": "Aumenta o dano dos ataques críticos.",
+   "bytes": 36
+  },
+  {
+   "index": 44,
+   "pt": "Aumenta a chance de ataque crítico.",
+   "bytes": 35
+  },
+  {
+   "index": 45,
+   "pt": "Aumenta a precisão do ataque.",
+   "bytes": 29
+  },
+  {
+   "index": 46,
+   "pt": "Aumenta a chance de esquiva.",
+   "bytes": 28
+  },
+  {
+   "index": 47,
+   "pt": "Aumenta o ataque físico.",
+   "bytes": 24
+  },
+  {
+   "index": 48,
+   "pt": "Mesmo na escuridão do caos, ainda pode haver luz. Anula ataques inimigos e restaura a vida tirada por eles.",
+   "bytes": 107
+  },
+  {
+   "index": 49,
+   "pt": "Mesmo na escuridão do caos, ainda pode haver esperança. Aumenta o dano físico e restaura vida ao atacar inimigos.",
+   "bytes": 113
+  }
+ ],
+ "assets/data/StrTip.zt1": [
+  {
+   "index": 0,
+   "pt": "Em Zenonia, você pode escolher o caminho do Bem ou do Mal.",
+   "bytes": 58
+  },
+  {
+   "index": 1,
+   "pt": "A história muda conforme o caminho escolhido.",
+   "bytes": 45
+  },
+  {
+   "index": 2,
+   "pt": "STA influencia a força de ataque e o medidor de peso.",
+   "bytes": 53
+  },
+  {
+   "index": 3,
+   "pt": "AGI influencia o ataque crítico e a chance de esquiva.",
+   "bytes": 54
+  },
+  {
+   "index": 4,
+   "pt": "CON influencia a vida (HP).",
+   "bytes": 27
+  },
+  {
+   "index": 5,
+   "pt": "SPI influencia a energia (SP).",
+   "bytes": 30
+  },
+  {
+   "index": 6,
+   "pt": "Ataque é o dano máximo que você pode causar aos inimigos.",
+   "bytes": 57
+  },
+  {
+   "index": 7,
+   "pt": "Precisão reduz a chance de esquiva do inimigo.",
+   "bytes": 46
+  },
+  {
+   "index": 8,
+   "pt": "Aumentar o Crítico eleva a chance de ataques críticos.",
+   "bytes": 54
+  },
+  {
+   "index": 9,
+   "pt": "Aumentar a Defesa reduz o dano que você recebe.",
+   "bytes": 47
+  },
+  {
+   "index": 10,
+   "pt": "Aumentar a Esquiva eleva a chance de escapar dos ataques inimigos.",
+   "bytes": 66
+  },
+  {
+   "index": 11,
+   "pt": "Há dois tipos de habilidades: Ativas e Passivas.",
+   "bytes": 48
+  },
+  {
+   "index": 12,
+   "pt": "Ataques de Fogo causam dano contínuo ao inimigo.",
+   "bytes": 48
+  },
+  {
+   "index": 13,
+   "pt": "Ataques de Gelo reduzem a velocidade do inimigo.",
+   "bytes": 48
+  },
+  {
+   "index": 14,
+   "pt": "Ataques Sagrados atordoam o inimigo.",
+   "bytes": 36
+  },
+  {
+   "index": 15,
+   "pt": "Ataques de Trevas confundem o inimigo.",
+   "bytes": 38
+  },
+  {
+   "index": 16,
+   "pt": "Você pode melhorar as resistências usando itens.",
+   "bytes": 48
+  },
+  {
+   "index": 17,
+   "pt": "Existem 5 classes de itens: Normal, Mágico, Raro, Epico e Unico.",
+   "bytes": 64
+  },
+  {
+   "index": 18,
+   "pt": "Itens de Conjunto equipados um acima do outro criam um Efeito de Conjunto.",
+   "bytes": 74
+  },
+  {
+   "index": 19,
+   "pt": "O Mercador Sombrio só aparece à noite.",
+   "bytes": 38
+  },
+  {
+   "index": 20,
+   "pt": "Você pode combinar 2 itens no Ferreiro usando o Pergaminho de Combinação.",
+   "bytes": 73
+  },
+  {
+   "index": 21,
+   "pt": "Para combinar itens, eles precisam ser da mesma classe.",
+   "bytes": 55
+  },
+  {
+   "index": 22,
+   "pt": "Só itens acima da classe Mágico podem ser combinados.",
+   "bytes": 53
+  },
+  {
+   "index": 23,
+   "pt": "Você pode aumentar seus atributos com Pedras de Encantamento.",
+   "bytes": 61
+  },
+  {
+   "index": 24,
+   "pt": "A Origem da Vida permite reviver sem penalidade.",
+   "bytes": 48
+  },
+  {
+   "index": 25,
+   "pt": "Você pode colocar 4 itens e habilidades nos atalhos rápidos.",
+   "bytes": 60
+  },
+  {
+   "index": 26,
+   "pt": "O tempo passa ao trocar de mapa e ao falar com NPCs.",
+   "bytes": 52
+  },
+  {
+   "index": 27,
+   "pt": "Algumas missões só podem ser completadas em certo horário do dia.",
+   "bytes": 65
+  },
+  {
+   "index": 28,
+   "pt": "Use um Pergaminho de Teleporte para viajar entre cidades.",
+   "bytes": 57
+  },
+  {
+   "index": 29,
+   "pt": "HP, SP e Fome podem ser restaurados descansando na estalagem.",
+   "bytes": 61
+  },
+  {
+   "index": 30,
+   "pt": "Em certos lugares, é preciso colocar pedras sobre um interruptor para avançar.",
+   "bytes": 78
+  },
+  {
+   "index": 31,
+   "pt": "Você precisa comer para encher o medidor de Fome.",
+   "bytes": 49
+  },
+  {
+   "index": 32,
+   "pt": "Você pode reparar itens com o Martelo de Reparo.",
+   "bytes": 48
+  },
+  {
+   "index": 33,
+   "pt": "Você pode passar por armadilhas com segurança usando a corrida.",
+   "bytes": 63
+  },
+  {
+   "index": 34,
+   "pt": "O movimento fica lento se a mochila estiver sobrecarregada.",
+   "bytes": 59
+  },
+  {
+   "index": 35,
+   "pt": "Não se preocupe com ouro. Você o recebe ao derrotar monstros.",
+   "bytes": 61
+  },
+  {
+   "index": 36,
+   "pt": "A cor do nome muda conforme o seu nível e o do monstro.",
+   "bytes": 55
+  },
+  {
+   "index": 37,
+   "pt": "Você pode reviver com a Origem da Vida sem penalidade.",
+   "bytes": 54
+  },
+  {
+   "index": 38,
+   "pt": "O minimapa não funciona em masmorras.",
+   "bytes": 37
+  },
+  {
+   "index": 39,
+   "pt": "Não é possível usar Pergaminhos de Teleporte nem salvar durante lutas contra chefes.",
+   "bytes": 84
+  },
+  {
+   "index": 40,
+   "pt": "E preciso marcar um Portal antes de usar um Pergaminho de Teleporte.",
+   "bytes": 68
+  },
+  {
+   "index": 41,
+   "pt": "Jogar demais pode arruinar sua vida social.",
+   "bytes": 43
+  },
+  {
+   "index": 42,
+   "pt": "O Pergaminho de Combinação pode ser comprado na Loja de Itens.",
+   "bytes": 62
+  },
+  {
+   "index": 43,
+   "pt": "Chefes resistem mais a ataques que imobilizam.",
+   "bytes": 46
+  },
+  {
+   "index": 44,
+   "pt": "HP e SP se recuperam lentamente com o tempo.",
+   "bytes": 44
+  },
+  {
+   "index": 45,
+   "pt": "Veja os detalhes de cada item na janela de equipamento.",
+   "bytes": 55
+  },
+  {
+   "index": 46,
+   "pt": "Os enigmas das masmorras exigem um pouco de raciocínio.",
+   "bytes": 55
+  },
+  {
+   "index": 47,
+   "pt": "Ao quebrar caixas, certos itens aparecem por acaso.",
+   "bytes": 51
+  },
+  {
+   "index": 48,
+   "pt": "As ninfas às vezes usam habilidades de Reforço para ajudar na batalha.",
+   "bytes": 70
+  },
+  {
+   "index": 49,
+   "pt": "Um martelo pisca quando seus itens equipados estão danificados.",
+   "bytes": 63
+  },
+  {
+   "index": 50,
+   "pt": "A hora é mostrada acima do medidor de HP.",
+   "bytes": 41
+  },
+  {
+   "index": 51,
+   "pt": "Monstros fogem quando estão com pouco HP.",
+   "bytes": 41
+  },
+  {
+   "index": 52,
+   "pt": "Os monstros atacam em grupos.",
+   "bytes": 29
+  },
+  {
+   "index": 53,
+   "pt": "Sem a Origem da Vida, você recomeça com penalidade.",
+   "bytes": 51
+  },
+  {
+   "index": 54,
+   "pt": "Alguns monstros usam habilidades que imobilizam.",
+   "bytes": 48
+  },
+  {
+   "index": 55,
+   "pt": "Atordoado, você volta a se mover se for atingido por um inimigo.",
+   "bytes": 64
+  },
+  {
+   "index": 56,
+   "pt": "Você não pode se mover atordoado.",
+   "bytes": 33
+  },
+  {
+   "index": 57,
+   "pt": "Você continua perdendo HP enquanto sangra.",
+   "bytes": 42
+  },
+  {
+   "index": 58,
+   "pt": "Você não pode correr quando está lento.",
+   "bytes": 39
+  },
+  {
+   "index": 59,
+   "pt": "Há um vendedor de itens especiais que só aparece à noite.",
+   "bytes": 57
+  },
+  {
+   "index": 60,
+   "pt": "Defina Atalhos Rápidos para Habilidades e Itens.",
+   "bytes": 48
+  },
+  {
+   "index": 61,
+   "pt": "Acesse iphone.gamevil.com para mais dicas e guias.",
+   "bytes": 50
+  }
+ ]
+}

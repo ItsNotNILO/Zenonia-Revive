@@ -11,4 +11,10 @@ Versão final funcionando nos Android atuais, com tradução PT-BR completa
 
 Análise completa de como o port foi feito: [docs/analise.md](docs/analise.md).
 
+Tradução: catálogos PT-BR extraídos das tabelas do jogo em
+`translation/` (GST, diálogos e Xls, acentos decodificados para UTF-8
+legível), ferramentas de leitura/reconstrução em `tools/` com round-trip
+validado contra o APK final, e contagens em
+[docs/traducao-status.md](docs/traducao-status.md).
+
 Download do APK pronto: release v1.0 do repositório Zenonia Revive.
