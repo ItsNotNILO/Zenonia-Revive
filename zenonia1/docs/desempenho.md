@@ -2,10 +2,19 @@
 
 Análise estática (sem executar o APK) de por que o jogo roda lento no Poco F6
 e o que dá pra ajustar. Ferramenta de patch: `tools/patch_desempenho.py`.
-APK de teste com `--sem-sleep-host --fps-base 10` entregue ao Danilo em
-2026-12-14 (`Zenonia1-Rebuild-25fps-teste.apk`, instala por cima mantendo
-o save); aguardando o veredito dele — se ficar bom, atualiza o publicado,
-se ficar ruim, deixa pra lá. Nada publicado ainda.
+
+Testes no Poco F6 em 2026-12-14 (todos `--sem-sleep-host`, Speed 4):
+
+- **25 fps** (`--fps-base 10`): "não tá ruim, mas ainda tá um pouco lento".
+- **27 fps** (`--fps-base 12`, já com as setas do seletor corrigidas):
+  virou o teto prático.
+- **30 fps** (`--fps-base 15`, build completo com setas + as 54 traduções
+  das sobras em coreano): bugou o áudio e não deu diferença perceptível
+  pro de 27 — subir mais não muda nada.
+
+Candidato completo a 27 fps (setas + 54 traduções, `resources.arsc` sem
+compressão) montado e aguardando a decisão do Danilo de publicar no
+GitHub/release ou deixar o publicado como está. Nada publicado ainda.
 
 ## Resumo
 
