@@ -18,9 +18,9 @@ toque, arquivos — para o Android atual.
 
 ## Nomes
 
-Os jogos são publicados só com o nome do jogo: **Zenonia 1**, **Zenonia 2** e
-**Zenonia 3** (no máximo com "Rebuild" no final, ex.: Zenonia 3 Rebuild).
-Sem sufixos como "Tela Total" ou "Remastered" no nome final.
+Os jogos são publicados como **Zenonia 1 - Rebuild**, **Zenonia 2 - Rebuild**
+e **Zenonia 3 - Rebuild**: é uma rebuild de jogos antigos que não rodavam
+mais nos Android atuais. Sem sufixos como "Tela Total" ou "Remastered".
 
 ## Estado de cada jogo
 
