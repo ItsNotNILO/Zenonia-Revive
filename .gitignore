@@ -1,6 +1,21 @@
+# Build e dados locais — nunca versionar
 build/
 .venv/
 third_party/
+__pycache__/
+
+# APKs e pacotes
 *.apk
 *.vpk
-__pycache__/
+*.aab
+
+# Assets e binarios originais dos jogos (o usuario fornece o APK original)
+*.so
+*.pzx
+*.pza
+*.zt1
+*.dlg
+*.ogg
+*.wav
+*.mpl
+assets/

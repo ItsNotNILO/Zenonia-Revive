@@ -7,7 +7,7 @@
     <uses-feature android:glEsVersion="0x00010001" android:required="true" />
 
     <application
-        android:label="Zenonia 2 PT-BR"
+        android:label="Zenonia 2 - Rebuild"
         android:icon="@mipmap/ic_launcher"
         android:allowBackup="true"
         android:supportsRtl="true">
